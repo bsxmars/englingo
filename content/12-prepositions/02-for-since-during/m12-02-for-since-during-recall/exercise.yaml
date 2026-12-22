@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I called ___ you slept. (пока)"
+    answers: ["while","whilst"]
+    explain: "During требует существительного, while — предложения."
+  - q: "It happened years ___. (назад)"
+    answers: ["ago"]
+    explain: "Ago отсчитывает от настоящего."
+  - q: "He sings ___ a bird. (подобно)"
+    answers: ["like"]
+    explain: "As обозначает роль, like — сходство."
+  - q: "I've been here ___ hours. (длительность)"
+    answers: ["for"]
+    explain: "Since вводит начало, for — период."
+  - q: "Wait ___ six. (вплоть до)"
+    answers: ["until","till"]
+    explain: "By задаёт срок, until — конец процесса."

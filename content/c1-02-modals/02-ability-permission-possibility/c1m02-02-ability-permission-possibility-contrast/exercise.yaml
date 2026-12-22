@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Despite the fog, we managed ___ land."
+    options: ["for","to"]
+    answer: 1
+    explain: "Конкретный успех передают manage to и succeed in."
+  - q: "She may ___ misunderstood."
+    options: ["has","have"]
+    answer: 1
+    explain: "Возможность в прошлом требует have и причастия."
+  - q: "Rare books ___ be expensive. (иногда)"
+    options: ["can","must always"]
+    answer: 0
+    explain: "Can выражает общую возможность."
+  - q: "Only staff are permitted ___ enter."
+    options: ["for","to"]
+    answer: 1
+    explain: "После пассивного разрешения или запрета допустим инфинитив с to."
+  - q: "He hasn't ___ to testify."
+    options: ["been able","could"]
+    answer: 0
+    explain: "Be able to заменяет can в нефинитных формах."

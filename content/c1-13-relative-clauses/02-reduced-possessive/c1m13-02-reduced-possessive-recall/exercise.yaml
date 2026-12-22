@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We met five candidates, three of ___ qualified."
+    answers: ["whom"]
+    explain: "После of используем which для предметов и whom для людей."
+  - q: "The first delegation ___ (arrive, инфинитив) was ours."
+    answers: ["to arrive"]
+    explain: "После only и first возможен инфинитив."
+  - q: "The measures ___ (propose) met resistance."
+    answers: ["proposed"]
+    explain: "Сокращённый пассив сохраняет причастие."
+  - q: "Residents ___ (wish) to appeal must write."
+    answers: ["wishing"]
+    explain: "Активное определение сокращаем до -ing."
+  - q: "A charity ___ funds ran out folded."
+    answers: ["whose"]
+    explain: "Whose возможно и для организаций."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The results were ___ (record) anonymously."
+    answers: ["recorded"]
+    explain: "В описании метода объект ставят в начало."
+  - q: "It is ___ (report) that talks failed."
+    answers: ["reported"]
+    explain: "Безличный пассив отделяет сообщение от автора."
+  - q: "Two homes ___ (damage, пассив) last night."
+    answers: ["were damaged"]
+    explain: "Для новости с прошлой датой нужен Past Simple Passive."
+  - q: "Costs are expected ___ rise."
+    answers: ["to"]
+    explain: "После личного пассива сообщения ставим инфинитив."
+  - q: "He got ___ (dismiss) yesterday."
+    answers: ["dismissed"]
+    explain: "Разговорный get-passive требует причастия."

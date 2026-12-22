@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ the road."
+    options: ["Wide","Widen"]
+    answer: 1
+    explain: "Суффикс -en превращает признак в действие."
+  - q: "___ this rule."
+    options: ["Simple","Simplify"]
+    answer: 1
+    explain: "В simplify меняем окончание основы на -ify."
+  - q: "___ the system."
+    options: ["Modern","Modernise"]
+    answer: 1
+    explain: "Глагольный суффикс допускает -ise и -ize."
+  - q: "Don't ___ this. (неверно)"
+    options: ["unread","misread"]
+    answer: 1
+    explain: "Mis- обозначает ошибку."
+  - q: "___ the cable."
+    options: ["Disconnect","Unconnect"]
+    answer: 0
+    explain: "Dis- выражает отмену связи или несогласие."

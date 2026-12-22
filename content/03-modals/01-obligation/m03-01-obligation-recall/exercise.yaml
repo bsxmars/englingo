@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "You ___ wait. (нет необходимости, need)"
+    answers: ["need not","needn't"]
+    explain: "Needn't снимает обязанность."
+  - q: "We ought ___ apologise."
+    answers: ["to"]
+    explain: "После ought нужен инфинитив с to."
+  - q: "___ Max have to pay? (с do)"
+    answers: ["Does"]
+    explain: "Окончание третьего лица переходит к does."
+  - q: "You ___ park here. (запрет с must)"
+    answers: ["must not","mustn't"]
+    explain: "Mustn't выражает запрет."
+  - q: "Last May I ___ (have) to move."
+    answers: ["had"]
+    explain: "Для прошлой необходимости берём had to."

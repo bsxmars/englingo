@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We ___ (meet / seldom, обычный порядок)."
+    answers: ["seldom meet"]
+    explain: "Наречие частоты обычно предшествует смысловому глаголу."
+  - q: "He ___ (already / has / left)."
+    answers: ["has already left","already has left"]
+    explain: "В Perfect обычная позиция наречия после have."
+  - q: "He ___ (fell / nearly)."
+    answers: ["nearly fell"]
+    explain: "Наречие степени предшествует действию."
+  - q: "___ (strict) speaking, it's optional."
+    answers: ["Strictly"]
+    explain: "Перед speaking нужно наречие."
+  - q: "___ objected. (только Джо, only перед именем)"
+    answers: ["Only Jo"]
+    explain: "Only перед именем ограничивает круг лиц."

@@ -117,3 +117,9 @@ explain: "С объектом *permit* требует **to**: *permit guests to 
 
 ```exercise m08-object-order
 ```
+
+```exercise m08-01a-verb-object-contrast
+```
+
+```exercise m08-01a-verb-object-recall
+```

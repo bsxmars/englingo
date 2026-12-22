@@ -2,6 +2,7 @@
 title: "Пассив с дополнением и инфинитивом: was made to wait, was elected chairman"
 book: [56, 57, 69]
 sources:
+  - {title: "British Council · Passives", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"}
   - {title: "Oxford Practice Grammar — актив и пассив, особые пассивные конструкции, инфинитив с to и без to", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: пассив, упражнение 2", url: "https://www.perfect-english-grammar.com/passive-exercise-2.html"}
   - {title: "Perfect English Grammar: пассив, упражнение 3", url: "https://www.perfect-english-grammar.com/passive-exercise-3.html"}
@@ -137,4 +138,10 @@ explain: "*rise* — непереходный, пассива у него нет
 ```
 
 ```exercise m05-complex-order
+```
+
+```exercise m05-02a-passive-patterns-contrast
+```
+
+```exercise m05-02a-passive-patterns-recall
 ```

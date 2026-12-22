@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "“I wish I knew.” He said he wished he ___. (сохрани форму)"
+    answers: ["knew"]
+    explain: "В гипотезах и после wish форму прошедшего при пересказе можно сохранить."
+  - q: "“I can swim.” She said she ___ swim. (сдвиг)"
+    answers: ["could"]
+    explain: "Can переходит в could."
+  - q: "“It may rain.” He said it ___ rain. (сдвиг)"
+    answers: ["might"]
+    explain: "May при сдвиге даёт might."
+  - q: "“We must pay.” They said they ___ pay. (обязанность тогда, с have)"
+    answers: ["had to"]
+    explain: "Прошлую обязанность передаём через had to."
+  - q: "“You should wait.” She said I ___ wait. (сохрани модальный)"
+    answers: ["should"]
+    explain: "Should при пересказе сохраняется."

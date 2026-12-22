@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "They differ in ___ one is free."
+    options: ["that","what"]
+    answer: 0
+    explain: "In that уточняет, в каком отношении."
+  - q: "He whispered lest anyone ___. (subjunctive)"
+    options: ["hears","hear"]
+    answer: 1
+    explain: "После lest возможна начальная форма."
+  - q: "___ intense was the heat that we fled."
+    options: ["Such","So"]
+    answer: 1
+    explain: "Начальное so с прилагательным вызывает инверсию."
+  - q: "___ was the noise that we fled."
+    options: ["Such","So"]
+    answer: 0
+    explain: "Such was выделяет существительное."
+  - q: "We left early so ___ to avoid traffic."
+    options: ["as","that"]
+    answer: 0
+    explain: "So as to обозначает цель."

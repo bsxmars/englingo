@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We'll start once you've ___ (choose)."
+    answers: ["chosen"]
+    explain: "Present Perfect подчёркивает завершённость."
+  - q: "The show is about ___ (begin)."
+    answers: ["to begin"]
+    explain: "Be about to означает «вот-вот»."
+  - q: "I'll wave when he ___ (arrive)."
+    answers: ["arrives"]
+    explain: "После союза времени о будущем говорим в Present."
+  - q: "I'll pay as ___ as I get paid."
+    answers: ["soon"]
+    explain: "As soon as значит «как только»."
+  - q: "Do you know when he ___ (return, will)?"
+    answers: ["will return"]
+    explain: "В косвенном вопросе с will порядок прямой."

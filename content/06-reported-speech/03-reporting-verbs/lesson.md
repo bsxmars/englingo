@@ -2,6 +2,7 @@
 title: "Reporting verbs: suggest, admit, refuse и другие"
 book: [136]
 sources:
+  - {title: "British Council · Patterns with reporting verbs", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"}
   - {title: "Oxford Practice Grammar — глаголы для косвенной речи и verb patterns", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Reported Speech (10)", url: "https://www.perfect-english-grammar.com/reported-speech-exercise-10.html"}
   - {title: "Perfect English Grammar: Reported Speech (11)", url: "https://www.perfect-english-grammar.com/reported-speech-exercise-11.html"}
@@ -128,4 +129,10 @@ explain: "**accuse sb of + -ing**."
 И в конце — ошибки в схемах с *that*, *ask for*, *invite* и других reporting verbs.
 
 ```exercise m06-verbs-that-error
+```
+
+```exercise m06-03-reporting-verbs-contrast
+```
+
+```exercise m06-03-reporting-verbs-recall
 ```

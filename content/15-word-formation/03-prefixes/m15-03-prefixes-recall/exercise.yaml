@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "An ___ (legal, отрицание) act."
+    answers: ["illegal"]
+    explain: "Перед l здесь выбираем il-."
+  - q: "An ___ (regular, отрицание) shape."
+    answers: ["irregular"]
+    explain: "Перед r здесь нужна ir-."
+  - q: "___ (build, заново) the bridge."
+    answers: ["Rebuild","re-build"]
+    explain: "Re- выражает повтор."
+  - q: "An ___ (possible, отрицание) goal."
+    answers: ["impossible"]
+    explain: "Перед p здесь выбираем im-."
+  - q: "An ___ (fair, отрицание) tax."
+    answers: ["unfair"]
+    explain: "Перед fair нужна приставка un-."

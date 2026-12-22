@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Use it ___. (до конца)"
+    options: ["up","out"]
+    answer: 0
+    explain: "Up показывает завершение."
+  - q: "Find ___ who called."
+    options: ["off","out"]
+    answer: 1
+    explain: "Find out означает «выяснить»."
+  - q: "Take ___ your hat."
+    options: ["over","off"]
+    answer: 1
+    explain: "Off выражает снятие."
+  - q: "Think it ___."
+    options: ["away","over"]
+    answer: 1
+    explain: "Think over означает «обдумать»."
+  - q: "A minor ___."
+    options: ["set back","setback"]
+    answer: 1
+    explain: "В этих существительных частица пишется слитно."

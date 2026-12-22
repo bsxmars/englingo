@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I look up ___ my coach. (уважаю)"
+    answers: ["to"]
+    explain: "Look up to выражает восхищение."
+  - q: "We've run ___ of time."
+    answers: ["out"]
+    explain: "Run out of обозначает исчерпанный запас."
+  - q: "We look forward ___ meeting you."
+    answers: ["to"]
+    explain: "Look forward to заканчивается предлогом."
+  - q: "She puts up ___ a lot."
+    answers: ["with"]
+    explain: "Put up with значит «терпеть»."
+  - q: "I'll catch up ___ you."
+    answers: ["with","to"]
+    explain: "Catch up with значит «догнать»."

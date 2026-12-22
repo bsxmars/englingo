@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I expect to ___ heard."
+    answers: ["be"]
+    explain: "Пассивный инфинитив включает be."
+  - q: "It was cut ___ scissors. (инструмент)"
+    answers: ["with"]
+    explain: "By вводит исполнителя, with — инструмент."
+  - q: "I avoid ___ photographed."
+    answers: ["being"]
+    explain: "Пассивный герундий строим с being."
+  - q: "All bags must ___ labelled."
+    answers: ["be"]
+    explain: "Модальный пассив требует be."
+  - q: "We were ___ (send) tickets."
+    answers: ["sent"]
+    explain: "Получатель становится подлежащим пассива."

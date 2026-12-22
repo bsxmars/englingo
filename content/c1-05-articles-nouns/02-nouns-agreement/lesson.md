@@ -119,3 +119,9 @@ explain: "Подлежащее — *pair*, поэтому **was**. Без *pair 
 
 ```exercise c1m05-nouns-transform
 ```
+
+```exercise c1m05-02-nouns-agreement-contrast
+```
+
+```exercise c1m05-02-nouns-agreement-recall
+```

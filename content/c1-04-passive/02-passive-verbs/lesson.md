@@ -2,6 +2,7 @@
 title: "Какие глаголы дают пассив: by, with и ergatives"
 book: [503, 505]
 sources:
+  - {title: "British Council · Advanced passives review", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review"}
   - {title: "Oxford Practice Grammar Advanced — глаголы в пассиве, by-phrases и ergative verbs", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: пассив с глаголами с двумя дополнениями", url: "https://www.perfect-english-grammar.com/passive-verbs-two-objects-exercise-1.html"}
   - {title: "Perfect English Grammar: пассив, упражнение 4", url: "https://www.perfect-english-grammar.com/passive-exercise-4.html"}
@@ -111,4 +112,10 @@ explain: "Само произошло, без исполнителя → ergativ
 ```
 
 ```exercise c1m04-passive-verbs-transform
+```
+
+```exercise c1m04-02-passive-verbs-contrast
+```
+
+```exercise c1m04-02-passive-verbs-recall
 ```

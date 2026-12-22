@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It was Jo ___ called."
+    options: ["who","what"]
+    answer: 0
+    explain: "В конструкции с it человека выделяют через who или that."
+  - q: "___ I need is sleep."
+    options: ["That","What"]
+    answer: 1
+    explain: "What объединяет значение «то, что»."
+  - q: "I did ___ it!"
+    options: ["sent","send"]
+    answer: 1
+    explain: "Усилительное do принимает окончание на себя."
+  - q: "Never ___ seen this."
+    options: ["have I","I have"]
+    answer: 0
+    explain: "Начальное отрицательное наречие вызывает инверсию."
+  - q: "Only then ___ relax."
+    options: ["did I","I did"]
+    answer: 0
+    explain: "После only then выносим did перед подлежащим."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ a risk. (представлять, на P)"
+    answers: ["Pose"]
+    explain: "Угрозу или риск можно представлять через pose."
+  - q: "___ opposed. (bitter)"
+    answers: ["Bitterly"]
+    explain: "Перед причастием-оценкой ставим наречие bitterly."
+  - q: "___ the requirements. (выполнить, на M)"
+    answers: ["Meet"]
+    explain: "Соблюдение сроков и требований выражает meet."
+  - q: "___ traffic delayed us. (плотный, на H)"
+    answers: ["Heavy"]
+    explain: "Интенсивность дождя и движения выражает heavy."
+  - q: "___ a distinction. (проведи, на D)"
+    answers: ["Draw"]
+    explain: "С conclusion и distinction сочетается draw."

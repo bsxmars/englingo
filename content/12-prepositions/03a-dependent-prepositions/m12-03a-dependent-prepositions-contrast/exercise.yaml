@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "He's good ___ chess."
+    options: ["at","in"]
+    answer: 0
+    explain: "Навык обозначаем через good at."
+  - q: "Sleep is good ___ you."
+    options: ["at","for"]
+    answer: 1
+    explain: "Пользу выражает good for."
+  - q: "Made ___ solid oak."
+    options: ["by","of"]
+    answer: 1
+    explain: "Узнаваемый материал вводит of."
+  - q: "Kind ___ you to ask!"
+    options: ["for","of"]
+    answer: 1
+    explain: "Оценивая поступок, используем kind of."
+  - q: "Responsible ___ sales."
+    options: ["of","for"]
+    answer: 1
+    explain: "Сферу ответственности вводит for."

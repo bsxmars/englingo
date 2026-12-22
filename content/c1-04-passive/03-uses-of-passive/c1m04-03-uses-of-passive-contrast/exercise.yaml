@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It is ___ that funds vanished."
+    options: ["alleged","alleging"]
+    answer: 0
+    explain: "Безличный пассив отделяет сообщение от автора."
+  - q: "Three people ___ injured yesterday."
+    options: ["were","are been"]
+    answer: 0
+    explain: "Для новости с прошлой датой нужен Past Simple Passive."
+  - q: "She got ___ twice."
+    options: ["promoted","promoting"]
+    answer: 0
+    explain: "Разговорный get-passive требует причастия."
+  - q: "The samples were ___ blind."
+    options: ["analysed","analysing"]
+    answer: 0
+    explain: "В описании метода объект ставят в начало."
+  - q: "The firm is understood ___ be insolvent."
+    options: ["for","to"]
+    answer: 1
+    explain: "После личного пассива сообщения ставим инфинитив."

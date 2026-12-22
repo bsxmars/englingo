@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Having ___ informed, Jo objected. (пассив)"
+    answers: ["been"]
+    explain: "Перфектное пассивное причастие включает been."
+  - q: "___ (feel, одновременность) tired, I stopped."
+    answers: ["Feeling"]
+    explain: "Скрытый субъект оборота должен совпасть с исполнителем главного действия."
+  - q: "___ checked the figures, she signed. (перфектное причастие)"
+    answers: ["Having"]
+    explain: "Having отмечает предшествование."
+  - q: "Time ___ (permit), we'll discuss it."
+    answers: ["permitting"]
+    explain: "У абсолютного оборота есть собственный субъект."
+  - q: "___ the door locked, we were safe. (оборот на W)"
+    answers: ["With"]
+    explain: "With вводит сопутствующее состояние."

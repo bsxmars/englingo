@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Scarcely had we arrived ___ it snowed."
+    answers: ["when","before"]
+    explain: "Hardly и scarcely допускают when."
+  - q: "Until he ___ (reply), we won't know."
+    answers: ["replies","has replied"]
+    explain: "О будущем в придаточном времени говорим через Present."
+  - q: "No sooner had she left ___ it rang."
+    answers: ["than"]
+    explain: "No sooner соединяется с than."
+  - q: "She spoke as ___ she knew. (будто)"
+    answers: ["if","though"]
+    explain: "As if и as though обозначают сравнение."
+  - q: "Just ___ I spoke, he turned. (как раз когда)"
+    answers: ["as"]
+    explain: "Just as подчёркивает совпадение."

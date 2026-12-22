@@ -117,3 +117,9 @@ explain: "*however* — связка между двумя предложени�
 
 ```exercise c1m16-connectors-transform
 ```
+
+```exercise c1m16-01-connectors-types-contrast
+```
+
+```exercise c1m16-01-connectors-types-recall
+```

@@ -2,6 +2,7 @@
 title: "Предлоги, whom, where и when в relative clauses"
 book: [139, 140, 142]
 sources:
+  - {title: "British Council · Relative clauses: defining relative clauses", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"}
   - {title: "Oxford Practice Grammar — предлоги в relative clauses, whose, relative adverbs", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: who или whom", url: "https://www.perfect-english-grammar.com/who-or-whom-exercise.html"}
   - {title: "Perfect English Grammar: where или that", url: "https://www.perfect-english-grammar.com/where-or-that-exercise.html"}
@@ -122,4 +123,10 @@ explain: "Время → **when** (или *that*). *where* — для места
 ```
 
 ```exercise m07-prep-relative-order
+```
+
+```exercise m07-01a-prepositions-relative-contrast
+```
+
+```exercise m07-01a-prepositions-relative-recall
 ```

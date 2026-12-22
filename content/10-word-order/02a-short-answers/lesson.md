@@ -168,3 +168,9 @@ explain: "С **hope** отрицание только через *not*: *I hope 
 
 ```exercise m10-echo-aux-choice
 ```
+
+```exercise m10-02a-short-answers-contrast
+```
+
+```exercise m10-02a-short-answers-recall
+```

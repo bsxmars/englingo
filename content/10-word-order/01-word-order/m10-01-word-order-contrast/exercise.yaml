@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She ___ poetry."
+    options: ["reads often","often reads"]
+    answer: 1
+    explain: "Частотность обычно ставим перед смысловым глаголом."
+  - q: "Jo is ___ early."
+    options: ["always","always being"]
+    answer: 0
+    explain: "Наречие частоты обычно следует за be."
+  - q: "Is it ___?"
+    options: ["enough warm","warm enough"]
+    answer: 1
+    explain: "Enough следует за прилагательным."
+  - q: "We have ___."
+    options: ["enough time","enough of time"]
+    answer: 0
+    explain: "Перед существительным ставим enough."
+  - q: "A ___ kite."
+    options: ["red small","small red"]
+    answer: 1
+    explain: "Размер предшествует цвету и материалу."

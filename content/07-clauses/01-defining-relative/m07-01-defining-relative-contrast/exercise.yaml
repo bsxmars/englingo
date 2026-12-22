@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The nurse ___ called was kind."
+    options: ["which","who"]
+    answer: 1
+    explain: "Для людей в определительном придаточном подходят who и that."
+  - q: "The bell ___ rang was tiny."
+    options: ["which","who"]
+    answer: 0
+    explain: "Для предметов подходят which и that."
+  - q: "The girl ___ dog ran away called."
+    options: ["whose","who's"]
+    answer: 0
+    explain: "Принадлежность перед существительным выражает whose."
+  - q: "The café ___ we met closed."
+    options: ["which","where"]
+    answer: 1
+    explain: "Место действия можно обозначить через where."
+  - q: "The guide ___ was great."
+    options: ["we hired","we hired him"]
+    answer: 0
+    explain: "Дополнение можно опустить, повторять его местоимением не нужно."

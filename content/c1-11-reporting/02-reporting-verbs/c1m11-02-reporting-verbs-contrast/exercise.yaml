@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She blamed me ___ leaving."
+    options: ["of","for"]
+    answer: 1
+    explain: "Blame связывает человека с поступком через for."
+  - q: "They accused us ___ cheating."
+    options: ["of","for"]
+    answer: 0
+    explain: "Accuse требует of."
+  - q: "He congratulated me ___ winning."
+    options: ["of","on"]
+    answer: 1
+    explain: "Повод для поздравления вводит on."
+  - q: "She threatened ___."
+    options: ["to resign","resigning"]
+    answer: 0
+    explain: "Угроза и обязательство здесь выражены инфинитивом."
+  - q: "They discouraged us ___ applying."
+    options: ["of","from"]
+    answer: 1
+    explain: "После адресата from вводит нежелательное действие."

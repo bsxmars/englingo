@@ -2,6 +2,7 @@
 title: "Просьбы, предложения, приглашения: Could you, Would you mind, Shall I"
 book: [50, 51, 52]
 sources:
+  - {title: "British Council · Modals: permission and obligation", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"}
   - {title: "Oxford Practice Grammar — просьбы, предложения и приглашения; will, would, shall, should", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Agenda Web — упражнения по грамматике", url: "https://agendaweb.org/"}
   - {title: "English Galaxy — видеокурс (повторить базу модальных)", url: "https://vk.com/video/playlist/-98069659_15"}
@@ -154,4 +155,10 @@ explain: "*mind* = «возражать», поэтому согласие — *
 ```
 
 ```exercise m03-requests-order
+```
+
+```exercise m03-03a-requests-offers-contrast
+```
+
+```exercise m03-03a-requests-offers-recall
 ```

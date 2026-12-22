@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It's ___ the ceiling. (на)"
+    answers: ["on"]
+    explain: "On обозначает поверхность."
+  - q: "We're ___ the lift. (внутри)"
+    answers: ["in","inside"]
+    explain: "In обозначает внутреннее пространство."
+  - q: "See you ___ midnight. (в полночь)"
+    answers: ["at"]
+    explain: "Точное время требует at."
+  - q: "Meet me ___ Friday morning. (предлог)"
+    answers: ["on"]
+    explain: "Дни и их части требуют on."
+  - q: "We met ___ 2018. (в)"
+    answers: ["in"]
+    explain: "Месяцы и годы требуют in."

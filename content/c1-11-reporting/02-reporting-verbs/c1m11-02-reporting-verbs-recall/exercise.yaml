@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He undertook ___ (investigate)."
+    answers: ["to investigate"]
+    explain: "Угроза и обязательство здесь выражены инфинитивом."
+  - q: "We congratulated her ___ qualifying."
+    answers: ["on","upon"]
+    explain: "Повод для поздравления вводит on."
+  - q: "He blamed us ___ the delay."
+    answers: ["for"]
+    explain: "Blame связывает человека с поступком через for."
+  - q: "He dissuaded me ___ resigning."
+    answers: ["from"]
+    explain: "После адресата from вводит нежелательное действие."
+  - q: "She accused him ___ lying."
+    answers: ["of"]
+    explain: "Accuse требует of."

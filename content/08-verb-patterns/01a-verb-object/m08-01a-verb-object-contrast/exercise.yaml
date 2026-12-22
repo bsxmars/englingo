@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I want ___ to lead."
+    options: ["he","him"]
+    answer: 1
+    explain: "Перед инфинитивом нужен объектный падеж."
+  - q: "I expect you ___."
+    options: ["to pay","paying"]
+    answer: 0
+    explain: "Expect с дополнением требует to."
+  - q: "Do you mind me ___?"
+    options: ["asking","to ask"]
+    answer: 0
+    explain: "После mind нужен герундий."
+  - q: "I saw him ___."
+    options: ["fall","to fall"]
+    answer: 0
+    explain: "Целое событие после глагола восприятия допускает инфинитив без to."
+  - q: "I caught him ___."
+    options: ["lying","to lie"]
+    answer: 0
+    explain: "Catch someone doing означает «застать за действием»."

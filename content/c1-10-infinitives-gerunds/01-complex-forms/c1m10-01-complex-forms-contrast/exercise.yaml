@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "He seems ___ vanished."
+    options: ["to has","to have"]
+    answer: 1
+    explain: "Действие раньше наблюдения требует to have с причастием."
+  - q: "We expect ___ consulted."
+    options: ["being","to be"]
+    answer: 1
+    explain: "После expect и hope возможен пассивный инфинитив."
+  - q: "She denied ___ leaked it."
+    options: ["to have","having"]
+    answer: 1
+    explain: "Having с причастием подчёркивает предшествование."
+  - q: "He pretended ___ asleep."
+    options: ["being","to be"]
+    answer: 1
+    explain: "Pretend требует инфинитива, для процесса добавляем be и -ing."
+  - q: "I resent ___ ignored."
+    options: ["being","be"]
+    answer: 0
+    explain: "После resent пассив строим с being."

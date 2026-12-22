@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "An increase ___ £6. (величина прироста)"
+    answers: ["of"]
+    explain: "Of вводит размер изменения."
+  - q: "They complied ___ regulations."
+    answers: ["with"]
+    explain: "Comply требует with."
+  - q: "They're capable ___ more."
+    answers: ["of"]
+    explain: "После capable нужен of."
+  - q: "A decline ___ sales. (показатель)"
+    answers: ["in"]
+    explain: "In указывает, что именно меняется."
+  - q: "I object ___ waiting."
+    answers: ["to"]
+    explain: "Object to требует предлога перед герундием."

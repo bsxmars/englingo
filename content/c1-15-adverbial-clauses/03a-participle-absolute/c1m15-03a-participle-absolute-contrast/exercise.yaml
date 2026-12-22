@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ finished, we left."
+    options: ["Having","Have"]
+    answer: 0
+    explain: "Having отмечает предшествование."
+  - q: "Having ___ warned, we withdrew."
+    options: ["been","being"]
+    answer: 0
+    explain: "Перфектное пассивное причастие включает been."
+  - q: "Weather ___, we'll sail."
+    options: ["permitted","permitting"]
+    answer: 1
+    explain: "У абсолютного оборота есть собственный субъект."
+  - q: "___ his eyes closed, he waited."
+    options: ["By","With"]
+    answer: 1
+    explain: "With вводит сопутствующее состояние."
+  - q: "Walking home, ___ a rainbow."
+    options: ["I noticed","the path revealed"]
+    answer: 0
+    explain: "Скрытый субъект оборота должен совпасть с исполнителем главного действия."

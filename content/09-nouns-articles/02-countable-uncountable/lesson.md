@@ -171,3 +171,9 @@ explain: "**few** без артикля — «мало, почти никто».
 
 ```exercise m09-countable-error
 ```
+
+```exercise m09-02-countable-uncountable-contrast
+```
+
+```exercise m09-02-countable-uncountable-recall
+```

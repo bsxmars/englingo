@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ it matters is unclear."
+    options: ["If","Whether"]
+    answer: 1
+    explain: "В придаточном подлежащем выбираем whether."
+  - q: "I can't decide ___ to appeal."
+    options: ["if","whether"]
+    answer: 1
+    explain: "Перед to-инфинитивом требуется whether."
+  - q: "Tell me ___ of these fits."
+    options: ["what","which"]
+    answer: 1
+    explain: "Ограниченный набор с of требует which."
+  - q: "Show me ___ to register."
+    options: ["that","how"]
+    answer: 1
+    explain: "How с инфинитивом обозначает способ."
+  - q: "___ or not he agrees, we'll go."
+    options: ["Whether","If"]
+    answer: 0
+    explain: "Перед or not употребляем whether."

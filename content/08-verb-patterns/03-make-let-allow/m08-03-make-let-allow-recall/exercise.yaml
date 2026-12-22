@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Will they allow me ___ (enter)?"
+    answers: ["to enter"]
+    explain: "Allow с адресатом требует to."
+  - q: "This is hard ___ explain."
+    answers: ["to"]
+    explain: "После оценки сложности ставим инфинитив."
+  - q: "You made me ___ (jump)."
+    answers: ["jump"]
+    explain: "Активное make требует инфинитива без to."
+  - q: "I was made ___ (apologise)."
+    answers: ["to apologise","to apologize"]
+    explain: "В пассиве make требует to."
+  - q: "Let her ___ (speak)."
+    answers: ["speak"]
+    explain: "После let нет to."

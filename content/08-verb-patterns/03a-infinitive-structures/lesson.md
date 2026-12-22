@@ -2,6 +2,7 @@
 title: "Инфинитив и -ing: особые конструкции"
 book: [66, 68, 71, 73, 74, 75]
 sources:
+  - {title: "British Council · Different uses of 'used to'", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to"}
   - {title: "Oxford Practice Grammar — question word + to-infinitive, for + to-infinitive, see it happen, ing-form structures", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Gerunds and Infinitives (3)", url: "https://www.perfect-english-grammar.com/gerunds-and-infinitives-exercise-3.html"}
   - {title: "Perfect English Grammar: Gerunds and Infinitives (4)", url: "https://www.perfect-english-grammar.com/gerunds-and-infinitives-exercise-4.html"}
@@ -136,4 +137,10 @@ explain: "Оцениваем поведение человека → **of you**.
 Напоследок — найди и исправь ошибки во всех шести конструкциях.
 
 ```exercise m08-structures-error
+```
+
+```exercise m08-03a-infinitive-structures-contrast
+```
+
+```exercise m08-03a-infinitive-structures-recall
 ```

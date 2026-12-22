@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Leo, ___ aunt lives here, stayed."
+    answers: ["whose"]
+    explain: "Whose связывает человека с родственником."
+  - q: "Bath, ___ I once lived, is nearby."
+    answers: ["where","in which"]
+    explain: "Where обозначает место действия внутри пояснения."
+  - q: "Our shed, ___ faces west, is empty."
+    answers: ["which"]
+    explain: "После запятой о предмете ставим which."
+  - q: "He quit, ___ surprised us all."
+    answers: ["which"]
+    explain: "Which может комментировать весь факт."
+  - q: "Rui, ___ lives next door, sings."
+    answers: ["who"]
+    explain: "В пояснении о человеке используем who."

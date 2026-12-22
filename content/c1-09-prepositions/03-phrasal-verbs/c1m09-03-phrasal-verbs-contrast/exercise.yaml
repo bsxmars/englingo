@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We ruled ___."
+    options: ["out it","it out"]
+    answer: 1
+    explain: "Местоимение стоит перед отделяемой частицей."
+  - q: "We came ___ by chance."
+    options: ["across it","it across"]
+    answer: 0
+    explain: "Come across не разделяется."
+  - q: "They called ___ the talks. (отменили)"
+    options: ["off","on"]
+    answer: 0
+    explain: "Call off означает отмену."
+  - q: "We put ___ delays."
+    options: ["with up","up with"]
+    answer: 1
+    explain: "В put up with порядок фиксирован."
+  - q: "They carried ___ a survey."
+    options: ["away","out"]
+    answer: 1
+    explain: "Carry out означает проведение работы."

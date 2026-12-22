@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It's vital ___ us to attend."
+    options: ["of","for"]
+    answer: 1
+    explain: "For вводит исполнителя действия."
+  - q: "It was kind ___ you to call."
+    options: ["of","for"]
+    answer: 0
+    explain: "Of вводит человека, чьё поведение оценивают."
+  - q: "I don't know how ___ start."
+    options: ["to","for"]
+    answer: 0
+    explain: "После вопросительного слова возможен инфинитив с to."
+  - q: "It's worth ___."
+    options: ["trying","to try"]
+    answer: 0
+    explain: "После worth ставим -ing."
+  - q: "I'm used to ___."
+    options: ["sharing","share"]
+    answer: 0
+    explain: "В be used to предлог требует герундия."

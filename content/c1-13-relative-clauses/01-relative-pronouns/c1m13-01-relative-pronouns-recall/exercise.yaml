@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She relented, ___ surprised everyone."
+    answers: ["which"]
+    explain: "Which комментирует всё событие."
+  - q: "The law ___ protects them changed."
+    answers: ["that","which"]
+    explain: "Если предмет уже назван, его можно уточнить через that или which."
+  - q: "My tutor, ___ lives nearby, came."
+    answers: ["who"]
+    explain: "В пояснении о человеке ставим who."
+  - q: "Those ___ qualify may apply."
+    answers: ["who","that"]
+    explain: "Those who вводит группу людей."
+  - q: "The witness from ___ we heard withdrew. (формально)"
+    answers: ["whom"]
+    explain: "После предлога о человеке ставим whom."

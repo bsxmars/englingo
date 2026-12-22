@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "A restriction ___ exports remains."
+    answers: ["on"]
+    explain: "Объект ограничения вводит on."
+  - q: "He was robbed ___ his savings."
+    answers: ["of"]
+    explain: "После объекта глаголов лишения нужен of."
+  - q: "It results ___ poor planning. (причина)"
+    answers: ["from"]
+    explain: "Источник после stem или result вводит from."
+  - q: "She's accustomed ___ scrutiny."
+    answers: ["to"]
+    explain: "В обоих сочетаниях to — предлог."
+  - q: "They refrained ___ commenting."
+    answers: ["from"]
+    explain: "Воздержание выражают через from."

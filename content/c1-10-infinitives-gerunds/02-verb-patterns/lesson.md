@@ -98,3 +98,9 @@ explain: "Без объекта после *allow* — герундий: **allow
 
 ```exercise c1m10-verb-pairs-choice
 ```
+
+```exercise c1m10-02-verb-patterns-contrast
+```
+
+```exercise c1m10-02-verb-patterns-recall
+```

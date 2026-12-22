@@ -122,3 +122,9 @@ explain: "Конкретный инструмент с артиклем → **wi
 
 ```exercise c1m09-movement-error
 ```
+
+```exercise c1m09-02-movement-connections-contrast
+```
+
+```exercise c1m09-02-movement-connections-recall
+```

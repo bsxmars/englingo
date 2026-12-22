@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "“I can help.” He said he ___ help. (сдвиг)"
+    options: ["could","may"]
+    answer: 0
+    explain: "Can переходит в could."
+  - q: "“I may join.” She said she ___ join. (сдвиг)"
+    options: ["might","must"]
+    answer: 0
+    explain: "May при сдвиге даёт might."
+  - q: "“I must go.” He said he ___ to go. (тогда)"
+    options: ["had","has"]
+    answer: 0
+    explain: "Прошлую обязанность передаём через had to."
+  - q: "He said I ___ rest."
+    options: ["shoulded","should"]
+    answer: 1
+    explain: "Should при пересказе сохраняется."
+  - q: "She said she'd travel if she ___ afford it. (гипотеза)"
+    options: ["could","can"]
+    answer: 0
+    explain: "В гипотезах и после wish форму прошедшего при пересказе можно сохранить."

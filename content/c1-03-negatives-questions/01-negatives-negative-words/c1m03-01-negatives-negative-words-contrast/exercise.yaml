@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Hardly ___ objected."
+    options: ["no one","anyone"]
+    answer: 1
+    explain: "После слов с отрицательным смыслом выбираем any."
+  - q: "Neither witness ___ credible. (никому не верю)"
+    options: ["wasn't","was"]
+    answer: 1
+    explain: "Neither уже содержит отрицание."
+  - q: "No longer ___ practise."
+    options: ["does she","she does"]
+    answer: 0
+    explain: "Начальное отрицание вызывает инверсию."
+  - q: "We saw ___. (ничего)"
+    options: ["nothing","anything"]
+    answer: 0
+    explain: "В стандартном английском обычно достаточно одного отрицания."
+  - q: "Not a ___ vote was cast."
+    options: ["single","only"]
+    answer: 0
+    explain: "Not a single усиливает отрицание."

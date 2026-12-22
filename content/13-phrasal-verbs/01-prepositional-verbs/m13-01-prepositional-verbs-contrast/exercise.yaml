@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Wait ___ us."
+    options: ["for","to"]
+    answer: 0
+    explain: "Wait вводит объект через for."
+  - q: "It depends ___ you."
+    options: ["on","of"]
+    answer: 0
+    explain: "Зависимость выражает depend on."
+  - q: "Thank her ___ calling."
+    options: ["of","for"]
+    answer: 1
+    explain: "Причину благодарности вводит for."
+  - q: "Listen ___ me."
+    options: ["to","at"]
+    answer: 0
+    explain: "Listen требует to перед объектом."
+  - q: "This belongs ___ Kim."
+    options: ["to","for"]
+    answer: 0
+    explain: "Владельца вводит to."

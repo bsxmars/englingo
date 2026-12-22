@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We got ___ (catch) in a storm."
+    answers: ["caught"]
+    explain: "Нежелательное событие выражает get с причастием."
+  - q: "We had the roof ___ (inspect)."
+    answers: ["inspected"]
+    explain: "Объект услуги сопровождает причастие."
+  - q: "The floor needs ___ (polish, одно слово)."
+    answers: ["polishing"]
+    explain: "После need герундий может иметь пассивный смысл."
+  - q: "I got him ___ (sign)."
+    answers: ["to sign"]
+    explain: "Get с исполнителем требует to."
+  - q: "We had Jo ___ (verify) it."
+    answers: ["verify"]
+    explain: "Have с исполнителем требует инфинитива без to."

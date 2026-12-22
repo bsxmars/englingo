@@ -95,3 +95,9 @@ explain: "**bitterly disappointed** — классическая коллока�
 
 ```exercise c1m17-collocations-error
 ```
+
+```exercise c1m17-01-collocations-contrast
+```
+
+```exercise c1m17-01-collocations-recall
+```

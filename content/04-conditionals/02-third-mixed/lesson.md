@@ -2,6 +2,7 @@
 title: "Если бы тогда: third и mixed conditionals"
 book: [146, 147]
 sources:
+  - {title: "British Council · Conditionals: third and mixed", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"}
   - {title: "Oxford Practice Grammar — third conditional и смешанные условные", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Third Conditional", url: "https://www.perfect-english-grammar.com/third-conditional-exercise-1.html"}
   - {title: "Perfect English Grammar: First, Second and Third Conditionals", url: "https://www.perfect-english-grammar.com/first-second-third-conditionals-exercise.html"}
@@ -143,4 +144,10 @@ explain: "Обе части о прошлом → third conditional: **had asked
 ```
 
 ```exercise m04-third-mixed-error
+```
+
+```exercise m04-02-third-mixed-contrast
+```
+
+```exercise m04-02-third-mixed-recall
 ```

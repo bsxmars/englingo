@@ -2,6 +2,7 @@
 title: "Necessity, deduction, obligation"
 book: [308, 309, 310]
 sources:
+  - {title: "British Council · Modals: probability", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/modals-probability"}
   - {title: "Oxford Practice Grammar Advanced — necessity, deduction и obligation", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: modal verbs of obligation", url: "https://www.perfect-english-grammar.com/modal-verbs-of-obligation-exercise-1.html"}
   - {title: "Perfect English Grammar: negative modals", url: "https://www.perfect-english-grammar.com/negative-modals-exercise.html"}
@@ -103,4 +104,10 @@ explain: "Отрицательный вывод о прошлом → **can't ha
 ```
 
 ```exercise c1m02-obligation-choice
+```
+
+```exercise c1m02-03-necessity-deduction-obligation-contrast
+```
+
+```exercise c1m02-03-necessity-deduction-obligation-recall
 ```

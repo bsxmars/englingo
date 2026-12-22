@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "That's the reply I waited ___."
+    answers: ["for"]
+    explain: "При опущенном дополнении предлог остаётся в конце."
+  - q: "The day ___ we met was sunny. (вставь связку)"
+    answers: ["when","that","on which"]
+    explain: "Время события можно вводить через when."
+  - q: "The room in ___ we slept was cold."
+    answers: ["which"]
+    explain: "После предлога о предмете ставим which."
+  - q: "The city ___ I was born has changed."
+    answers: ["where","in which"]
+    explain: "Where заменяет сочетание in which."
+  - q: "The artist with ___ I worked retired. (формально)"
+    answers: ["whom"]
+    explain: "После предлога о человеке пишем whom."

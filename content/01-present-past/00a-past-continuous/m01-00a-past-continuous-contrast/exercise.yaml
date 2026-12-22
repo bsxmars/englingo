@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I ___ an apple when the knife slipped."
+    options: ["peeled","was peeling"]
+    answer: 1
+    explain: "Фон события передаёт Past Continuous."
+  - q: "He stood up, ___ and left."
+    options: ["was bowing","bowed"]
+    answer: 1
+    explain: "Последовательность завершённых действий требует Past Simple."
+  - q: "I ___ her immediately."
+    options: ["was recognising","recognised"]
+    answer: 1
+    explain: "Момент узнавания и состояние знания передаём простой формой."
+  - q: "___ they sleeping at midnight?"
+    options: ["Were","Did"]
+    answer: 0
+    explain: "В вопросе с -ing перед подлежащим ставим was или were."
+  - q: "Did you ___ the crash?"
+    options: ["hear","heard"]
+    answer: 0
+    explain: "После did нужна начальная форма."

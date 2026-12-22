@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ it snowed, we went."
+    options: ["Although","Despite"]
+    answer: 0
+    explain: "Перед полным предложением подходит although."
+  - q: "___ the fog, we sailed."
+    options: ["Although","Despite"]
+    answer: 1
+    explain: "Despite принимает именную группу."
+  - q: "In spite ___ the heat, we ran."
+    options: ["for","of"]
+    answer: 1
+    explain: "В сочетании in spite of обязателен of."
+  - q: "Jo walks, ___ I cycle."
+    options: ["despite","whereas"]
+    answer: 1
+    explain: "Whereas и while сопоставляют факты."
+  - q: "It's expensive. ___, it lasts."
+    options: ["However","Despite"]
+    answer: 0
+    explain: "Однако между предложениями передаём через however."

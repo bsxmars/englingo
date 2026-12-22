@@ -62,6 +62,7 @@ async function finish() {
               <h2 class="aura-text aura-text--h3">{{ ex.title }}</h2>
               <Badge v-if="status" :tone="status.tone">{{ status.text }}</Badge>
             </div>
+            <Badge v-if="lesson.exercises.find(e => e.id === ex.id)?.optional">По желанию · на зачёт урока не влияет</Badge>
             <HtmlBlock v-if="intro" class="muted intro" :html="intro" />
             <HtmlBlock v-if="ex.intro" class="task" :html="ex.intro" />
             <HtmlBlock v-if="ex.text" class="reading-text lesson" lang="en" :html="ex.text" />
@@ -113,8 +114,8 @@ async function finish() {
           </button>
         </template>
         <template #next>
-          <RouterLink v-if="next && state.solved" class="aura-btn aura-btn--success next" :to="{ path: `/practice/${lesson.id}`, query: { ex: next.id } }">
-            Следующее упражнение →
+          <RouterLink v-if="next && state.solved" class="aura-btn next" :class="next.optional ? 'aura-btn--secondary' : 'aura-btn--success'" :to="{ path: `/practice/${lesson.id}`, query: { ex: next.id } }">
+            {{ next.optional ? 'Дополнительно' : 'Следующее упражнение' }} →
           </RouterLink>
           <button v-if="lessonSolved" class="aura-btn aura-btn--success finish" type="button" @click="finish">Завершить урок →</button>
         </template>

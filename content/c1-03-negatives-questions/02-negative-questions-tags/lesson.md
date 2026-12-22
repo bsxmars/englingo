@@ -112,3 +112,9 @@ explain: "*Nobody* делает предложение отрицательны�
 
 ```exercise c1m03-neg-questions-transform
 ```
+
+```exercise c1m03-02-negative-questions-tags-contrast
+```
+
+```exercise c1m03-02-negative-questions-tags-recall
+```

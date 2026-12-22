@@ -144,3 +144,9 @@ explain: "Конкретная группа (мои коллеги) → **most o
 
 ```exercise m09-generic-error
 ```
+
+```exercise m09-01a-generic-articles-contrast
+```
+
+```exercise m09-01a-generic-articles-recall
+```

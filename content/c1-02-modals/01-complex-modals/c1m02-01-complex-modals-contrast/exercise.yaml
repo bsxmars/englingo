@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The lock ___ budge, despite repeated attempts."
+    options: ["isn't","won't"]
+    answer: 1
+    explain: "Will not может означать упорный отказ механизма работать."
+  - q: "She may ___ reluctant."
+    options: ["be","is"]
+    answer: 0
+    explain: "После модального ставим начальную форму."
+  - q: "We may have ___."
+    options: ["postponing","to postpone"]
+    answer: 1
+    explain: "Обязанность после may или might выражаем конструкцией have to."
+  - q: "That ___ be the courier. (догадка сейчас)"
+    options: ["will","is going"]
+    answer: 0
+    explain: "Will может передавать уверенную догадку о настоящем."
+  - q: "He wouldn't ___."
+    options: ["budge","to budge"]
+    answer: 0
+    explain: "Wouldn't описывает отказ в прошлом."

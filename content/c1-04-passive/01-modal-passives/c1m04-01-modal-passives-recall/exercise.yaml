@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The claim is ___ reviewed. (процесс)"
+    answers: ["being"]
+    explain: "Процедуру в процессе передаёт being."
+  - q: "It may have ___ withheld."
+    answers: ["been"]
+    explain: "Перфектный пассив требует been."
+  - q: "She seems to ___ ignored. (раньше, Perfect)"
+    answers: ["have been"]
+    explain: "Предшествование передаёт to have been."
+  - q: "The ruling is likely ___ (reverse, пассив)."
+    answers: ["to be reversed"]
+    explain: "Пассивный инфинитив включает to be."
+  - q: "He objects to ___ (quote, пассив)."
+    answers: ["being quoted"]
+    explain: "Пассивный герундий строим с being."

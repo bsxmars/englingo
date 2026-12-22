@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I promise I ___ (not tell, will) anyone."
+    answers: ["will not tell","won't tell"]
+    explain: "Обещание выражаем через will с начальной формой."
+  - q: "I ___ (meet, Continuous) my editor tomorrow."
+    answers: ["am meeting","'m meeting"]
+    explain: "Назначенная встреча допускает Present Continuous."
+  - q: "No volunteers? I ___ first. (go, решение сейчас с will)"
+    answers: ["will go","'ll go"]
+    explain: "Решение принято в момент речи."
+  - q: "___ we share a taxi? (предложение на S)"
+    answers: ["Shall"]
+    explain: "Shall I предлагает помощь, shall we предлагает совместное действие."
+  - q: "Those cups ___ fall! (going to)"
+    answers: ["are going to","'re going to"]
+    explain: "Прогноз по видимым признакам строим с be going to."

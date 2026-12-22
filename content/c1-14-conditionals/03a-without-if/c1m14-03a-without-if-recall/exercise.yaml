@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "On ___ that fees fall, we'll stay. (условие)"
+    answers: ["condition"]
+    explain: "On condition that вводит оговорку."
+  - q: "Take cash in ___ cards aren't accepted."
+    answers: ["case"]
+    explain: "In case вводит предосторожность."
+  - q: "___ costs remain stable, we'll cope. (предполагая, на A)"
+    answers: ["Assuming"]
+    explain: "Assuming вводит рабочую гипотезу."
+  - q: "___ for luck, we'd have failed. (если бы не, на B)"
+    answers: ["But"]
+    explain: "But for заменяет отрицательное условие."
+  - q: "Hurry, ___ we'll miss it. (иначе, на O)"
+    answers: ["otherwise"]
+    explain: "Otherwise подразумевает невыполнение условия."

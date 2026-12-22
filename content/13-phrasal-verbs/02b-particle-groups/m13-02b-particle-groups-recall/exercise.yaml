@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Turn it ___. (сделай громче)"
+    answers: ["up"]
+    explain: "Down уменьшает громкость, up увеличивает."
+  - q: "Keep ___ trying! (продолжай, частица)"
+    answers: ["on"]
+    explain: "On выражает продолжение."
+  - q: "Come ___! (заходи)"
+    answers: ["in"]
+    explain: "In указывает движение внутрь."
+  - q: "Call me ___! (перезвони)"
+    answers: ["back"]
+    explain: "Back выражает ответное действие."
+  - q: "Put it ___! (убери на место, на A)"
+    answers: ["away"]
+    explain: "Away передаёт удаление."

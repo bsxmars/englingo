@@ -129,3 +129,9 @@ explain: "Перед *that*-предложением предлог выпада
 
 ```exercise m12-dependent-order
 ```
+
+```exercise m12-03a-dependent-prepositions-contrast
+```
+
+```exercise m12-03a-dependent-prepositions-recall
+```

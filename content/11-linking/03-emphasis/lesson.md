@@ -2,6 +2,7 @@
 title: "Акцент: cleft sentences, инверсия, усилительное do"
 book: [33, 140]
 sources:
+  - {title: "British Council · Emphasis: cleft sentences, inversion and auxiliaries", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"}
   - {title: "Oxford Practice Grammar — разделы об эмфазе и инверсии", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Inversion", url: "https://www.perfect-english-grammar.com/inversion-exercise-1.html"}
   - {title: "EasySpeak — порядок слов в английском предложении", url: "https://easyspeak.ru/blog/vsyo-o-grammatike/poryadok-slov-v-anglijskom-yazyke-pravila-postroeniya-predlozhenij"}
@@ -128,4 +129,10 @@ explain: "Cleft sentence: **What I need is** … — *What*, а не *That*, и 
 ```
 
 ```exercise m11-emphasis-order
+```
+
+```exercise m11-03-emphasis-contrast
+```
+
+```exercise m11-03-emphasis-recall
 ```

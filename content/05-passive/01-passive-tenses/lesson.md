@@ -2,6 +2,7 @@
 title: "Пассив во всех временах"
 book: [54, 55, 56]
 sources:
+  - {title: "British Council · Passives", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"}
   - {title: "Oxford Practice Grammar — пассивный залог: форма и употребление", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: пассив, упражнение 1", url: "https://www.perfect-english-grammar.com/passive-exercise-1.html"}
   - {title: "Perfect English Grammar: пассив, упражнение 2", url: "https://www.perfect-english-grammar.com/passive-exercise-2.html"}
@@ -184,4 +185,10 @@ explain: "Арестовывает всегда полиция — исполн�
 И пассив о прошлом с модальными, вопросы в пассиве.
 
 ```exercise m05-modal-past-passive-gap
+```
+
+```exercise m05-01-passive-tenses-contrast
+```
+
+```exercise m05-01-passive-tenses-recall
 ```

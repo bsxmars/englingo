@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It's ___ use arguing. (бесполезно)"
+    answers: ["no"]
+    explain: "No определяет существительное в устойчивой конструкции."
+  - q: "Please do ___ in writing. (замена действия)"
+    answers: ["so"]
+    explain: "Do so заменяет действие."
+  - q: "As ___ as I'm concerned, it's over. (что касается)"
+    answers: ["far"]
+    explain: "As far as ограничивает область утверждения."
+  - q: "It happened ___ chance. (случайно)"
+    answers: ["by"]
+    explain: "Намеренность передаёт on purpose, случайность — by chance."
+  - q: "Little, if ___, remained. (если вообще что-то)"
+    answers: ["anything","any"]
+    explain: "С if возможны any и его производные."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "How ___ luggage?"
+    options: ["many","much"]
+    answer: 1
+    explain: "Неисчисляемое требует much."
+  - q: "How ___ suitcases?"
+    options: ["much","many"]
+    answer: 1
+    explain: "Множественное число требует many."
+  - q: "We have a ___ coins."
+    options: ["few","little"]
+    answer: 0
+    explain: "A few сочетается с исчисляемыми."
+  - q: "Add a ___ salt."
+    options: ["little","few"]
+    answer: 0
+    explain: "A little указывает на небольшое количество вещества."
+  - q: "A ___ of news."
+    options: ["few","piece"]
+    answer: 1
+    explain: "Единицу выделяем через piece of."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "A wise ___."
+    options: ["decide","decision"]
+    answer: 1
+    explain: "Decide образует существительное decision."
+  - q: "Rapid ___."
+    options: ["growth","grow"]
+    answer: 0
+    explain: "Grow образует growth с суффиксом -th."
+  - q: "An ___ painted it."
+    options: ["artistic","artist"]
+    answer: 1
+    explain: "Суффикс -ist называет человека."
+  - q: "A useful ___."
+    options: ["improve","improvement"]
+    answer: 1
+    explain: "Суффикс -ment образует существительное."
+  - q: "Her ___ helped."
+    options: ["kindness","kind"]
+    answer: 0
+    explain: "Абстрактный признак выражает -ness."

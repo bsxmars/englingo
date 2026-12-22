@@ -2,6 +2,7 @@
 title: "Фразовые глаголы C1: смысл, порядок слов, регистр"
 book: [1009]
 sources:
+  - {title: "British Council · Word order in phrasal verbs", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs"}
   - {title: "Oxford Practice Grammar Advanced — Phrasal verbs", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: фразовые глаголы, упражнение 2", url: "https://www.perfect-english-grammar.com/phrasal-verbs-exercise-2.html"}
   - {title: "Perfect English Grammar: фразовые глаголы, упражнение 3", url: "https://www.perfect-english-grammar.com/phrasal-verbs-exercise-3.html"}
@@ -105,4 +106,10 @@ explain: "В официальном письме — однословный гл
 ```
 
 ```exercise c1m09-phrasal-transform
+```
+
+```exercise c1m09-03-phrasal-verbs-contrast
+```
+
+```exercise c1m09-03-phrasal-verbs-recall
 ```

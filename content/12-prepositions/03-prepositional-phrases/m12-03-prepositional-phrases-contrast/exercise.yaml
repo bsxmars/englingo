@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I'm proud ___ you."
+    options: ["of","for"]
+    answer: 0
+    explain: "Proud сочетается с of."
+  - q: "What's the reason ___ this?"
+    options: ["for","of"]
+    answer: 0
+    explain: "Причину вводит reason for."
+  - q: "We're ___ holiday."
+    options: ["in","on"]
+    answer: 1
+    explain: "В этих устойчивых сочетаниях нужен on."
+  - q: "It's ___ danger."
+    options: ["on","in"]
+    answer: 1
+    explain: "Состояние здесь выражает in."
+  - q: "An answer ___ my question."
+    options: ["to","for"]
+    answer: 0
+    explain: "После answer и solution ставим to."

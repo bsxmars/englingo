@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The coast lies ___ the hills. (за, на B)"
+    answers: ["beyond"]
+    explain: "Beyond означает «по ту сторону»."
+  - q: "It lies ___ two lakes. (между)"
+    answers: ["between"]
+    explain: "Among описывает окружение, between — отдельные ориентиры."
+  - q: "___ the end we agreed. (в итоге)"
+    answers: ["In"]
+    explain: "At the end of указывает точку, in the end — итог."
+  - q: "Pay ___ ten days. (в течение, на W)"
+    answers: ["within"]
+    explain: "Within ограничивает срок выполнения."
+  - q: "We arrived ___ time to help. (успели)"
+    answers: ["in"]
+    explain: "On time значит «по расписанию», in time — «вовремя для цели»."

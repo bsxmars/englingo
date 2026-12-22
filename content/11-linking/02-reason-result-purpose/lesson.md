@@ -194,3 +194,9 @@ explain: "Период жизни → **when**. *As I was a child* читает�
 
 ```exercise m11-as-choice
 ```
+
+```exercise m11-02-reason-result-purpose-contrast
+```
+
+```exercise m11-02-reason-result-purpose-recall
+```

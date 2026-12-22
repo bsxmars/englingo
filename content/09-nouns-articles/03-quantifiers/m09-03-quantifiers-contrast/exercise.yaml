@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I haven't ___ cash."
+    options: ["no","any"]
+    answer: 1
+    explain: "При отрицании с глаголом выбираем any."
+  - q: "___ twins swim."
+    options: ["Either","Both"]
+    answer: 1
+    explain: "Both охватывает двоих."
+  - q: "___ child gets one."
+    options: ["Each","All"]
+    answer: 0
+    explain: "Each и every требуют единственного числа."
+  - q: "___ of us knew."
+    options: ["None","No"]
+    answer: 0
+    explain: "Перед of ставим none."
+  - q: "___ route works."
+    options: ["Neither","Both"]
+    answer: 0
+    explain: "Neither исключает оба варианта."

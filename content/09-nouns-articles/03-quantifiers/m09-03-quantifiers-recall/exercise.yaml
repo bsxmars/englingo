@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ seat is taken. (каждое)"
+    answers: ["Every","Each"]
+    explain: "Each и every требуют единственного числа."
+  - q: "___ of them came. (никто)"
+    answers: ["None"]
+    explain: "Перед of ставим none."
+  - q: "___ option fits. (ни один из двух)"
+    answers: ["Neither"]
+    explain: "Neither исключает оба варианта."
+  - q: "We don't have ___ chairs. (ни одного, any или no)"
+    answers: ["any"]
+    explain: "При отрицании с глаголом выбираем any."
+  - q: "___ sisters sing. (обе)"
+    answers: ["Both"]
+    explain: "Both охватывает двоих."

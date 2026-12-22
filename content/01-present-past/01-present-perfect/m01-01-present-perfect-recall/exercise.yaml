@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "When ___ (you / find) your ring yesterday?"
+    answers: ["did you find"]
+    explain: "Вопрос о конкретном моменте прошлого строим с did."
+  - q: "She hasn't danced ___ six months. (длительность)"
+    answers: ["for"]
+    explain: "Since указывает начало, for измеряет период."
+  - q: "I ___ (ride) a camel in 2021."
+    answers: ["rode"]
+    explain: "Законченный период требует Past Simple."
+  - q: "Sam has ___ to Rome twice and is back home. (be)"
+    answers: ["been"]
+    explain: "Gone означает, что человека ещё нет дома, been описывает поездку с возвращением."
+  - q: "It's the first time we ___ (see) snow."
+    answers: ["have seen","'ve seen"]
+    explain: "Первый опыт к настоящему моменту выражаем через Present Perfect."

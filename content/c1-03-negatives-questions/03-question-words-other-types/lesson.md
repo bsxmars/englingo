@@ -110,3 +110,9 @@ explain: "После предлога в начале вопроса — тол�
 
 ```exercise c1m03-question-words-choice
 ```
+
+```exercise c1m03-03-question-words-other-types-contrast
+```
+
+```exercise c1m03-03-question-words-other-types-recall
+```

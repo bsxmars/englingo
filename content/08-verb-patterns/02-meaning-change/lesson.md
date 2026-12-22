@@ -169,3 +169,9 @@ explain: "**stop to** + цель: остановился, **чтобы** пог�
 
 ```exercise m08-prefer-gap
 ```
+
+```exercise m08-02-meaning-change-contrast
+```
+
+```exercise m08-02-meaning-change-recall
+```

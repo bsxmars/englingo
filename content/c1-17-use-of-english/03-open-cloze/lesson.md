@@ -65,3 +65,9 @@ explain: "**let alone** — «не говоря уже о». Фраза фикс
 
 ```exercise c1m17-open-cloze-error
 ```
+
+```exercise c1m17-03-open-cloze-contrast
+```
+
+```exercise c1m17-03-open-cloze-recall
+```

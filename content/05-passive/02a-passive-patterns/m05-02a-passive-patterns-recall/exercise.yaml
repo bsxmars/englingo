@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "They were ___ (ask, с частицей) stay."
+    answers: ["asked to"]
+    explain: "После причастия told или asked ставим инфинитив с to."
+  - q: "We were made ___ (leave)."
+    answers: ["to leave"]
+    explain: "В пассиве после made возвращается to."
+  - q: "She was heard ___ laugh. (инфинитив)"
+    answers: ["to"]
+    explain: "После seen и heard инфинитив в пассиве требует to."
+  - q: "We elected Mia captain. → Mia ___ captain."
+    answers: ["was elected"]
+    explain: "После elect можно сразу назвать должность."
+  - q: "The matter was dealt ___."
+    answers: ["with"]
+    explain: "В пассиве сохраняем предлог глагола."

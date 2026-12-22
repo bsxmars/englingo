@@ -135,3 +135,9 @@ explain: "В *borrow whatever you need* придаточное — дополн�
 
 ```exercise c1m13-ever-error
 ```
+
+```exercise c1m13-03a-ever-words-contrast
+```
+
+```exercise c1m13-03a-ever-words-recall
+```

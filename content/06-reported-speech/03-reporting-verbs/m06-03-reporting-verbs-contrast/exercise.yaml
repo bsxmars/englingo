@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "He suggested ___."
+    options: ["to cycle","cycling"]
+    answer: 1
+    explain: "После suggest без придаточного нужен герундий."
+  - q: "She refused ___ comment."
+    options: ["to","for"]
+    answer: 0
+    explain: "Refuse и agree требуют инфинитива с to."
+  - q: "I apologised ___ leaving."
+    options: ["for","of"]
+    answer: 0
+    explain: "Причину извинения вводит for."
+  - q: "They accused me ___ lying."
+    options: ["for","of"]
+    answer: 1
+    explain: "Модель обвинения — accuse someone of doing."
+  - q: "Mia reminded us ___ vote."
+    options: ["to","that"]
+    answer: 0
+    explain: "После адресата идёт инфинитив, отрицание ставим перед to."

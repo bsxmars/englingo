@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ audible. (bare, едва)"
+    answers: ["Barely"]
+    explain: "Barely смягчает признак до порога восприятия."
+  - q: "___ more efficient. (гораздо, на F)"
+    answers: ["Far"]
+    explain: "Far усиливает сравнение."
+  - q: "___ probable. (high, весьма)"
+    answers: ["Highly"]
+    explain: "Вероятность часто усиливают через highly."
+  - q: "___ disappointed. (deep)"
+    answers: ["Deeply"]
+    explain: "Эмоциональную реакцию усиливает deeply."
+  - q: "___ absurd. (utter)"
+    answers: ["Utterly"]
+    explain: "Utterly усиливает резкую оценку."

@@ -111,3 +111,9 @@ explain: "**neither apologised nor offered** — глагол и глагол. �
 
 ```exercise c1m01-clauses-order
 ```
+
+```exercise c1m01-01a-complex-sentences-contrast
+```
+
+```exercise c1m01-01a-complex-sentences-recall
+```

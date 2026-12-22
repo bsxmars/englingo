@@ -110,3 +110,9 @@ explain: "После **neither of** в формальном стиле — гл�
 
 ```exercise c1m06-all-each-transform
 ```
+
+```exercise c1m06-02-all-each-either-contrast
+```
+
+```exercise c1m06-02-all-each-either-recall
+```

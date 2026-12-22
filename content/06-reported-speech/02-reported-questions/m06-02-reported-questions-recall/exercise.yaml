@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He asked us ___ sit down."
+    answers: ["to"]
+    explain: "Просьба или приказ с адресатом требуют to."
+  - q: "He asked where ___ (we / work, Past Simple)."
+    answers: ["we worked"]
+    explain: "Внутри вопроса ставим подлежащее перед глаголом."
+  - q: "He asked who ___ (break, Past Simple) it."
+    answers: ["broke"]
+    explain: "Who уже занимает место подлежащего."
+  - q: "She asked ___ I was ready. (да или нет)"
+    answers: ["if","whether"]
+    explain: "Общий вопрос вводят if или whether."
+  - q: "She asked me ___ shout. (не кричать)"
+    answers: ["not to"]
+    explain: "Отрицательная просьба строится с not to."

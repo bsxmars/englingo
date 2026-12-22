@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "He asked ___ to proceed."
+    options: ["that","whether"]
+    answer: 1
+    explain: "Перед инфинитивом употребляем whether."
+  - q: "They asked how much ___."
+    options: ["did it cost","it cost"]
+    answer: 1
+    explain: "Косвенный вопрос сохраняет прямой порядок."
+  - q: "She ordered us ___."
+    options: ["withdrawing","to withdraw"]
+    answer: 1
+    explain: "Приказ с адресатом требует to."
+  - q: "I advised ___ until dawn."
+    options: ["to wait","waiting"]
+    answer: 1
+    explain: "Без адресата совет допускает герундий."
+  - q: "He warned me ___ signing."
+    options: ["against","to"]
+    answer: 0
+    explain: "Warn against вводит действие через -ing."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I had my coat ___."
+    options: ["cleaned","clean"]
+    answer: 0
+    explain: "После объекта услуги ставим причастие."
+  - q: "We got the lock ___."
+    options: ["change","changed"]
+    answer: 1
+    explain: "Get с объектом и причастием обозначает заказ услуги."
+  - q: "It ___ said that he sings."
+    options: ["is","has"]
+    answer: 0
+    explain: "Безличный пересказ начинается с it и пассива."
+  - q: "He is thought ___ live here."
+    options: ["to","for"]
+    answer: 0
+    explain: "Одновременность передаёт простой инфинитив."
+  - q: "She is said ___ resigned."
+    options: ["to had","to have"]
+    answer: 1
+    explain: "Более раннее событие требует перфектного инфинитива."

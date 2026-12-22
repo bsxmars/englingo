@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She blamed ___ for the loss."
+    options: ["herself","her own"]
+    answer: 0
+    explain: "Субъект и объект совпадают."
+  - q: "The partners trust each ___."
+    options: ["other","another"]
+    answer: 0
+    explain: "Для взаимности нужны each other или one another."
+  - q: "I wrote it ___."
+    options: ["myself","me"]
+    answer: 0
+    explain: "Возвратная форма усиливает исполнителя."
+  - q: "The rent exceeds ___ of nearby flats."
+    options: ["that","those"]
+    answer: 0
+    explain: "That и those заменяют существительное с учётом числа."
+  - q: "One must defend ___ rights."
+    options: ["ones","one's"]
+    answer: 1
+    explain: "Формальное one имеет формы one's и oneself."

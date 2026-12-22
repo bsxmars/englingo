@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "A ___ driver."
+    options: ["carefully","careful"]
+    answer: 1
+    explain: "Перед существительным нужен признак на -ful."
+  - q: "Drive ___."
+    options: ["careful","carefully"]
+    answer: 1
+    explain: "Способ действия передаёт наречие на -ly."
+  - q: "A ___ sign."
+    options: ["hopefully","hopeful"]
+    answer: 1
+    explain: "Суффикс -ful образует прилагательное."
+  - q: "A ___ tool."
+    options: ["useless","uselessly"]
+    answer: 0
+    explain: "Отсутствие качества выражает -less."
+  - q: "She smiled ___."
+    options: ["happy","happily"]
+    answer: 1
+    explain: "Перед -ly конечная y переходит в i."

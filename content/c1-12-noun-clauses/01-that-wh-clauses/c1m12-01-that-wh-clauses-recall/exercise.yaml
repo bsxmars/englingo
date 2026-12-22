@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We argued over ___ to proceed. (стоит ли)"
+    answers: ["whether"]
+    explain: "После предлога выбираем whether."
+  - q: "Nobody knows where ___ (it / go, Past Simple)."
+    answers: ["it went"]
+    explain: "Вложенный вопрос имеет прямой порядок."
+  - q: "___ she wrote was moving. (то, что)"
+    answers: ["What"]
+    explain: "What совмещает связку и объект действия."
+  - q: "What we need ___ (be, сейчас) clarity."
+    answers: ["is"]
+    explain: "Перед единственным понятием здесь ставим is."
+  - q: "___ she lied is clear. (один союз)"
+    answers: ["That"]
+    explain: "That вводит полное сообщение."

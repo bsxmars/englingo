@@ -2,6 +2,7 @@
 title: "Вопросы, приказы, просьбы, советы и мнения"
 book: [1204, 1205]
 sources:
+  - {title: "British Council · Patterns with reporting verbs", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"}
   - {title: "Oxford Practice Grammar Advanced — косвенные вопросы, приказы, просьбы, советы", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: reported speech, упражнение 7", url: "https://www.perfect-english-grammar.com/reported-speech-exercise-7.html"}
   - {title: "Perfect English Grammar: indirect questions, упражнение 2", url: "https://www.perfect-english-grammar.com/indirect-questions-exercise-2.html"}
@@ -109,4 +110,10 @@ explain: "Требование после *insist that* → сослагател
 ```
 
 ```exercise c1m11-questions-orders-error
+```
+
+```exercise c1m11-03-questions-orders-contrast
+```
+
+```exercise c1m11-03-questions-orders-recall
 ```

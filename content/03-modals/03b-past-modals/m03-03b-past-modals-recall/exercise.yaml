@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He must have ___ (see) us."
+    answers: ["seen"]
+    explain: "Вывод о прошлом требует перфектной формы."
+  - q: "I ___ have rushed. (зря, need)"
+    answers: ["needn't","need not"]
+    explain: "Needn't have означает, что действие было лишним."
+  - q: "We would have ___ (stay) longer."
+    answers: ["stayed"]
+    explain: "Would have с причастием даёт нереальный результат."
+  - q: "I should have ___ (go) earlier."
+    answers: ["gone"]
+    explain: "Упрёк или сожаление требует третьей формы после have."
+  - q: "You could ___ asked me."
+    answers: ["have"]
+    explain: "Could have описывает упущенную возможность."

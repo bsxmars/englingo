@@ -2,6 +2,7 @@
 title: "Сравнения: comparatives, superlatives, as … as"
 book: [110, 111, 112]
 sources:
+  - {title: "British Council · Modifying comparatives", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modifying-comparatives"}
   - {title: "Oxford Practice Grammar — сравнительная и превосходная степени", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: сравнительная степень", url: "https://www.perfect-english-grammar.com/comparative-adjectives-exercise-1.html"}
   - {title: "Perfect English Grammar: превосходная степень", url: "https://www.perfect-english-grammar.com/superlatives-exercise-1.html"}
@@ -168,4 +169,10 @@ explain: "**The** + comparative, **the** + comparative. *soon* — коротк�
 ```
 
 ```exercise m10-as-as-gap
+```
+
+```exercise m10-03-comparatives-contrast
+```
+
+```exercise m10-03-comparatives-recall
 ```

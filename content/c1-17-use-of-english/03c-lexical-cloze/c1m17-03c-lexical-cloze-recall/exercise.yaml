@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Take the weather into ___. (в расчёт)"
+    answers: ["account","consideration"]
+    explain: "Take into account означает учитывать."
+  - q: "It ___ to be seen whether it works. (оставаться, Present Simple)"
+    answers: ["remains"]
+    explain: "It remains to be seen оставляет вопрос открытым."
+  - q: "He ___ an objection. (возразил, Past Simple, на R)"
+    answers: ["raised"]
+    explain: "Raise принимает прямое дополнение."
+  - q: "The campaign gained ___. (обороты, на M)"
+    answers: ["momentum"]
+    explain: "Gain momentum означает набирать обороты."
+  - q: "Our deal ___ through. (сорвалась, Past Simple, на F)"
+    answers: ["fell"]
+    explain: "Fall through означает срыв договорённости."

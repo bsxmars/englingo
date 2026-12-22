@@ -114,3 +114,9 @@ explain: "Вставка идёт после *that*, поэтому первая
 
 ```exercise c1m12-subjunctive-order
 ```
+
+```exercise c1m12-03-subjunctive-uses-contrast
+```
+
+```exercise c1m12-03-subjunctive-uses-recall
+```

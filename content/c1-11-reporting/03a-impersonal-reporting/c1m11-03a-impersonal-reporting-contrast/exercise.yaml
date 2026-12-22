@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ to the report, costs rose."
+    options: ["Accordance","According"]
+    answer: 1
+    explain: "According to вводит источник."
+  - q: "The firm is ___ to owe millions."
+    options: ["said","saying"]
+    answer: 0
+    explain: "Личный пассив сообщения допускает инфинитив."
+  - q: "The fund is thought to ___ collapsed."
+    options: ["has","have"]
+    answer: 1
+    explain: "Сообщаемое событие предшествует оценке."
+  - q: "The figures were ___ inflated."
+    options: ["alleged","allegedly"]
+    answer: 1
+    explain: "Наречие относится к сообщению, прилагательное — к существительному."
+  - q: "It ___ been suggested that fees rise."
+    options: ["have","has"]
+    answer: 1
+    explain: "Безличное it требует has."

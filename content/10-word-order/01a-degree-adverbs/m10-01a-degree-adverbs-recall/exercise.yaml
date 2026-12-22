@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It was ___ a pity. (довольно, на R)"
+    answers: ["rather"]
+    explain: "Rather может стоять до артикля."
+  - q: "It was ___ shock. (quite / a)"
+    answers: ["quite a"]
+    explain: "Quite часто предшествует a."
+  - q: "It's ___ dark to read. (слишком)"
+    answers: ["too"]
+    explain: "Too указывает на чрезмерность."
+  - q: "It's ___ a relief! (такое)"
+    answers: ["such"]
+    explain: "So усиливает признак, such — именную группу."
+  - q: "I'm not ___ sure. (не совсем)"
+    answers: ["quite"]
+    explain: "Not quite значит «не вполне»."

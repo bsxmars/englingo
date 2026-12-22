@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She doesn't need ___ (attend)."
+    answers: ["to attend"]
+    explain: "С do глагол need требует to."
+  - q: "This ___ be accurate. (исключено, can)"
+    answers: ["cannot","can't","can not"]
+    explain: "Can't выражает отрицательный вывод."
+  - q: "They ought ___ known. (о прошлом)"
+    answers: ["to have"]
+    explain: "Ought требует to даже перед перфектным инфинитивом."
+  - q: "He need not ___ (reply)."
+    answers: ["reply"]
+    explain: "Модальный need не требует to."
+  - q: "All fees must ___ (pay, пассив)."
+    answers: ["be paid"]
+    explain: "Обязанность в пассиве строим с be."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Is it over? I'm afraid ___. (нет)"
+    answers: ["not"]
+    explain: "Not заменяет отрицательное сообщение."
+  - q: "I wanted ___, but couldn't. (сохрани частицу инфинитива)"
+    answers: ["to"]
+    explain: "При опущенном инфинитиве возможно одиночное to."
+  - q: "Will she agree? I suspect ___. (да)"
+    answers: ["so"]
+    explain: "So заменяет положительное сообщение."
+  - q: "Take the smaller ___. (вместо bag)"
+    answers: ["one"]
+    explain: "One заменяет исчисляемое существительное с учётом числа."
+  - q: "Please do ___ promptly. (так, замена действия)"
+    answers: ["so"]
+    explain: "Do so заменяет уже названное действие."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Where ___ (possibility, прилагательное), recycle."
+    answers: ["possible"]
+    explain: "В кратком придаточном можно опустить it is."
+  - q: "They can't attend, but we ___. (можем)"
+    answers: ["can"]
+    explain: "При эллипсисе сохраняется модальный глагол."
+  - q: "I work remotely. So ___ Jo."
+    answers: ["does"]
+    explain: "Без вспомогательного используем соответствующую форму do."
+  - q: "I haven't voted. Neither ___ (I, тоже нет)."
+    answers: ["have I"]
+    explain: "Отрицательное согласие требует инверсии."
+  - q: "He left earlier than we ___. (замени left)"
+    answers: ["did"]
+    explain: "В сравнении do заменяет смысловой глагол."

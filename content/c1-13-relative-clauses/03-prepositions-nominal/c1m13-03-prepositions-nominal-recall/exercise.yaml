@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The scholar to ___ the footnote refers died in 1962. (формально)"
+    answers: ["whom"]
+    explain: "После предлога формальный вариант — whom."
+  - q: "Pick ___ of these you prefer. (любой, с -ever)"
+    answers: ["whichever"]
+    explain: "Whichever выбирает из известного набора."
+  - q: "The stage ___ talks collapsed was crucial."
+    answers: ["where","at which","when"]
+    explain: "Where может обозначать абстрактный этап."
+  - q: "The basis on ___ we agreed changed."
+    answers: ["which"]
+    explain: "После предлога перед придаточным о предмете ставим which."
+  - q: "Take ___ you need. (то, что, одно слово)"
+    answers: ["what","whatever"]
+    explain: "Без названного предмета what включает его значение."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Arrive ___ time. (точно по расписанию)"
+    options: ["in","on"]
+    answer: 1
+    explain: "On time значит «по расписанию», in time — «вовремя для цели»."
+  - q: "___ the end of May we left."
+    options: ["At","In"]
+    answer: 0
+    explain: "At the end of указывает точку, in the end — итог."
+  - q: "Reply ___ 48 hours."
+    options: ["within","until"]
+    answer: 0
+    explain: "Within ограничивает срок выполнения."
+  - q: "The village lies ___ the ridge. (за)"
+    options: ["among","beyond"]
+    answer: 1
+    explain: "Beyond означает «по ту сторону»."
+  - q: "She stood ___ the crowd."
+    options: ["between","among"]
+    answer: 1
+    explain: "Among описывает окружение, between — отдельные ориентиры."

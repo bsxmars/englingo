@@ -79,7 +79,7 @@ const date = (t: number) => new Date(t).toLocaleDateString('ru');
 
     <div class="stats">
       <div class="aura-card stat"><span class="stat-n">{{ level.done }}<small>/{{ level.total }}</small></span><span class="muted">уроков пройдено</span></div>
-      <div class="aura-card stat"><span class="stat-n">{{ exercises.done }}<small>/{{ exercises.total }}</small></span><span class="muted">упражнений решено</span></div>
+      <div class="aura-card stat"><span class="stat-n">{{ exercises.done }}<small>/{{ exercises.total }}</small></span><span class="muted">основных упражнений решено</span></div>
       <div class="aura-card stat"><span class="stat-n">{{ writings.length }}</span><span class="muted">{{ plural(writings.length, 'текст написан', 'текста написано', 'текстов написано') }}</span></div>
       <div class="aura-card stat"><span class="stat-n">{{ streak(active, now) }}</span><span class="muted">дней подряд</span></div>
     </div>
@@ -125,7 +125,7 @@ const date = (t: number) => new Date(t).toLocaleDateString('ru');
       <header class="aura-card__header"><h2 class="aura-text aura-text--h3">Стоит повторить</h2></header>
       <ul class="aura-list aura-list--plain weak">
         <li v-for="w in weakList" :key="w.ex.id">
-          <RouterLink :to="{ path: `/practice/${w.lesson.id}`, query: { ex: w.ex.id } }">{{ w.ex.title }}</RouterLink>
+          <RouterLink :to="{ path: `/practice/${w.lesson.id}`, query: { ex: w.ex.id } }">{{ w.ex.title }}{{ w.ex.optional ? " · " + w.lesson.title : "" }}</RouterLink>
           <span class="muted"> · {{ course.modules.find((m) => m.id === w.lesson.module)?.title }}</span>
           <Badge size="sm" :tone="w.pct < 60 ? 'danger' : 'warning'">{{ w.pct }}%</Badge>
         </li>

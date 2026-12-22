@@ -2,6 +2,7 @@
 title: "Эллипсис в глубину: вспомогательные, so do I, сравнения и сокращённые придаточные"
 book: [807, 808]
 sources:
+  - {title: "British Council · Ellipsis", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/ellipsis"}
   - {title: "Oxford Practice Grammar Advanced — substitution (so, do so) and ellipsis", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: сравнительная степень", url: "https://www.perfect-english-grammar.com/comparative-adjectives-exercise-1.html"}
   - {title: "Cambridge C1 Advanced — формат экзамена", url: "https://www.cambridgeenglish.org/exams-and-tests/advanced/"}
@@ -137,4 +138,10 @@ explain: "После *than* в безличном сравнении подле�
 ```
 
 ```exercise c1m07-ellipsis-error
+```
+
+```exercise c1m07-03a-ellipsis-in-depth-contrast
+```
+
+```exercise c1m07-03a-ellipsis-in-depth-recall
 ```

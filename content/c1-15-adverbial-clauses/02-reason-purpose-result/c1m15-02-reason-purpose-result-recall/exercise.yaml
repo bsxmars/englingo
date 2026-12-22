@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She spoke softly so ___ not to disturb us."
+    answers: ["as"]
+    explain: "So as to обозначает цель."
+  - q: "___ great was the risk that we withdrew. (так)"
+    answers: ["So"]
+    explain: "Начальное so с прилагательным вызывает инверсию."
+  - q: "It's unusual in ___ it glows."
+    answers: ["that"]
+    explain: "In that уточняет, в каком отношении."
+  - q: "She hid lest he ___ (see, subjunctive) her."
+    answers: ["see"]
+    explain: "После lest возможна начальная форма."
+  - q: "___ was the demand that supplies ran out. (таков)"
+    answers: ["Such"]
+    explain: "Such was выделяет существительное."

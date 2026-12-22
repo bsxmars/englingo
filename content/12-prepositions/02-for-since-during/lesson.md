@@ -178,3 +178,9 @@ explain: "Крайний срок → **by**. *until* значило бы «сд
 
 ```exercise m12-by-until-then-choice
 ```
+
+```exercise m12-02-for-since-during-contrast
+```
+
+```exercise m12-02-for-since-during-recall
+```

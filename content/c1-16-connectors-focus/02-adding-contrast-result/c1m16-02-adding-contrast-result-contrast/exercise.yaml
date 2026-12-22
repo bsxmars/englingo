@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "In ___, costs fell."
+    options: ["addition","additional"]
+    answer: 0
+    explain: "Addition с to вводит дополнение, без него связывает предложения."
+  - q: "___, delays increased. (вследствие этого)"
+    options: ["Consequently","Conversely"]
+    answer: 0
+    explain: "Consequently указывает на следствие."
+  - q: "___, talks continued. (тем временем)"
+    options: ["Despite","Meanwhile"]
+    answer: 1
+    explain: "Meanwhile указывает на одновременность."
+  - q: "On the ___ hand, it's cheap."
+    options: ["other","another"]
+    answer: 0
+    explain: "Фиксированная связка содержит the other."
+  - q: "Last but not ___, thanks to Jo."
+    options: ["less","least"]
+    answer: 1
+    explain: "В заключительной формуле нужна превосходная степень."

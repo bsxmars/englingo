@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "An ___ expense arose."
+    options: ["unforeseeing","unforeseen"]
+    answer: 1
+    explain: "Отрицание добавляем к причастию foreseen."
+  - q: "A ___ claim confused us."
+    options: ["misleading","misled"]
+    answer: 0
+    explain: "Mis- меняет смысл, -ing описывает источник ошибки."
+  - q: "The ___ of data matters."
+    options: ["reliability","reliable"]
+    answer: 0
+    explain: "Reliable образует существительное reliability."
+  - q: "___ damage occurred."
+    options: ["Irreversible","Unreversible"]
+    answer: 0
+    explain: "Отрицание перед r даёт ir-."
+  - q: "They were ___ affected."
+    options: ["disproportionate","disproportionately"]
+    answer: 1
+    explain: "Глагол требует наречия с отрицательной приставкой dis-."

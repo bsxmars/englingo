@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___, prices fell. (вследствие этого, на C)"
+    answers: ["Consequently"]
+    explain: "Consequently указывает на следствие."
+  - q: "Last but not ___, our hosts. (не менее важные)"
+    answers: ["least"]
+    explain: "В заключительной формуле нужна превосходная степень."
+  - q: "In ___ to fees, we paid tax. (дополнение)"
+    answers: ["addition"]
+    explain: "Addition с to вводит дополнение, без него связывает предложения."
+  - q: "___, the team waited. (тем временем, на M)"
+    answers: ["Meanwhile"]
+    explain: "Meanwhile указывает на одновременность."
+  - q: "On the ___ hand, it's risky. (с другой стороны)"
+    answers: ["other"]
+    explain: "Фиксированная связка содержит the other."

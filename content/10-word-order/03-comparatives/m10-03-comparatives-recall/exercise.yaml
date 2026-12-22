@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The ___ (good) of the five."
+    answers: ["best"]
+    explain: "Для превосходной степени у good и bad особые формы."
+  - q: "It costs ___ much. (вдвое, с as)"
+    answers: ["twice as"]
+    explain: "Множитель ставим перед as."
+  - q: "It's ___ faster. (намного)"
+    answers: ["much","far","a lot"]
+    explain: "Степень сравнения усиливают much и far."
+  - q: "As light ___ air."
+    answers: ["as"]
+    explain: "Равенство выражает as … as."
+  - q: "The sooner, ___ better."
+    answers: ["the"]
+    explain: "Параллельное изменение требует двух the."

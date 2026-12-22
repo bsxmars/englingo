@@ -144,3 +144,9 @@ explain: "Комментарий ко **всему** предыдущему пр
 
 ```exercise c1m12-whether-what-gap
 ```
+
+```exercise c1m12-01a-whether-wh-infinitive-contrast
+```
+
+```exercise c1m12-01a-whether-wh-infinitive-recall
+```

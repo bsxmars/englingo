@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "In case ___ rain, meet inside."
+    answers: ["of"]
+    explain: "Перед существительным после in case нужен of."
+  - q: "No refund ___ you show a receipt. (если только не)"
+    answers: ["unless"]
+    explain: "Unless обозначает исключение."
+  - q: "You can join as ___ as you follow the rules. (при условии)"
+    answers: ["long"]
+    explain: "As long as вводит условие."
+  - q: "Leave now, ___ you'll miss it. (иначе, на O)"
+    answers: ["otherwise"]
+    explain: "Otherwise вводит последствие невыполнения условия."
+  - q: "I'll go even ___ nobody else does. (даже если)"
+    answers: ["if"]
+    explain: "Even if вводит гипотетическую уступку."

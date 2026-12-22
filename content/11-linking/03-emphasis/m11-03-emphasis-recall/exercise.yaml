@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ I miss is home. (то, что)"
+    answers: ["What"]
+    explain: "What объединяет значение «то, что»."
+  - q: "Only then ___ speak. (he, Past Simple)"
+    answers: ["did he"]
+    explain: "После only then выносим did перед подлежащим."
+  - q: "Rarely ___ agree. (we, Simple с инверсией)"
+    answers: ["do we","did we"]
+    explain: "Начальное отрицательное наречие вызывает инверсию."
+  - q: "It was Tom ___ won."
+    answers: ["who","that"]
+    explain: "В конструкции с it человека выделяют через who или that."
+  - q: "She does ___ (care)!"
+    answers: ["care"]
+    explain: "Усилительное do принимает окончание на себя."

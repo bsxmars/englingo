@@ -124,3 +124,9 @@ explain: "*knowledge* неисчисляемое, но одно «качеств
 
 ```exercise c1m05-articles-error
 ```
+
+```exercise c1m05-01-articles-meaning-contrast
+```
+
+```exercise c1m05-01-articles-meaning-recall
+```

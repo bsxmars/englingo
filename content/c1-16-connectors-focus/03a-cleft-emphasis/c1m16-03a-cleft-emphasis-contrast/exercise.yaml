@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I do ___ it."
+    options: ["regret","regretted"]
+    answer: 0
+    explain: "После усилительного do стоит начальная форма."
+  - q: "We ___ object yesterday!"
+    options: ["do","did"]
+    answer: 1
+    explain: "Время несёт did."
+  - q: "___ I want is peace."
+    options: ["Everything what","All"]
+    answer: 1
+    explain: "All ограничивает желаемое одним элементом."
+  - q: "What she did ___ resign."
+    options: ["were","was"]
+    answer: 1
+    explain: "Оборот what … did выделяет действие после was."
+  - q: "It wasn't ___ May that he replied. (только в мае)"
+    options: ["by","until"]
+    answer: 1
+    explain: "Not until подчёркивает поздний момент."

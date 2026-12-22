@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "He knew it ___ snow. (сдвиг времени)"
+    options: ["would","will"]
+    answer: 0
+    explain: "В прошлом will переходит в would."
+  - q: "They ___ going to move."
+    options: ["was","were"]
+    answer: 1
+    explain: "В прошлом going to требует was или were."
+  - q: "We were ___ to leave when Jo rang."
+    options: ["on the point","about"]
+    answer: 1
+    explain: "About to передаёт близость события."
+  - q: "It was bound ___ happen."
+    options: ["for","to"]
+    answer: 1
+    explain: "Bound to выражает уверенность."
+  - q: "We were due ___ depart."
+    options: ["to","at"]
+    answer: 0
+    explain: "Due to с глаголом указывает на расписание."

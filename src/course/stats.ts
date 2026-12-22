@@ -134,6 +134,7 @@ export function exerciseCounts(c: CourseIndex, level: string, solved: Set<string
   for (const m of c.modules) {
     if (m.level !== level) continue;
     for (const { ex } of exercisesOf(c, m)) {
+      if (ex.optional) continue;
       total++;
       if (solved.has(ex.id)) done++;
     }

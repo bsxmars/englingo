@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We object ___ this."
+    options: ["against","to"]
+    answer: 1
+    explain: "Object to требует предлога перед герундием."
+  - q: "A sharp rise ___ demand."
+    options: ["in","of"]
+    answer: 0
+    explain: "In указывает, что именно меняется."
+  - q: "A rise ___ ten per cent."
+    options: ["of","in"]
+    answer: 0
+    explain: "Of вводит размер изменения."
+  - q: "She's capable ___ adapting."
+    options: ["for","of"]
+    answer: 1
+    explain: "После capable нужен of."
+  - q: "We complied ___ the request."
+    options: ["with","to"]
+    answer: 0
+    explain: "Comply требует with."

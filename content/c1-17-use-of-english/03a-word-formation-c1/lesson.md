@@ -103,3 +103,9 @@ explain: "**invaluable** — «бесценный, неоценимый» (эт�
 
 ```exercise c1m17-word-formation-choice
 ```
+
+```exercise c1m17-03a-word-formation-c1-contrast
+```
+
+```exercise c1m17-03a-word-formation-c1-recall
+```

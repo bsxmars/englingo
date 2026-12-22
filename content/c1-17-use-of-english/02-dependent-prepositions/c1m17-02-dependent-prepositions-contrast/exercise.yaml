@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We abstained ___ voting."
+    options: ["of","from"]
+    answer: 1
+    explain: "Воздержание выражают через from."
+  - q: "It's conducive ___ growth."
+    options: ["for","to"]
+    answer: 1
+    explain: "В обоих сочетаниях to — предлог."
+  - q: "They deprived us ___ sleep."
+    options: ["from","of"]
+    answer: 1
+    explain: "После объекта глаголов лишения нужен of."
+  - q: "The ban ___ imports ended."
+    options: ["on","at"]
+    answer: 0
+    explain: "Объект ограничения вводит on."
+  - q: "It stems ___ neglect."
+    options: ["from","of"]
+    answer: 0
+    explain: "Источник после stem или result вводит from."

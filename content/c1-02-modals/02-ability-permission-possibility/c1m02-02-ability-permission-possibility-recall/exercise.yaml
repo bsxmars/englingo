@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Even experts ___ err. (общая возможность, на C)"
+    answers: ["can"]
+    explain: "Can выражает общую возможность."
+  - q: "Visitors are forbidden ___ (touch, инфинитив) exhibits."
+    answers: ["to touch"]
+    explain: "После пассивного разрешения или запрета допустим инфинитив с to."
+  - q: "I'd like ___ to attend. (мочь, с able)"
+    answers: ["to be able"]
+    explain: "Be able to заменяет can в нефинитных формах."
+  - q: "They succeeded ___ reaching the summit."
+    answers: ["in"]
+    explain: "Конкретный успех передают manage to и succeed in."
+  - q: "They could ___ (leave, перфектный инфинитив)."
+    answers: ["have left"]
+    explain: "Возможность в прошлом требует have и причастия."

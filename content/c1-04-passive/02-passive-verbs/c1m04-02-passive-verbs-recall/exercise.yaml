@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The complaint was dealt ___ promptly."
+    answers: ["with"]
+    explain: "Предлог сохраняется в пассиве."
+  - q: "The dispute ___ (arise, Past Simple) abroad."
+    answers: ["arose"]
+    explain: "Непереходный глагол здесь не образует пассив."
+  - q: "It was designed ___ students. (исполнитель)"
+    answers: ["by"]
+    explain: "Исполнителя вводит by."
+  - q: "The window closed ___. (само, с by)"
+    answers: ["by itself"]
+    explain: "Эргативный глагол допускает событие без исполнителя."
+  - q: "It was marked ___ chalk. (инструмент)"
+    answers: ["with"]
+    explain: "Для орудия действия подходит with."

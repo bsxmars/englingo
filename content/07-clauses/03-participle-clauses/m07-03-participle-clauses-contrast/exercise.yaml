@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Anyone ___ help can call."
+    options: ["needed","needing"]
+    answer: 1
+    explain: "Активное придаточное сокращаем до формы на -ing."
+  - q: "Goods ___ locally cost less."
+    options: ["making","made"]
+    answer: 1
+    explain: "Пассивное определение сокращаем до причастия прошедшего времени."
+  - q: "The first ___ arrive was Amy."
+    options: ["to","for"]
+    answer: 0
+    explain: "После порядкового обозначения подходит инфинитив с to."
+  - q: "___ paid, I left."
+    options: ["Have","Having"]
+    answer: 1
+    explain: "Having с причастием показывает предшествование."
+  - q: "The bridge ___ built will open soon."
+    options: ["being","been"]
+    answer: 0
+    explain: "Текущий пассивный процесс передаёт being с причастием."

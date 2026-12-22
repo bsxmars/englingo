@@ -2,6 +2,7 @@
 title: "Должен, обязан, не обязан: must, have to, should"
 book: [47, 48, 49]
 sources:
+  - {title: "British Council · Modals: permission and obligation", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"}
   - {title: "Oxford Practice Grammar — must, have to, needn't, should", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Modal Verbs of Obligation", url: "https://www.perfect-english-grammar.com/modal-verbs-of-obligation-exercise-1.html"}
   - {title: "Perfect English Grammar: Negative Modals", url: "https://www.perfect-english-grammar.com/negative-modals-exercise.html"}
@@ -227,4 +228,10 @@ explain: "У **must** нет прошедшего времени, поэтому
 ```
 
 ```exercise m03-obligation-error
+```
+
+```exercise m03-01-obligation-contrast
+```
+
+```exercise m03-01-obligation-recall
 ```

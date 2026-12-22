@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "“We are tired.” They said they ___ tired. (сдвиг)"
+    answers: ["were"]
+    explain: "При сдвиге настоящее переходит в прошедшее."
+  - q: "Yesterday → the ___ day. (пересказ позже)"
+    answers: ["previous","preceding"]
+    explain: "Following указывает вперёд, previous — назад."
+  - q: "What did you say ___ Rita?"
+    answers: ["to"]
+    explain: "Адресат после say вводится через to."
+  - q: "She ___ (tell, вчера) me the news."
+    answers: ["told"]
+    explain: "Tell принимает адресата без предлога."
+  - q: "“I saw it.” She said she ___ it. (сдвиг)"
+    answers: ["had seen","'d seen"]
+    explain: "Past Simple сдвигается в Past Perfect."

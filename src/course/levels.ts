@@ -27,11 +27,12 @@ export function modules(c: CourseIndex, done: Set<string>, solved: Set<string>):
   return c.modules.map((m) => {
     const lessons = m.lessons.map((id) => {
       const l = c.lessons[id]!;
+      const required = l.exercises.filter((ex) => !ex.optional);
       return {
         lesson: l,
         done: done.has(id),
-        solved: l.exercises.filter((ex) => solved.has(ex.id)).length,
-        exerciseTotal: l.exercises.length,
+        solved: required.filter((ex) => solved.has(ex.id)).length,
+        exerciseTotal: required.length,
       };
     });
     return { module: m, lessons, done: lessons.filter((l) => l.done).length, total: lessons.length };
@@ -65,8 +66,8 @@ export function currentLevel(lvs: LevelView[]): LevelView | null {
   return lvs.find((lv) => lv.done < lv.total) ?? lvs[0] ?? null;
 }
 
-/** allSolved reports whether every exercise of the lesson has been solved at least once. */
-export const allSolved = (l: LessonMeta, solved: Set<string>) => l.exercises.every((ex) => solved.has(ex.id));
+/** allSolved reports whether every required exercise of the lesson has been solved at least once. */
+export const allSolved = (l: LessonMeta, solved: Set<string>) => l.exercises.every((ex) => ex.optional || solved.has(ex.id));
 
 /** levelOf is the level code of a lesson. */
 export const levelOf = (c: CourseIndex, lessonID: string) =>

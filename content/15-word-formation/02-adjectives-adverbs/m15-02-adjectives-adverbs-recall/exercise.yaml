@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Read ___ (careful)."
+    answers: ["carefully"]
+    explain: "Способ действия передаёт наречие на -ly."
+  - q: "A ___ (hope, обнадёживающий) start."
+    answers: ["hopeful"]
+    explain: "Суффикс -ful образует прилагательное."
+  - q: "A ___ (use, бесполезный) tip."
+    answers: ["useless"]
+    explain: "Отсутствие качества выражает -less."
+  - q: "He waved ___ (happy)."
+    answers: ["happily"]
+    explain: "Перед -ly конечная y переходит в i."
+  - q: "A ___ (care, внимательный) reader."
+    answers: ["careful"]
+    explain: "Перед существительным нужен признак на -ful."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The proposal sounds ___."
+    options: ["credibly","credible"]
+    answer: 1
+    explain: "Связка требует характеристики подлежащего."
+  - q: "They deemed it ___."
+    options: ["unsafely","unsafe"]
+    answer: 1
+    explain: "После объекта прилагательное описывает его свойство."
+  - q: "She explained the clause ___ me. (адресат)"
+    options: ["for","to"]
+    answer: 1
+    explain: "Explain и describe вводят адресата через to."
+  - q: "They appointed ___ treasurer."
+    options: ["her","she"]
+    answer: 0
+    explain: "После глагола идёт объект, затем его новая роль."
+  - q: "The cost of delays ___ unclear."
+    options: ["remain","remains"]
+    answer: 1
+    explain: "Число определяет главное слово группы."

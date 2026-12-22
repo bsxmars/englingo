@@ -154,3 +154,9 @@ explain: "Перед **of** + местоимение или *the / my* нуже�
 
 ```exercise m14-there-no-none-choice
 ```
+
+```exercise m14-01a-there-it-everyone-contrast
+```
+
+```exercise m14-01a-there-it-everyone-recall
+```

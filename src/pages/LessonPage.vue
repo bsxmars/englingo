@@ -19,6 +19,8 @@ const id = computed(() => String(route.params.id));
 const meta = computed(() => course.lessons[id.value]);
 const mod = computed(() => (meta.value ? moduleOf(id.value) : null));
 const { data, failed } = useLesson(id);
+const required = computed(() => meta.value?.exercises.filter((e) => !e.optional) ?? []);
+const extras = computed(() => meta.value?.exercises.filter((e) => e.optional) ?? []);
 const done = computed(() => progress.done.has(id.value));
 const prev = computed(() => (meta.value?.prev ? course.lessons[meta.value.prev] : null));
 const next = computed(() => (meta.value?.next ? course.lessons[meta.value.next] : null));
@@ -86,15 +88,25 @@ async function finish() {
         <h2 class="aura-text aura-text--h3">Теперь закрепи на практике</h2>
       </header>
       <p class="aura-text aura-text--body muted">
-        Ответы проверяются сразу, с объяснением каждой ошибки. Урок засчитывается, когда в каждом упражнении правильно
-        хотя бы 80% пунктов. Теорию можно открыть рядом с упражнением.
+        После проверки увидишь объяснение каждого ответа. Для зачёта нужно набрать минимум 80% в каждом основном упражнении.
       </p>
       <ol class="aura-list practice-list">
-        <li v-for="ex in meta.exercises" :key="ex.id">
+        <li v-for="ex in required" :key="ex.id">
           <RouterLink :to="{ path: `/practice/${id}`, query: { ex: ex.id } }">{{ ex.title }}</RouterLink>
           <Badge v-if="progress.solved.has(ex.id)" size="sm" tone="success">решено</Badge>
         </li>
       </ol>
+      <template v-if="extras.length">
+        <h3>Дополнительная практика по желанию</h3>
+        <p class="aura-text aura-text--body muted">Сначала сравни варианты, а на следующий день попробуй восстановить формы по памяти.</p>
+        <ul class="aura-list practice-list">
+          <li v-for="ex in extras" :key="ex.id">
+            <RouterLink :to="{ path: `/practice/${id}`, query: { ex: ex.id } }">{{ ex.title }}</RouterLink>
+            <Badge v-if="progress.solved.has(ex.id)" size="sm" tone="success">решено</Badge>
+          </li>
+          <li><RouterLink :to="{ path: `/practice/${id}`, query: { mix: '1' } }">Смешанная тренировка · 10 заданий</RouterLink></li>
+        </ul>
+      </template>
       <footer class="aura-card__footer">
         <RouterLink class="aura-btn aura-btn--primary aura-btn--lg" :to="`/practice/${id}`">Перейти к практике →</RouterLink>
       </footer>

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "You'd better ___."
+    options: ["to leave","leave"]
+    answer: 1
+    explain: "После had better и would rather нет to."
+  - q: "Why ___ reconsider?"
+    options: ["no","not"]
+    answer: 1
+    explain: "Why not вводит предложение с начальной формой."
+  - q: "I'd love ___, but I'm busy."
+    options: ["so","to"]
+    answer: 1
+    explain: "При эллипсисе сохраняется to."
+  - q: "We objected to ___ leaving."
+    options: ["his","he"]
+    answer: 0
+    explain: "Перед герундием возможен притяжательный определитель."
+  - q: "It's unusual ___ them to decline."
+    options: ["of","for"]
+    answer: 1
+    explain: "For вводит субъект инфинитива."

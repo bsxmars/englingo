@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She ___ left already. (вывод)"
+    options: ["must be","must have"]
+    answer: 1
+    explain: "Уверенный вывод о прошлом строим с must have."
+  - q: "You ___ come. (зря)"
+    options: ["can't have","needn't have"]
+    answer: 1
+    explain: "Действие состоялось, но было лишним."
+  - q: "He ___ won, but withdrew."
+    options: ["could have","could be"]
+    answer: 0
+    explain: "Упущенная возможность выражается через could have."
+  - q: "I ___ checked first. (сожалею)"
+    options: ["should have","should be"]
+    answer: 0
+    explain: "Should have указывает на несделанное должное действие."
+  - q: "They can't have ___ this."
+    options: ["foreseen","foresaw"]
+    answer: 0
+    explain: "После модального с have нужна третья форма."

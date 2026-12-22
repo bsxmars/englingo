@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Nobody called, ___ they?"
+    options: ["didn't","did"]
+    answer: 1
+    explain: "Отрицательное подлежащее требует положительного хвостика."
+  - q: "Let's adjourn, ___ we?"
+    options: ["will","shall"]
+    answer: 1
+    explain: "После let's ставим shall we."
+  - q: "I'm late, ___ I?"
+    options: ["aren't","isn't"]
+    answer: 0
+    explain: "Стандартное сокращение в хвостике к I am — aren't I."
+  - q: "She'd left, ___ she?"
+    options: ["hadn't","wouldn't"]
+    answer: 0
+    explain: "Перед причастием 'd означает had, перед начальной формой — would."
+  - q: "Didn't you attend? ___. (был)"
+    options: ["Yes, I did","No, I did"]
+    answer: 0
+    explain: "Yes подтверждает действие, no отрицает его."

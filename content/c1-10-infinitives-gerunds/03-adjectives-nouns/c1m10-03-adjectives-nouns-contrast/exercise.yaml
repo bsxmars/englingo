@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She's reluctant ___."
+    options: ["committing","to commit"]
+    answer: 1
+    explain: "После прилагательного готовности ставим инфинитив."
+  - q: "There's no point ___ arguing."
+    options: ["to","in"]
+    answer: 1
+    explain: "В конструкции no point in нужен герундий."
+  - q: "An attempt ___ failed."
+    options: ["escaping","to escape"]
+    answer: 1
+    explain: "Существительные действия допускают поясняющий инфинитив."
+  - q: "The prospect ___ moving worries me."
+    options: ["to","of"]
+    answer: 1
+    explain: "После prospect и risk перед -ing ставим of."
+  - q: "He's likely ___ object."
+    options: ["to","for"]
+    answer: 0
+    explain: "Likely и unlikely требуют инфинитива."

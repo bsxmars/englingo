@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I look forward ___ June."
+    options: ["to","for"]
+    answer: 0
+    explain: "Look forward to заканчивается предлогом."
+  - q: "I can't put up ___ noise."
+    options: ["to","with"]
+    answer: 1
+    explain: "Put up with значит «терпеть»."
+  - q: "We've run ___ of milk."
+    options: ["away","out"]
+    answer: 1
+    explain: "Run out of обозначает исчерпанный запас."
+  - q: "Catch up ___ us."
+    options: ["with","at"]
+    answer: 0
+    explain: "Catch up with значит «догнать»."
+  - q: "She looks up ___ him."
+    options: ["to","for"]
+    answer: 0
+    explain: "Look up to выражает восхищение."

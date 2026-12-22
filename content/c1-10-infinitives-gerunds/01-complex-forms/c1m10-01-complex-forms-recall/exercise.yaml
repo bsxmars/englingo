@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She pretended ___ (read, процесс)."
+    answers: ["to be reading"]
+    explain: "Pretend требует инфинитива, для процесса добавляем be и -ing."
+  - q: "He denied ___ (see, перфектный герундий) it."
+    answers: ["having seen"]
+    explain: "Having с причастием подчёркивает предшествование."
+  - q: "She resented ___ (interrupt, пассивный герундий)."
+    answers: ["being interrupted"]
+    explain: "После resent пассив строим с being."
+  - q: "They hope ___ (select, пассив)."
+    answers: ["to be selected"]
+    explain: "После expect и hope возможен пассивный инфинитив."
+  - q: "She appears ___ (leave, перфектный инфинитив)."
+    answers: ["to have left"]
+    explain: "Действие раньше наблюдения требует to have с причастием."

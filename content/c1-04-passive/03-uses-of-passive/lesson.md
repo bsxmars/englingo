@@ -2,6 +2,7 @@
 title: "Зачем пассив: стиль, новости и get-passive"
 book: [504, 506]
 sources:
+  - {title: "British Council · Advanced passives review", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review"}
   - {title: "Oxford Practice Grammar Advanced — употребление пассива и пассив с get", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: it is said that / he is said to", url: "https://www.perfect-english-grammar.com/passive-subordinate-clauses-exercise-1.html"}
   - {title: "Perfect English Grammar: пассив, упражнение 2", url: "https://www.perfect-english-grammar.com/passive-exercise-2.html"}
@@ -95,4 +96,10 @@ explain: "Научный отчёт — безличный стиль и фор�
 ```
 
 ```exercise c1m04-reporting-gap
+```
+
+```exercise c1m04-03-uses-of-passive-contrast
+```
+
+```exercise c1m04-03-uses-of-passive-recall
 ```

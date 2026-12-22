@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We watched her ___ (dance, целиком)."
+    answers: ["dance"]
+    explain: "Целое событие после глагола восприятия допускает инфинитив без to."
+  - q: "We caught them ___ (peek)."
+    answers: ["peeking"]
+    explain: "Catch someone doing означает «застать за действием»."
+  - q: "They expect us ___ (win)."
+    answers: ["to win"]
+    explain: "Expect с дополнением требует to."
+  - q: "Mind my ___ (open) this?"
+    answers: ["opening"]
+    explain: "После mind нужен герундий."
+  - q: "We want ___ (she) to sing."
+    answers: ["her"]
+    explain: "Перед инфинитивом нужен объектный падеж."

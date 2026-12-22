@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She asked where ___."
+    options: ["I lived","did I live"]
+    answer: 0
+    explain: "Внутри вопроса ставим подлежащее перед глаголом."
+  - q: "He asked ___ I agreed."
+    options: ["that","whether"]
+    answer: 1
+    explain: "Общий вопрос вводят if или whether."
+  - q: "Jo told me ___ wait."
+    options: ["to","that"]
+    answer: 0
+    explain: "Просьба или приказ с адресатом требуют to."
+  - q: "He told us ___ run."
+    options: ["not to","don't"]
+    answer: 0
+    explain: "Отрицательная просьба строится с not to."
+  - q: "She asked who ___ her. (нейтрально)"
+    options: ["did call","called"]
+    answer: 1
+    explain: "Who уже занимает место подлежащего."

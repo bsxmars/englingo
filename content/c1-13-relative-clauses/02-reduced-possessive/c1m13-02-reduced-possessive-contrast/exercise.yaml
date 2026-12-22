@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The data ___ were incomplete."
+    options: ["collected","collecting"]
+    answer: 0
+    explain: "Сокращённый пассив сохраняет причастие."
+  - q: "Applicants ___ aid must register."
+    options: ["seeking","sought"]
+    answer: 0
+    explain: "Активное определение сокращаем до -ing."
+  - q: "A firm ___ profits fell has closed."
+    options: ["which","whose"]
+    answer: 1
+    explain: "Whose возможно и для организаций."
+  - q: "We received three bids, two of ___ were late."
+    options: ["that","which"]
+    answer: 1
+    explain: "После of используем which для предметов и whom для людей."
+  - q: "The only person ___ left."
+    options: ["objected","to object"]
+    answer: 1
+    explain: "После only и first возможен инфинитив."

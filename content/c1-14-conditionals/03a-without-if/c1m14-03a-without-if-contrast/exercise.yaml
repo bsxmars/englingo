@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ for Jo, we'd have lost. (если бы не)"
+    options: ["But","Excepting"]
+    answer: 0
+    explain: "But for заменяет отрицательное условие."
+  - q: "On ___ that you sign, I'll agree."
+    options: ["conditions","condition"]
+    answer: 1
+    explain: "On condition that вводит оговорку."
+  - q: "Keep a copy in ___ it fails."
+    options: ["event","case"]
+    answer: 1
+    explain: "In case вводит предосторожность."
+  - q: "Act now, ___ we'll lose."
+    options: ["otherwise","provided"]
+    answer: 0
+    explain: "Otherwise подразумевает невыполнение условия."
+  - q: "___ that demand holds, we'll expand."
+    options: ["Assumed","Assuming"]
+    answer: 1
+    explain: "Assuming вводит рабочую гипотезу."

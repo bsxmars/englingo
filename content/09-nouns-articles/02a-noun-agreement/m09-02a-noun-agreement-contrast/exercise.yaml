@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The news ___ good."
+    options: ["are","is"]
+    answer: 1
+    explain: "Конечное s не всегда означает множественное число."
+  - q: "My jeans ___ wet."
+    options: ["are","is"]
+    answer: 0
+    explain: "Парные предметы требуют множественного числа."
+  - q: "A pair of boots ___ £60."
+    options: ["costs","cost"]
+    answer: 0
+    explain: "Главное слово pair стоит в единственном числе."
+  - q: "The police ___ here."
+    options: ["is","are"]
+    answer: 1
+    explain: "Police согласуется во множественном числе."
+  - q: "A ten-___ break."
+    options: ["minutes","minute"]
+    answer: 1
+    explain: "В составном определении единица измерения без -s."

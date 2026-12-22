@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "“We won,” they said. They said ___ had won."
+    answers: ["they"]
+    explain: "Местоимения зависят от того, кто пересказывает."
+  - q: "Next month → the ___ month. (позже)"
+    answers: ["following","next"]
+    explain: "Previous указывает назад, following — вперёд."
+  - q: "“Wait,” he ___ (say, Past Simple)."
+    answers: ["said"]
+    explain: "Say допускает прямую речь без адресата."
+  - q: "“Now” became ___. (время изменилось)"
+    answers: ["then","at that moment","at that time"]
+    explain: "Указатели сдвигаются вместе с точкой зрения."
+  - q: "“I've left.” He said he ___. (сдвиг)"
+    answers: ["had left","'d left"]
+    explain: "Present Perfect переходит в Past Perfect."

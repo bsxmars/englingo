@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ delegates voted."
+    options: ["Most","Mostly"]
+    answer: 0
+    explain: "Most определяет существительное."
+  - q: "The audience was ___ local."
+    options: ["most","mostly"]
+    answer: 1
+    explain: "Mostly — наречие."
+  - q: "Most ___ the budget went on rent."
+    options: ["of","from"]
+    answer: 0
+    explain: "Перед определителем ставим of."
+  - q: "We have ___ to proceed."
+    options: ["enough of funds","enough funds"]
+    answer: 1
+    explain: "Enough предшествует существительному и следует за признаком."
+  - q: "We need ___ days."
+    options: ["more three","three more"]
+    answer: 1
+    explain: "Число ставим перед more."

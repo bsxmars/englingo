@@ -2,6 +2,7 @@
 title: "Противопоставление: although, despite, however, whereas"
 book: [150, 152]
 sources:
+  - {title: "British Council · Contrasting ideas: 'although', 'despite' and others", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others"}
   - {title: "Oxford Practice Grammar — связки противопоставления (although, in spite of)", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Linking Words of Contrast", url: "https://www.perfect-english-grammar.com/linking-words-contrast-exercise-1.html"}
   - {title: "Agenda Web — упражнения на связки", url: "https://agendaweb.org/"}
@@ -164,4 +165,10 @@ explain: "**However** не соединяет предложения через 
 ```
 
 ```exercise m11-contrast-logic-gap
+```
+
+```exercise m11-01-contrast-contrast
+```
+
+```exercise m11-01-contrast-recall
 ```

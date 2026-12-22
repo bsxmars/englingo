@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "An ___ rule."
+    options: ["infair","unfair"]
+    answer: 1
+    explain: "Перед fair нужна приставка un-."
+  - q: "An ___ move."
+    options: ["illegal","inlegal"]
+    answer: 0
+    explain: "Перед l здесь выбираем il-."
+  - q: "An ___ task."
+    options: ["inpossible","impossible"]
+    answer: 1
+    explain: "Перед p здесь выбираем im-."
+  - q: "An ___ verb."
+    options: ["inregular","irregular"]
+    answer: 1
+    explain: "Перед r здесь нужна ir-."
+  - q: "Please ___ it. (заново)"
+    options: ["unwrite","rewrite"]
+    answer: 1
+    explain: "Re- выражает повтор."

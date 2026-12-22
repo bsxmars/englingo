@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "A small ___ (improve)."
+    answers: ["improvement"]
+    explain: "Суффикс -ment образует существительное."
+  - q: "A local ___ (art, художник)."
+    answers: ["artist"]
+    explain: "Суффикс -ist называет человека."
+  - q: "Pure ___ (kind)."
+    answers: ["kindness"]
+    explain: "Абстрактный признак выражает -ness."
+  - q: "Slow ___ (grow)."
+    answers: ["growth"]
+    explain: "Grow образует growth с суффиксом -th."
+  - q: "A tough ___ (decide)."
+    answers: ["decision"]
+    explain: "Decide образует существительное decision."

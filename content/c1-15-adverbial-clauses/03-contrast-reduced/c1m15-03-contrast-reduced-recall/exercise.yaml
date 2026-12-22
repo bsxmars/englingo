@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Despite ___ (feel) tired, she stayed."
+    answers: ["feeling"]
+    explain: "После despite допустим герундий."
+  - q: "___ exhausted, Jo continued. (хотя)"
+    answers: ["Although","Though"]
+    explain: "После although можно опустить общий субъект и be."
+  - q: "When ___ (invite), he accepted."
+    answers: ["invited"]
+    explain: "В сокращённом пассиве остаётся причастие."
+  - q: "___ as I sympathise, I must refuse. (как бы ни, на M)"
+    answers: ["Much"]
+    explain: "Much as вводит уступку."
+  - q: "Even ___ he apologised, she left. (хотя, факт)"
+    answers: ["though"]
+    explain: "Even though указывает на реальный факт."

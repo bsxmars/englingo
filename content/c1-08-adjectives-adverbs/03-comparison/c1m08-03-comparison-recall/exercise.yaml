@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Half ___ large as ours."
+    answers: ["as"]
+    explain: "Множитель предшествует as … as."
+  - q: "By ___ the most useful. (с большим отрывом)"
+    answers: ["far"]
+    explain: "By far усиливает превосходную степень."
+  - q: "No ___ (late) than May."
+    answers: ["later"]
+    explain: "Модель no + сравнительная степень задаёт границу."
+  - q: "The less we spend, ___ better."
+    answers: ["the"]
+    explain: "Два изменения связываем через the … the."
+  - q: "This is inferior ___ silk."
+    answers: ["to"]
+    explain: "Superior и inferior требуют to."

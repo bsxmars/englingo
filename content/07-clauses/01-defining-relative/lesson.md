@@ -2,6 +2,7 @@
 title: "Defining relative clauses: who, which, that, whose"
 book: [137, 138, 139, 140, 142]
 sources:
+  - {title: "British Council · Relative clauses: defining relative clauses", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"}
   - {title: "Oxford Practice Grammar — relative clauses", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Relative Clauses (1)", url: "https://www.perfect-english-grammar.com/relative-clauses-exercise-1.html"}
   - {title: "Perfect English Grammar: Relative Pronouns", url: "https://www.perfect-english-grammar.com/relative-pronouns-exercise.html"}
@@ -175,4 +176,10 @@ explain: "Либо *where I grew up*, либо *(that/which) I grew up **in***. 
 Напоследок — найди ошибку: лишние местоимения, *where* вместо *which*, *what* после *everything*.
 
 ```exercise m07-defining-error
+```
+
+```exercise m07-01-defining-relative-contrast
+```
+
+```exercise m07-01-defining-relative-recall
 ```

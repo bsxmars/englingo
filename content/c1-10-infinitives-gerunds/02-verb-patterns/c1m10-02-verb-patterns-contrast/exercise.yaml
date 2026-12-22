@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She insisted ___ paying."
+    options: ["to","on"]
+    answer: 1
+    explain: "Insist требует предлога перед герундием."
+  - q: "They persuaded me ___."
+    options: ["to stay","staying"]
+    answer: 0
+    explain: "После адресата нужен инфинитив с to."
+  - q: "He admitted ___ it."
+    options: ["to take","taking"]
+    answer: 1
+    explain: "Admit и deny сочетаются с герундием."
+  - q: "We failed ___ notice."
+    options: ["to","in"]
+    answer: 0
+    explain: "Fail и refuse требуют инфинитива."
+  - q: "It involves ___."
+    options: ["to travel","travelling"]
+    answer: 1
+    explain: "Involve и entail принимают герундий."

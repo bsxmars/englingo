@@ -143,3 +143,9 @@ explain: "**enough** после прилагательного, затем **to*
 
 ```exercise m08-bare-inf-error
 ```
+
+```exercise m08-03-make-let-allow-contrast
+```
+
+```exercise m08-03-make-let-allow-recall
+```

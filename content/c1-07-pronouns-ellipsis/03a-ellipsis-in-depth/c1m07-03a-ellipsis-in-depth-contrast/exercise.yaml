@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Jo won't object, but I ___."
+    options: ["will","do"]
+    answer: 0
+    explain: "При эллипсисе сохраняется модальный глагол."
+  - q: "Lee resigned. So ___ Pat."
+    options: ["did","has"]
+    answer: 0
+    explain: "Без вспомогательного используем соответствующую форму do."
+  - q: "Lee hasn't eaten. Neither ___."
+    options: ["have I","I have"]
+    answer: 0
+    explain: "Отрицательное согласие требует инверсии."
+  - q: "She earns more than I ___."
+    options: ["do","am"]
+    answer: 0
+    explain: "В сравнении do заменяет смысловой глагол."
+  - q: "If ___, apply again."
+    options: ["necessarily","necessary"]
+    answer: 1
+    explain: "В кратком придаточном можно опустить it is."

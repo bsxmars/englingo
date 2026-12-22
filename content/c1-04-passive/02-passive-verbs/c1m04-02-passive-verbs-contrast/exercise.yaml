@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The door opened ___."
+    options: ["by itself","by himself"]
+    answer: 0
+    explain: "Эргативный глагол допускает событие без исполнителя."
+  - q: "The mural was painted ___ a local artist."
+    options: ["with","by"]
+    answer: 1
+    explain: "Исполнителя вводит by."
+  - q: "The seal was cut ___ a knife. (инструмент)"
+    options: ["with","by"]
+    answer: 0
+    explain: "Для орудия действия подходит with."
+  - q: "The accident ___ outside."
+    options: ["was occurred","occurred"]
+    answer: 1
+    explain: "Непереходный глагол здесь не образует пассив."
+  - q: "We were spoken ___ directly. (обратились к нам)"
+    options: ["to","about"]
+    answer: 0
+    explain: "Предлог сохраняется в пассиве."

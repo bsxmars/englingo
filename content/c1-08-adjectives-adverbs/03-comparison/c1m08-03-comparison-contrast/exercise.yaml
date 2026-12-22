@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It is superior ___ ours."
+    options: ["than","to"]
+    answer: 1
+    explain: "Superior и inferior требуют to."
+  - q: "No ___ than expected."
+    options: ["soon","sooner"]
+    answer: 1
+    explain: "Модель no + сравнительная степень задаёт границу."
+  - q: "Twice ___ costly as before."
+    options: ["as","than"]
+    answer: 0
+    explain: "Множитель предшествует as … as."
+  - q: "By ___ the best."
+    options: ["far","much"]
+    answer: 0
+    explain: "By far усиливает превосходную степень."
+  - q: "The longer we wait, ___ worse it gets."
+    options: ["the","so"]
+    answer: 0
+    explain: "Два изменения связываем через the … the."

@@ -2,6 +2,7 @@
 title: "Косвенные вопросы, просьбы и приказы"
 book: [135, 136]
 sources:
+  - {title: "British Council · Reported speech: questions", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"}
   - {title: "Oxford Practice Grammar — косвенные вопросы и просьбы", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Reported Questions", url: "https://www.perfect-english-grammar.com/reported-speech-exercise-5.html"}
   - {title: "Perfect English Grammar: Reported Speech (8)", url: "https://www.perfect-english-grammar.com/reported-speech-exercise-8.html"}
@@ -155,4 +156,10 @@ explain: "Отрицательный приказ → **tell sb not to do**."
 Перефразирование в формате B2 First: *be* и предлог в конце, *Do you think…?*, *said not to*.
 
 ```exercise m06-questions-transform
+```
+
+```exercise m06-02-reported-questions-contrast
+```
+
+```exercise m06-02-reported-questions-recall
 ```

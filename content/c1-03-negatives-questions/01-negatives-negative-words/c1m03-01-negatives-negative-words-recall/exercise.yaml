@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Never ___ complain. (he, Past Simple)"
+    answers: ["did he"]
+    explain: "Начальное отрицание вызывает инверсию."
+  - q: "We didn't see ___. (ничего, одно слово)"
+    answers: ["anything"]
+    explain: "В стандартном английском обычно достаточно одного отрицания."
+  - q: "Not a ___ objection was raised. (ни одного, на S)"
+    answers: ["single"]
+    explain: "Not a single усиливает отрицание."
+  - q: "Scarcely ___ evidence survived. (хоть сколько-нибудь)"
+    answers: ["any"]
+    explain: "После слов с отрицательным смыслом выбираем any."
+  - q: "Neither applicant ___ (be, вчера) eligible."
+    answers: ["was"]
+    explain: "Neither уже содержит отрицание."

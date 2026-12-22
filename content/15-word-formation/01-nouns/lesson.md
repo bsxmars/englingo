@@ -114,3 +114,9 @@ explain: "*long → **length***, как *strong → strength*, *wide → width*.
 
 ```exercise m15-nouns-part3-gap
 ```
+
+```exercise m15-01-nouns-contrast
+```
+
+```exercise m15-01-nouns-recall
+```

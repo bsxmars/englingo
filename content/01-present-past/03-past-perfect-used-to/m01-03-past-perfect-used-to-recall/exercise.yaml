@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She was hoarse because she ___ (sing, Past Perfect Continuous) for hours."
+    answers: ["had been singing","'d been singing"]
+    explain: "Причину прошлого состояния можно выразить через had been и форму на -ing."
+  - q: "Did they ___ to camp here? (раньше, стандартное написание)"
+    answers: ["use"]
+    explain: "После did пишем use to."
+  - q: "By noon yesterday the tide ___ (turn, Past Perfect)."
+    answers: ["had turned"]
+    explain: "К прошлой точке событие уже завершилось."
+  - q: "Every winter we would ___ (build) a snow fort."
+    answers: ["build"]
+    explain: "Для повторявшихся действий берём would с начальной формой."
+  - q: "I ___ belong to a choir. (раньше, конструкция с used)"
+    answers: ["used to"]
+    explain: "Для прежнего состояния подходит used to."

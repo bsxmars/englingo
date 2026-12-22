@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "They demand that he ___. (subjunctive)"
+    options: ["resign","resigns"]
+    answer: 0
+    explain: "В сослагательной форме нет -s."
+  - q: "It's vital that he ___ informed. (subjunctive)"
+    options: ["is","be"]
+    answer: 1
+    explain: "В пассивном subjunctive ставим be."
+  - q: "We ask that she ___ attend. (subjunctive)"
+    options: ["not does","not"]
+    answer: 1
+    explain: "Отрицание ставим без do."
+  - q: "They suggested he should ___."
+    options: ["go","goes"]
+    answer: 0
+    explain: "После should нужна начальная форма."
+  - q: "___ that as it may, we disagree."
+    options: ["Is","Be"]
+    answer: 1
+    explain: "В устойчивых оборотах сохранилось сослагательное be."

@@ -2,6 +2,7 @@
 title: "Non-defining relative clauses: запятые и which"
 book: [141, 142]
 sources:
+  - {title: "British Council · Relative clauses: non-defining relative clauses", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses"}
   - {title: "Oxford Practice Grammar — relative clauses with and without commas", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Which or That", url: "https://www.perfect-english-grammar.com/which-or-that-exercise.html"}
   - {title: "Perfect English Grammar: Who or Whom", url: "https://www.perfect-english-grammar.com/who-or-whom-exercise.html"}
@@ -146,4 +147,10 @@ explain: "Без запятых — **defining**: придаточное выд�
 Ещё одно упражнение — на *half of which, each of which, the cause of which* и *which* про всё предложение.
 
 ```exercise m07-of-which-gap
+```
+
+```exercise m07-02-non-defining-contrast
+```
+
+```exercise m07-02-non-defining-recall
 ```

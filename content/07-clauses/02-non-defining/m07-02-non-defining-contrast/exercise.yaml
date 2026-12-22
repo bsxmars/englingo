@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Nina, ___ paints, lives here."
+    options: ["that","who"]
+    answer: 1
+    explain: "В пояснении о человеке используем who."
+  - q: "My kayak, ___ leaks, is red."
+    options: ["which","that"]
+    answer: 0
+    explain: "После запятой о предмете ставим which."
+  - q: "I missed dinner, ___ annoyed Jo."
+    options: ["which","what"]
+    answer: 0
+    explain: "Which может комментировать весь факт."
+  - q: "Iris, ___ mum teaches, joined."
+    options: ["whose","who's"]
+    answer: 0
+    explain: "Whose связывает человека с родственником."
+  - q: "York, ___ I studied, is lovely."
+    options: ["where","that"]
+    answer: 0
+    explain: "Where обозначает место действия внутри пояснения."

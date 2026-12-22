@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "This parcel ___ a kilo."
+    options: ["is weighing","weighs"]
+    answer: 1
+    explain: "Вес как свойство передаём через Simple."
+  - q: "Look! Jo ___ the flour."
+    options: ["is weighing","weighs"]
+    answer: 0
+    explain: "Взвешивание в процессе требует Continuous."
+  - q: "___ Max own a boat?"
+    options: ["Is","Does"]
+    answer: 1
+    explain: "Own обозначает владение, вопрос строим с does."
+  - q: "Quiet! I ___ a podcast."
+    options: ["record","am recording"]
+    answer: 1
+    explain: "Действие происходит в момент речи."
+  - q: "Lea doesn't ___ on Fridays."
+    options: ["teaches","teach"]
+    answer: 1
+    explain: "В Simple окончание -s получает does или сам глагол."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Ben rarely ___ (teach) adults."
+    answers: ["teaches"]
+    explain: "В Simple окончание -s получает does или сам глагол."
+  - q: "Listen! A bird ___ (sing) outside."
+    answers: ["is singing","'s singing"]
+    explain: "Действие происходит в момент речи."
+  - q: "The lid ___ (weigh) very little."
+    answers: ["weighs"]
+    explain: "Вес как свойство передаём через Simple."
+  - q: "___ your cousin own this café? (вспомогательный глагол)"
+    answers: ["Does"]
+    explain: "Own обозначает владение, вопрос строим с does."
+  - q: "Right now we ___ (weigh) each bag."
+    answers: ["are weighing","'re weighing"]
+    explain: "Взвешивание в процессе требует Continuous."

@@ -2,6 +2,7 @@
 title: "will, going to и Present Continuous"
 book: [22, 23, 24, 25, 26]
 sources:
+  - {title: "British Council · Future forms", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous"}
   - {title: "Oxford Practice Grammar — разделы о will, be going to и Present Continuous для будущего", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: будущие времена, смешанное упражнение", url: "https://www.perfect-english-grammar.com/future-tenses-form-mixed-exercise-1.html"}
   - {title: "englisch-hilfen — упражнения на будущие времена (раздел Tenses)", url: "https://www.englisch-hilfen.de/en/exercises_list/alle_grammar.htm"}
@@ -243,4 +244,10 @@ explain: "О планах и договорённостях спрашивают
 ```
 
 ```exercise m02-will-uses-transform
+```
+
+```exercise m02-01-will-going-to-contrast
+```
+
+```exercise m02-01-will-going-to-recall
 ```

@@ -127,3 +127,9 @@ explain: "**arguably** — «пожалуй, можно утверждать», 
 
 ```exercise c1m08-adverb-error
 ```
+
+```exercise c1m08-02-adverb-position-contrast
+```
+
+```exercise c1m08-02-adverb-position-recall
+```

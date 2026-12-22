@@ -2,6 +2,7 @@
 title: "Степень: very, quite, rather, too, enough"
 book: [115, 116, 117]
 sources:
+  - {title: "British Council · Intensifiers: 'so' and 'such'", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/intensifiers-so-such"}
   - {title: "Oxford Practice Grammar — наречия степени, quite и rather, too и enough", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: наречие или прилагательное", url: "https://www.perfect-english-grammar.com/adverbs-or-adjectives-exercise-1.html"}
   - {title: "Agenda Web — упражнения на too и enough", url: "https://agendaweb.org/"}
@@ -167,4 +168,10 @@ explain: "*too young* = **not old enough**. *enough* стоит **после** �
 ```
 
 ```exercise m10-quite-pretty-choice
+```
+
+```exercise m10-01a-degree-adverbs-contrast
+```
+
+```exercise m10-01a-degree-adverbs-recall
 ```

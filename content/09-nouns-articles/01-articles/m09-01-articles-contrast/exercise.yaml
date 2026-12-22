@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We saw ___ owl."
+    options: ["a","an"]
+    answer: 1
+    explain: "Перед гласным звуком ставим an."
+  - q: "She's ___ uniformed guard."
+    options: ["an","a"]
+    answer: 1
+    explain: "Слово начинается со звука /j/."
+  - q: "I found a coin. ___ coin was bent."
+    options: ["The","A"]
+    answer: 0
+    explain: "Повторное упоминание требует the."
+  - q: "It's ___ oldest bridge."
+    options: ["a","the"]
+    answer: 1
+    explain: "Превосходная степень выделяет объект."
+  - q: "He's ___ pilot."
+    options: ["a","an"]
+    answer: 0
+    explain: "Профессия в единственном числе требует a или an."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "If I'd listened, I ___ now."
+    options: ["would know","would have known"]
+    answer: 0
+    explain: "Прошлое условие влияет на настоящее."
+  - q: "If I were patient, I ___ yesterday."
+    options: ["would have waited","will wait"]
+    answer: 0
+    explain: "Постоянное качество влияет на воображаемое прошлое."
+  - q: "I'd be home now if I ___ left earlier."
+    options: ["have","had"]
+    answer: 1
+    explain: "Позиция условия не меняет Past Perfect."
+  - q: "Had she ___ then, she'd be here now."
+    options: ["accept","accepted"]
+    answer: 1
+    explain: "В прошлом условии после had нужно причастие."
+  - q: "Were it ___ for you, I'd have quit."
+    options: ["not","no"]
+    answer: 0
+    explain: "Not в инверсии следует за подлежащим."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "She went to ___ as a pupil. (обычная деятельность)"
+    options: ["school","the school"]
+    answer: 0
+    explain: "При обычной функции учреждения или места артикль может отсутствовать."
+  - q: "We inspected ___ built in 1860."
+    options: ["the prison","prison"]
+    answer: 0
+    explain: "Конкретное здание требует the."
+  - q: "We travelled ___."
+    options: ["by train","by the train"]
+    answer: 0
+    explain: "После by со способом передвижения артикль опускают."
+  - q: "He was elected ___."
+    options: ["president","presidency"]
+    answer: 0
+    explain: "Уникальная должность после назначения допускает нулевой артикль."
+  - q: "___ Hague hosted talks."
+    options: ["An","The"]
+    answer: 1
+    explain: "В этих именах закрепился the."

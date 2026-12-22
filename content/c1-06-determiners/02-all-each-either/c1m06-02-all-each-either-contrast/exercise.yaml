@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The ___ village voted."
+    options: ["whole","all"]
+    answer: 0
+    explain: "Whole следует за артиклем."
+  - q: "___ three agreed."
+    options: ["Every","All"]
+    answer: 1
+    explain: "All сочетается с числительным."
+  - q: "Every ___ week we meet."
+    options: ["other","others"]
+    answer: 0
+    explain: "Every other значит «через один»."
+  - q: "___ route will do."
+    options: ["Either","Both"]
+    answer: 0
+    explain: "Either выделяет один из двух вариантов."
+  - q: "Neither ___ them spoke."
+    options: ["from","of"]
+    answer: 1
+    explain: "Перед личным местоимением нужен of."

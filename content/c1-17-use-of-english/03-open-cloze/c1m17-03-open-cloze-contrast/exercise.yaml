@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Few, if ___, survived."
+    options: ["some","any"]
+    answer: 1
+    explain: "С if возможны any и его производные."
+  - q: "As ___ as I know, it's legal."
+    options: ["longer","far"]
+    answer: 1
+    explain: "As far as ограничивает область утверждения."
+  - q: "It's ___ wonder they left."
+    options: ["no","not"]
+    answer: 0
+    explain: "No определяет существительное в устойчивой конструкции."
+  - q: "We did ___ reluctantly."
+    options: ["it so","so"]
+    answer: 1
+    explain: "Do so заменяет действие."
+  - q: "He did it ___ purpose."
+    options: ["in","on"]
+    answer: 1
+    explain: "Намеренность передаёт on purpose, случайность — by chance."

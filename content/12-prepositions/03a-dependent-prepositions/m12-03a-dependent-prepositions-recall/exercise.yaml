@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I'm responsible ___ training. (обязанность)"
+    answers: ["for"]
+    explain: "Сферу ответственности вводит for."
+  - q: "Made ___ pure gold. (материал)"
+    answers: ["of"]
+    explain: "Узнаваемый материал вводит of."
+  - q: "She's good ___ solving puzzles. (умение)"
+    answers: ["at"]
+    explain: "Навык обозначаем через good at."
+  - q: "Rest is good ___ me. (польза)"
+    answers: ["for"]
+    explain: "Пользу выражает good for."
+  - q: "It was kind ___ her to help."
+    answers: ["of"]
+    explain: "Оценивая поступок, используем kind of."

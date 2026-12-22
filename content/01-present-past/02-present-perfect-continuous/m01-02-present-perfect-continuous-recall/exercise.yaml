@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Our only key ___ (disappear, Present Perfect)!"
+    answers: ["has disappeared","'s disappeared"]
+    explain: "Однократное событие с ясным результатом требует Simple."
+  - q: "We ___ (know) Jo since nursery school."
+    answers: ["have known","'ve known"]
+    explain: "Глаголы состояния own и know обычно не принимают Continuous."
+  - q: "How long have you ___ (jog, Continuous) today?"
+    answers: ["been jogging"]
+    explain: "Между have или has и формой на -ing нужно been."
+  - q: "So far Jo ___ (sew) six badges onto the coat."
+    answers: ["has sewn","'s sewn","has sewed","'s sewed"]
+    explain: "Считаем готовые результаты, поэтому подходит Perfect Simple."
+  - q: "We ___ (dig, подчеркни процесс) since dawn and still haven't finished this hole."
+    answers: ["have been digging","'ve been digging"]
+    explain: "Незавершённый процесс до настоящего момента передаёт Perfect Continuous."

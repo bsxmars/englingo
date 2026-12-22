@@ -2,6 +2,7 @@
 title: "'s, of или compound; артикли в связном тексте"
 book: [606, 607]
 sources:
+  - {title: "British Council · Possession and noun modifiers", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/possession-noun-modifiers"}
   - {title: "Oxford Practice Grammar Advanced — possessive и compound nouns, артикли и существительные в дискурсе", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: articles, упражнение 2", url: "https://www.perfect-english-grammar.com/articles-exercise-2.html"}
 ---
@@ -121,4 +122,10 @@ explain: "Объект уже введён, поэтому **the**; ещё лу�
 Наконец, найди ошибку: 's, of, compound и артикли, которые связывают предложения.
 
 ```exercise c1m05-discourse-error
+```
+
+```exercise c1m05-03-discourse-possessives-contrast
+```
+
+```exercise c1m05-03-discourse-possessives-recall
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It ___ be genuine. (невозможно)"
+    options: ["mustn't","can't"]
+    answer: 1
+    explain: "Can't выражает отрицательный вывод."
+  - q: "Applications must ___ signed."
+    options: ["be","are"]
+    answer: 0
+    explain: "Обязанность в пассиве строим с be."
+  - q: "You needn't ___."
+    options: ["attend","to attend"]
+    answer: 0
+    explain: "Модальный need не требует to."
+  - q: "Do we need ___ register?"
+    options: ["for","to"]
+    answer: 1
+    explain: "С do глагол need требует to."
+  - q: "He ought ___ better."
+    options: ["know","to know"]
+    answer: 1
+    explain: "Ought требует to даже перед перфектным инфинитивом."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "What did he ___ (bring)?"
+    answers: ["bring"]
+    explain: "После did нужна начальная форма."
+  - q: "You can't hear, ___ you?"
+    answers: ["can"]
+    explain: "После отрицания хвостик положительный."
+  - q: "She's left, ___ she? (краткий хвостик)"
+    answers: ["hasn't"]
+    explain: "Утверждение получает отрицательный хвостик с тем же вспомогательным."
+  - q: "Who ___ (write, вчера) this?"
+    answers: ["wrote"]
+    explain: "Вопрос к подлежащему обходится без did."
+  - q: "Tell me where ___ (he / live, сейчас)."
+    answers: ["he lives"]
+    explain: "Во вложенном вопросе порядок прямой."

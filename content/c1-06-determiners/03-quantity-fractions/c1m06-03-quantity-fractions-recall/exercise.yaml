@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Eight per cent ___ sales came from referrals."
+    answers: ["of"]
+    explain: "Перед целым после процента ставим of."
+  - q: "Half the rice ___ (be, сейчас) gone."
+    answers: ["is"]
+    explain: "С веществом доля согласуется в единственном числе."
+  - q: "Half the seats ___ (be, сейчас) vacant."
+    answers: ["are"]
+    explain: "Доля множества требует множественного числа."
+  - q: "___ errors occurred. (меньше, формально)"
+    answers: ["Fewer"]
+    explain: "С отдельными единицами выбираем fewer."
+  - q: "There was ___ enthusiasm. (мало)"
+    answers: ["little"]
+    explain: "Неисчисляемое сочетается с little."

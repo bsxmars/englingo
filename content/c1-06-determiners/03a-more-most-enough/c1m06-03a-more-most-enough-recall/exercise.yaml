@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Most ___ our savings vanished."
+    answers: ["of"]
+    explain: "Перед определителем ставим of."
+  - q: "___ residents stayed. (большинство)"
+    answers: ["Most"]
+    explain: "Most определяет существительное."
+  - q: "Give me ___ minutes. (two / more)"
+    answers: ["two more"]
+    explain: "Число ставим перед more."
+  - q: "It's ___ symbolic. (главным образом, на M)"
+    answers: ["mostly"]
+    explain: "Mostly — наречие."
+  - q: "Is it ___ (enough / clear)?"
+    answers: ["clear enough"]
+    explain: "Enough предшествует существительному и следует за признаком."

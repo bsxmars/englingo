@@ -117,3 +117,9 @@ explain: "Недовольный обслуживанием — ***dis**satisfie
 
 ```exercise m15-verbs-transform
 ```
+
+```exercise m15-03a-verbs-negative-prefixes-contrast
+```
+
+```exercise m15-03a-verbs-negative-prefixes-recall
+```

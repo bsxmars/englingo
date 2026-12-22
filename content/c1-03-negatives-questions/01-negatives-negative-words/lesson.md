@@ -114,3 +114,9 @@ explain: "*No sooner* — сравнительная конструкция, п�
 
 ```exercise c1m03-inversion-order
 ```
+
+```exercise c1m03-01-negatives-negative-words-contrast
+```
+
+```exercise c1m03-01-negatives-negative-words-recall
+```

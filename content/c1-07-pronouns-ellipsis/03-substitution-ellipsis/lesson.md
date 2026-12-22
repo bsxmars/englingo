@@ -2,6 +2,7 @@
 title: "Замена и эллипсис: one, so, do so, I'd like to"
 book: [806, 807, 808]
 sources:
+  - {title: "British Council · Avoiding repetition in a text", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/avoiding-repetition-text"}
   - {title: "Oxford Practice Grammar Advanced — substitution (one, so, do so) and ellipsis", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Cambridge C1 Advanced — формат экзамена", url: "https://www.cambridgeenglish.org/exams-and-tests/advanced/"}
 ---
@@ -129,4 +130,10 @@ explain: "После *like / want / need* в эллипсисе остаётся
 Перефразирование: убери повтор с помощью замены или эллипсиса.
 
 ```exercise c1m07-substitution-transform
+```
+
+```exercise c1m07-03-substitution-ellipsis-contrast
+```
+
+```exercise c1m07-03-substitution-ellipsis-recall
 ```

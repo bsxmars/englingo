@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ he chose surprised me. (то, что он выбрал)"
+    options: ["That","What"]
+    answer: 1
+    explain: "What совмещает связку и объект действия."
+  - q: "___ he resigned is certain. (факт)"
+    options: ["What","That"]
+    answer: 1
+    explain: "That вводит полное сообщение."
+  - q: "I wonder why ___."
+    options: ["did he leave","he left"]
+    answer: 1
+    explain: "Вложенный вопрос имеет прямой порядок."
+  - q: "It depends on ___ we agree."
+    options: ["whether","if"]
+    answer: 0
+    explain: "После предлога выбираем whether."
+  - q: "What matters ___ trust."
+    options: ["are","is"]
+    answer: 1
+    explain: "Перед единственным понятием здесь ставим is."

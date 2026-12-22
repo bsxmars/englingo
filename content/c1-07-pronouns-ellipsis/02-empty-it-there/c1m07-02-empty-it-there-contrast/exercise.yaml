@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ appears to be a flaw."
+    options: ["There","It"]
+    answer: 0
+    explain: "There вводит существование проблемы."
+  - q: "___ remains unclear why he left."
+    options: ["It","There"]
+    answer: 0
+    explain: "It предваряет придаточное."
+  - q: "It's no use ___."
+    options: ["protesting","to protest"]
+    answer: 0
+    explain: "После no use ставим герундий."
+  - q: "There ___ been objections."
+    options: ["has","have"]
+    answer: 1
+    explain: "Число определяет следующая именная группа."
+  - q: "I find ___ difficult to refuse."
+    options: ["it","there"]
+    answer: 0
+    explain: "It предваряет инфинитив после оценки объекта."

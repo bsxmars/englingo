@@ -2,6 +2,7 @@
 title: "Добавление, контраст, следствие, время и перечисление"
 book: [1703, 1704, 1705]
 sources:
+  - {title: "British Council · Contrasting ideas", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/contrasting-ideas"}
   - {title: "Oxford Practice Grammar Advanced — adding, contrasting, result, time and listing connectors", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Linking Words of Contrast", url: "https://www.perfect-english-grammar.com/linking-words-contrast-exercise-1.html"}
   - {title: "Perfect English Grammar: Linking Words of Reason", url: "https://www.perfect-english-grammar.com/linking-words-reason-exercise-2.html"}
@@ -110,4 +111,10 @@ explain: "После пропуска — причастие *forcing* в той
 ```
 
 ```exercise c1m16-adding-result-error
+```
+
+```exercise c1m16-02-adding-contrast-result-contrast
+```
+
+```exercise c1m16-02-adding-contrast-result-recall
 ```

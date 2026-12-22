@@ -2,6 +2,7 @@
 title: "Уступка и сокращённые обстоятельственные обороты"
 book: [1608, 1609]
 sources:
+  - {title: "British Council · Contrasting ideas", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/contrasting-ideas"}
   - {title: "Oxford Practice Grammar Advanced — Contrast clauses; reduced adverbial clauses", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Linking Words of Contrast", url: "https://www.perfect-english-grammar.com/linking-words-contrast-exercise-1.html"}
 ---
@@ -106,4 +107,10 @@ explain: "**Much as** + *love / like / admire / want* — формальная �
 ```
 
 ```exercise c1m15-contrast-transform
+```
+
+```exercise c1m15-03-contrast-reduced-contrast
+```
+
+```exercise c1m15-03-contrast-reduced-recall
 ```

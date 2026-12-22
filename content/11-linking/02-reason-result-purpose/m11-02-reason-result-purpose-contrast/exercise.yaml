@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We stayed because ___ the storm."
+    options: ["of","for"]
+    answer: 0
+    explain: "Перед существительным используем because of."
+  - q: "I whispered ___ that he could sleep."
+    options: ["so","such"]
+    answer: 0
+    explain: "So that вводит цель."
+  - q: "It was ___ a mess that we left."
+    options: ["so","such"]
+    answer: 1
+    explain: "Such предшествует именной группе, so — признаку."
+  - q: "In order ___ save time, we ran."
+    options: ["to","for"]
+    answer: 0
+    explain: "In order to вводит цель с инфинитивом."
+  - q: "As a ___, prices fell."
+    options: ["reason","result"]
+    answer: 1
+    explain: "As a result обозначает следствие."

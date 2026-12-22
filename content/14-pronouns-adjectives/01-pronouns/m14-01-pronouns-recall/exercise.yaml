@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ is getting dark. (погода)"
+    answers: ["It"]
+    explain: "Формальное it описывает погоду."
+  - q: "I cut ___. (себя)"
+    answers: ["myself"]
+    explain: "Возвратное местоимение относится к подлежащему."
+  - q: "I prefer the red ___. (вместо shirt)"
+    answers: ["one"]
+    explain: "One меняется по числу заменяемого предмета."
+  - q: "___ are two exits."
+    answers: ["There"]
+    explain: "There вводит новый объект."
+  - q: "They trust one ___."
+    answers: ["another"]
+    explain: "Взаимность выражают each other и one another."

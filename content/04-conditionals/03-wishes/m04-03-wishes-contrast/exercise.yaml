@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I wish I ___ her name now."
+    options: ["knew","know"]
+    answer: 0
+    explain: "Желание о настоящем требует прошедшей формы."
+  - q: "If only I ___ listened yesterday!"
+    options: ["had","have"]
+    answer: 0
+    explain: "Сожаление о прошлом выражает Past Perfect."
+  - q: "I wish it ___ stop raining."
+    options: ["would","will"]
+    answer: 0
+    explain: "Would передаёт желаемое изменение."
+  - q: "It's high time we ___."
+    options: ["left","leave"]
+    answer: 0
+    explain: "После high time с подлежащим ставим Past Simple."
+  - q: "I'd rather you ___ tonight. (брит.)"
+    options: ["stay","stayed"]
+    answer: 1
+    explain: "При смене подлежащего обычно берём Past Simple, при том же лице — инфинитив без to."

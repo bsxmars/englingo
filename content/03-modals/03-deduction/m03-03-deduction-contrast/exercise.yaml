@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "His coat is here. He ___ be nearby. (уверенный вывод)"
+    options: ["must","mustn't"]
+    answer: 0
+    explain: "Must выражает уверенный вывод."
+  - q: "That's impossible. It ___ be true."
+    options: ["needn't","can't"]
+    answer: 1
+    explain: "Can't исключает возможность."
+  - q: "He must have ___."
+    options: ["left","leave"]
+    answer: 0
+    explain: "Вывод о прошлом строим с have и третьей формой."
+  - q: "They might ___ forgotten."
+    options: ["have","has"]
+    answer: 0
+    explain: "В перфектной форме после модального ставим have."
+  - q: "You should ___ warned me."
+    options: ["have","has"]
+    answer: 0
+    explain: "Should have выражает запоздалый совет."

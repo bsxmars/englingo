@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I'd rather ___ (walk) home."
+    answers: ["walk"]
+    explain: "При смене подлежащего обычно берём Past Simple, при том же лице — инфинитив без to."
+  - q: "I wish I ___ (have) a garden now."
+    answers: ["had"]
+    explain: "Желание о настоящем требует прошедшей формы."
+  - q: "I wish I ___ (keep) that receipt yesterday."
+    answers: ["had kept","'d kept"]
+    explain: "Сожаление о прошлом выражает Past Perfect."
+  - q: "I wish they ___ stop shouting. (хочется перемены, на W)"
+    answers: ["would","'d"]
+    explain: "Would передаёт желаемое изменение."
+  - q: "It's high time he ___ (pay)."
+    answers: ["paid"]
+    explain: "После high time с подлежащим ставим Past Simple."

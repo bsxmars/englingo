@@ -131,3 +131,9 @@ explain: "Договорённость, которая не выполнена �
 
 ```exercise m02-future-past-transform
 ```
+
+```exercise m02-03a-future-in-past-contrast
+```
+
+```exercise m02-03a-future-in-past-recall
+```

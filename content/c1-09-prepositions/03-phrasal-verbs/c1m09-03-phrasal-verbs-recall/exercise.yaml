@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I won't put ___ this. (терпеть, две частицы)"
+    answers: ["up with"]
+    explain: "В put up with порядок фиксирован."
+  - q: "Carry ___ an audit. (проведи)"
+    answers: ["out"]
+    explain: "Carry out означает проведение работы."
+  - q: "I came ___ (her / across)."
+    answers: ["across her"]
+    explain: "Come across не разделяется."
+  - q: "Call the meeting ___! (отмени)"
+    answers: ["off"]
+    explain: "Call off означает отмену."
+  - q: "Rule ___ (out / them)."
+    answers: ["them out"]
+    explain: "Местоимение стоит перед отделяемой частицей."

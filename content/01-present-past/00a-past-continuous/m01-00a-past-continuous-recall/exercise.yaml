@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ Eli still working at ten? (вспомогательный глагол)"
+    answers: ["Was"]
+    explain: "В вопросе с -ing перед подлежащим ставим was или were."
+  - q: "We ___ (know) the route even then."
+    answers: ["knew"]
+    explain: "Момент узнавания и состояние знания передаём простой формой."
+  - q: "At that instant we ___ (cross, в процессе) the square."
+    answers: ["were crossing"]
+    explain: "Фон события передаёт Past Continuous."
+  - q: "We didn't ___ (notice) the change."
+    answers: ["notice"]
+    explain: "После did нужна начальная форма."
+  - q: "She waved, ___ (smile) and vanished."
+    answers: ["smiled"]
+    explain: "Последовательность завершённых действий требует Past Simple."

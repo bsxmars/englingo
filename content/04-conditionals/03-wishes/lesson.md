@@ -2,6 +2,7 @@
 title: "Жаль, что…: wish, if only, it's time, would rather"
 book: [149]
 sources:
+  - {title: "British Council · Unreal time", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/unreal-time"}
   - {title: "Oxford Practice Grammar — wish, if only, would rather, it's time", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Second Conditional (сдвиг времён в нереальных ситуациях)", url: "https://www.perfect-english-grammar.com/second-conditional-exercise-1.html"}
   - {title: "Perfect English Grammar: Third Conditional", url: "https://www.perfect-english-grammar.com/third-conditional-exercise-1.html"}
@@ -159,4 +160,10 @@ explain: "Сожаление о прошлом → wish + **Past Perfect**: *had
 ```
 
 ```exercise m04-wish-hope-gap
+```
+
+```exercise m04-03-wishes-contrast
+```
+
+```exercise m04-03-wishes-recall
 ```

@@ -2,6 +2,7 @@
 title: "Пассив с модальными, инфинитивами и герундиями"
 book: [501, 502]
 sources:
+  - {title: "British Council · Advanced passives review", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review"}
   - {title: "Oxford Practice Grammar Advanced — пассив с модальными глаголами, инфинитивами и герундиями", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: пассив, упражнение 3", url: "https://www.perfect-english-grammar.com/passive-exercise-3.html"}
   - {title: "Perfect English Grammar: пассив, упражнение 5", url: "https://www.perfect-english-grammar.com/passive-exercise-5.html"}
@@ -110,4 +111,10 @@ explain: "*not* ставится перед всей формой инфинит
 ```
 
 ```exercise c1m04-modal-passive-transform
+```
+
+```exercise c1m04-01-modal-passives-contrast
+```
+
+```exercise c1m04-01-modal-passives-recall
 ```

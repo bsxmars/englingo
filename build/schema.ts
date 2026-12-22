@@ -72,6 +72,8 @@ export const itemSchema = z.strictObject({
   audio_source: audioSourceSchema.nullish().transform((v) => v ?? null),
 });
 
+const flag = z.enum(['true', 'false']).optional().transform((v) => v === 'true');
+
 export const exerciseSchema = z.strictObject({
   title: str,
   type: str,
@@ -83,6 +85,8 @@ export const exerciseSchema = z.strictObject({
   transcript: str,
   audio_source: audioSourceSchema.nullish().transform((v) => v ?? null),
   items: z.array(itemSchema).nullish().transform((v) => v ?? []),
+  optional: flag,
+  connected: flag,
   pass: int,
   prompt: str,
   words: z

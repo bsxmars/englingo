@@ -123,3 +123,9 @@ explain: "*land* — неисчисляемое, поэтому глагол в 
 
 ```exercise c1m06-formal-quantity-choice
 ```
+
+```exercise c1m06-03-quantity-fractions-contrast
+```
+
+```exercise c1m06-03-quantity-fractions-recall
+```

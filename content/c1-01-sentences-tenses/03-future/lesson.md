@@ -95,3 +95,9 @@ explain: "Future Continuous — вежливый вопрос о планах: *
 
 ```exercise c1m01-future-transform
 ```
+
+```exercise c1m01-03-future-contrast
+```
+
+```exercise c1m01-03-future-recall
+```

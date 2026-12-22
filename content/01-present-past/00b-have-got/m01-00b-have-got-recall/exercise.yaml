@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He doesn't ___ (have) any pets."
+    answers: ["have"]
+    explain: "После отрицания с do глагол остаётся в начальной форме."
+  - q: "Yesterday I ___ (have) a day off."
+    answers: ["had"]
+    explain: "О прошлом говорим с had."
+  - q: "My bike has ___ two lights. (дополни have got)"
+    answers: ["got"]
+    explain: "В конструкции have got меняется только have."
+  - q: "___ you got a map?"
+    answers: ["Have"]
+    explain: "Перед got ставим have или has."
+  - q: "___ Tom have lunch here every day? (с do)"
+    answers: ["Does"]
+    explain: "О привычном приёме пищи спрашиваем с do или does."

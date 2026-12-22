@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "An ___ (REVERSE, необратимый) decline began."
+    answers: ["irreversible"]
+    explain: "Отрицание перед r даёт ir-."
+  - q: "Costs rose ___ (PROPORTION, несоразмерно)."
+    answers: ["disproportionately"]
+    explain: "Глагол требует наречия с отрицательной приставкой dis-."
+  - q: "The advert was ___ (LEAD, вводила в заблуждение)."
+    answers: ["misleading"]
+    explain: "Mis- меняет смысл, -ing описывает источник ошибки."
+  - q: "Check its ___ (RELY, надёжность)."
+    answers: ["reliability"]
+    explain: "Reliable образует существительное reliability."
+  - q: "An ___ (SEE, непредвиденный) delay occurred."
+    answers: ["unforeseen"]
+    explain: "Отрицание добавляем к причастию foreseen."

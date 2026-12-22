@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "If I'd studied, I ___ (know, would) the answer now."
+    answers: ["would know","'d know"]
+    explain: "Результат сейчас не требует have."
+  - q: "If I ___ (see) it, I'd have stopped."
+    answers: ["had seen","'d seen"]
+    explain: "Несбывшееся условие в прошлом требует Past Perfect."
+  - q: "Had we ___ (take) a taxi, we'd have arrived earlier."
+    answers: ["taken"]
+    explain: "При инверсии had выносим вперёд, причастие сохраняем."
+  - q: "I'd ___ gone if you'd asked."
+    answers: ["have"]
+    explain: "Прошлый результат требует would have."
+  - q: "If I were braver, I ___ (speak, would) yesterday."
+    answers: ["would have spoken","'d have spoken"]
+    explain: "Постоянное свойство меняет воображаемый прошлый результат."

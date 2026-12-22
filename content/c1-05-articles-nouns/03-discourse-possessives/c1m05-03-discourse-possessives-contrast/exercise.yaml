@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "A two-___ strike began."
+    options: ["day","days"]
+    answer: 0
+    explain: "В составном определении мера без -s."
+  - q: "In two ___ time we'll know."
+    options: ["weeks'","week's"]
+    answer: 0
+    explain: "Апостроф у множественного на s идёт после s."
+  - q: "The ___ ward closed."
+    options: ["children's","childrens'"]
+    answer: 0
+    explain: "Нестандартное множественное без s получает 's."
+  - q: "A colleague of ___ called."
+    options: ["my","mine"]
+    answer: 1
+    explain: "После of нужна самостоятельная притяжательная форма."
+  - q: "A report arrived. ___ report was unsigned. (тот же)"
+    options: ["The","A"]
+    answer: 0
+    explain: "Повторная ссылка определённая."

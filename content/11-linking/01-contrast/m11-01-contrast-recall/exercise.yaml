@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ the delay, we won. (несмотря на, одно слово)"
+    answers: ["Despite"]
+    explain: "Despite принимает именную группу."
+  - q: "It was cold. ___, we stayed. (однако, на H)"
+    answers: ["However"]
+    explain: "Однако между предложениями передаём через however."
+  - q: "I cook, ___ Leo cleans. (тогда как)"
+    answers: ["whereas","while"]
+    explain: "Whereas и while сопоставляют факты."
+  - q: "___ it rained, we played. (хотя)"
+    answers: ["Although","Though","Even though"]
+    explain: "Перед полным предложением подходит although."
+  - q: "In spite ___ losing, we smiled."
+    answers: ["of"]
+    explain: "В сочетании in spite of обязателен of."

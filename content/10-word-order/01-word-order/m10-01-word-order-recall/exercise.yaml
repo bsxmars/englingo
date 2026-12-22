@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "A ___ (wooden / large) gate."
+    answers: ["large wooden"]
+    explain: "Размер предшествует цвету и материалу."
+  - q: "We need ___ (chairs / enough)."
+    answers: ["enough chairs"]
+    explain: "Перед существительным ставим enough."
+  - q: "He ___ (rarely / eat) meat."
+    answers: ["rarely eats"]
+    explain: "Частотность обычно ставим перед смысловым глаголом."
+  - q: "Are you ___ (enough / old)?"
+    answers: ["old enough"]
+    explain: "Enough следует за прилагательным."
+  - q: "They ___ (usually / be, сейчас) busy."
+    answers: ["are usually"]
+    explain: "Наречие частоты обычно следует за be."

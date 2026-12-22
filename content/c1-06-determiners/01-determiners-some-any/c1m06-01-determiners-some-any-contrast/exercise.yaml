@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ these files vanished."
+    options: ["Some of","Some"]
+    answer: 0
+    explain: "Перед определителем часть выделяется через of."
+  - q: "Choose ___ seat you like. (любой)"
+    options: ["no","any"]
+    answer: 1
+    explain: "Any допускает свободный выбор."
+  - q: "___ thirty delegates came. (около)"
+    options: ["Some","Any"]
+    answer: 0
+    explain: "Some перед числом выражает приблизительность."
+  - q: "Would you like ___ soup? (предложение)"
+    options: ["some","no"]
+    answer: 0
+    explain: "В предложении угощения естественно some."
+  - q: "I have ___ objection."
+    options: ["none","no"]
+    answer: 1
+    explain: "No определяет существительное, none заменяет его."

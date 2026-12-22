@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Turn ___."
+    options: ["it off","off it"]
+    answer: 0
+    explain: "Местоимение стоит перед отделяемой частицей."
+  - q: "Look ___."
+    options: ["after him","him after"]
+    answer: 0
+    explain: "Look after не разделяется."
+  - q: "Please pick ___."
+    options: ["up them","them up"]
+    answer: 1
+    explain: "У pick up местоимение внутри."
+  - q: "The engine broke ___."
+    options: ["up","down"]
+    answer: 1
+    explain: "Break down значит «сломаться»."
+  - q: "Put ___."
+    options: ["it off","off it"]
+    answer: 0
+    explain: "В put off местоимение идёт перед off."

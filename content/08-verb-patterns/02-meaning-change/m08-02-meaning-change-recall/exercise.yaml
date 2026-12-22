@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He stopped ___ (bite) his nails for good."
+    answers: ["biting"]
+    explain: "Прекращение действия выражаем через -ing."
+  - q: "I stopped ___ (eat, цель остановки)."
+    answers: ["to eat"]
+    explain: "Цель остановки выражает инфинитив."
+  - q: "I remember ___ (meet) you in May."
+    answers: ["meeting","having met"]
+    explain: "Воспоминание передаёт герундий."
+  - q: "I regret ___ (say, объявляю сейчас) that we lost."
+    answers: ["to say"]
+    explain: "Для сообщения плохой новости подходит regret to."
+  - q: "Remember ___ (call) me tonight."
+    answers: ["to call"]
+    explain: "Будущая задача требует инфинитива."

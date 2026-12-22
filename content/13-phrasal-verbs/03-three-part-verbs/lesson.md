@@ -2,6 +2,7 @@
 title: "Глагол + частица + предлог: look forward to, put up with"
 book: [131]
 sources:
+  - {title: "British Council · Phrasal verbs", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs"}
   - {title: "Oxford Practice Grammar — глагол + наречие + предлог", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: фразовые глаголы, упражнение 3", url: "https://www.perfect-english-grammar.com/phrasal-verbs-exercise-3.html"}
   - {title: "Perfect English Grammar: глаголы с предлогами, упражнение 2", url: "https://www.perfect-english-grammar.com/verbs-and-prepositions-exercise-2.html"}
@@ -114,4 +115,10 @@ explain: "Трёхчастный глагол не разделяется: *put 
 ```
 
 ```exercise m13-three-part-transform
+```
+
+```exercise m13-03-three-part-verbs-contrast
+```
+
+```exercise m13-03-three-part-verbs-recall
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ Ivy got a spare key?"
+    options: ["Does","Has"]
+    answer: 1
+    explain: "Перед got ставим have или has."
+  - q: "___ you have cereal for breakfast?"
+    options: ["Have","Do"]
+    answer: 1
+    explain: "О привычном приёме пищи спрашиваем с do или does."
+  - q: "Last term we ___ a different tutor."
+    options: ["have got","had"]
+    answer: 1
+    explain: "О прошлом говорим с had."
+  - q: "Mia hasn't ___ a ticket."
+    options: ["got","have"]
+    answer: 0
+    explain: "В конструкции have got меняется только have."
+  - q: "They don't ___ a balcony."
+    options: ["has","have"]
+    answer: 1
+    explain: "После отрицания с do глагол остаётся в начальной форме."

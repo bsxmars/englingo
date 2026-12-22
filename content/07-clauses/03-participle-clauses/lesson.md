@@ -2,6 +2,7 @@
 title: "Participle clauses: сокращаем придаточные"
 book: [143]
 sources:
+  - {title: "British Council · Participle clauses", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"}
   - {title: "Oxford Practice Grammar — participle clauses", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Relative Clauses (4)", url: "https://www.perfect-english-grammar.com/relative-clauses-exercise-4.html"}
   - {title: "Perfect English Grammar: Relative Clauses (2)", url: "https://www.perfect-english-grammar.com/relative-clauses-exercise-2.html"}
@@ -164,4 +165,10 @@ explain: "Смотрит в окно **I** — подлежащее главно
 ```
 
 ```exercise m07-there-ing-transform
+```
+
+```exercise m07-03-participle-clauses-contrast
+```
+
+```exercise m07-03-participle-clauses-recall
 ```

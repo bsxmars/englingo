@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ wins gets a medal."
+    options: ["Whoever","Whatever"]
+    answer: 0
+    explain: "Whoever относится к человеку."
+  - q: "___ happens, stay calm."
+    options: ["Whatever","Whoever"]
+    answer: 0
+    explain: "Whatever относится к ситуации или предмету."
+  - q: "___ costly it is, we need it."
+    options: ["Whatever","However"]
+    answer: 1
+    explain: "However усиливает признак в уступке."
+  - q: "Call ___ you like. (когда)"
+    options: ["whenever","whatever"]
+    answer: 0
+    explain: "Whenever оставляет время открытым."
+  - q: "No ___ who asks, refuse."
+    options: ["matter","difference"]
+    answer: 0
+    explain: "No matter с вопросительным словом вводит уступку."

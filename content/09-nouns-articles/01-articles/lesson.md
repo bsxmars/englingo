@@ -242,3 +242,9 @@ explain: "Страна во множественном числе → **the Neth
 
 ```exercise m09-articles-places-gap
 ```
+
+```exercise m09-01-articles-contrast
+```
+
+```exercise m09-01-articles-recall
+```

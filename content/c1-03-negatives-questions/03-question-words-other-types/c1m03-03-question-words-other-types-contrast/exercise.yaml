@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ of these two fits?"
+    options: ["Which","Whose"]
+    answer: 0
+    explain: "Of задаёт ограниченный выбор."
+  - q: "To ___ was it addressed? (формально)"
+    options: ["whom","who"]
+    answer: 0
+    explain: "После предлога в формальном вопросе ставим whom."
+  - q: "How ___ nobody noticed?"
+    options: ["come","does"]
+    answer: 0
+    explain: "После how come сохраняем прямой порядок."
+  - q: "___ signature is this?"
+    options: ["Whose","Who's"]
+    answer: 0
+    explain: "Whose спрашивает о принадлежности."
+  - q: "What ___ she like? (характер)"
+    options: ["does","is"]
+    answer: 1
+    explain: "Be like спрашивает о свойствах, like с do — о вкусах."

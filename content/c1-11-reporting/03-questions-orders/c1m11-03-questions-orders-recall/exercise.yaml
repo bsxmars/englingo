@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She warned us ___ investing. (предостерегла от)"
+    answers: ["against"]
+    explain: "Warn against вводит действие через -ing."
+  - q: "He instructed me ___ (proceed)."
+    answers: ["to proceed"]
+    explain: "Приказ с адресатом требует to."
+  - q: "I recommended ___ (leave, герундий) early."
+    answers: ["leaving"]
+    explain: "Без адресата совет допускает герундий."
+  - q: "She wondered ___ to object. (ли)"
+    answers: ["whether"]
+    explain: "Перед инфинитивом употребляем whether."
+  - q: "He asked where ___ (she / work, Past Simple)."
+    answers: ["she worked"]
+    explain: "Косвенный вопрос сохраняет прямой порядок."

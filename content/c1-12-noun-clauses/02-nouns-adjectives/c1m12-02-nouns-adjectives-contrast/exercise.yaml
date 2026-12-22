@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The fact ___ he lied matters."
+    options: ["what","that"]
+    answer: 1
+    explain: "That раскрывает содержание существительного."
+  - q: "I'm aware ___ it failed."
+    options: ["that","what"]
+    answer: 0
+    explain: "That вводит содержание осведомлённости или уверенности."
+  - q: "It depends ___ what you mean."
+    options: ["of","on"]
+    answer: 1
+    explain: "Перед what сохраняем предлог управляющего слова."
+  - q: "There's no doubt ___ she won."
+    options: ["what","that"]
+    answer: 1
+    explain: "Полное сообщение после существительного вводим через that."
+  - q: "I'm unsure ___ to sign."
+    options: ["that","whether"]
+    answer: 1
+    explain: "Неопределённость перед инфинитивом выражает whether."

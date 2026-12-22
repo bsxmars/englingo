@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It was ___ honour."
+    options: ["an","a"]
+    answer: 0
+    explain: "Немая h оставляет гласный звук первым."
+  - q: "She's ___ university lecturer."
+    options: ["an","a"]
+    answer: 1
+    explain: "Начальный /j/ требует a."
+  - q: "She plays ___ cello. (обычная британская форма, инструмент вообще)"
+    options: ["the","a"]
+    answer: 0
+    explain: "Перед музыкальным инструментом традиционно ставят the."
+  - q: "___ more we learn, the less we fear."
+    options: ["A","The"]
+    answer: 1
+    explain: "Связанные сравнения вводят через the."
+  - q: "They hired ___ historian. (h произносится)"
+    options: ["a","an"]
+    answer: 0
+    explain: "Артикль зависит от первого звука профессии."

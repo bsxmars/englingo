@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I can ___."
+    options: ["float","to float"]
+    answer: 0
+    explain: "После can идёт начальная форма."
+  - q: "We managed ___ escape."
+    options: ["to","for"]
+    answer: 0
+    explain: "Manage требует инфинитива с to."
+  - q: "Will Jo ___ able to swim?"
+    options: ["is","be"]
+    answer: 1
+    explain: "После will нужен инфинитив be."
+  - q: "Are we ___ to film?"
+    options: ["allowed","allow"]
+    answer: 0
+    explain: "Разрешение передаёт пассив be allowed to."
+  - q: "___ I sit here?"
+    options: ["Am","May"]
+    answer: 1
+    explain: "May I вежливо запрашивает разрешение."

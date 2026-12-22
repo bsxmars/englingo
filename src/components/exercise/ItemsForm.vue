@@ -3,6 +3,7 @@
 import { Alert } from '@ilomee/aura-vue';
 import { nextTick, ref } from 'vue';
 import { grade, type ItemResult } from '../../course/grade.ts';
+import type { PracticeItem } from '../../course/mix.ts';
 import { plural } from '../../course/text.ts';
 import type { Exercise } from '../../course/types.ts';
 import { useDraft } from '../../composables/useDraft.ts';
@@ -11,14 +12,14 @@ import AudioSource from '../AudioSource.vue';
 
 // Both task kinds get the same props and slots from ExerciseView; each uses what it needs.
 defineOptions({ inheritAttrs: false });
-const props = defineProps<{ ex: Exercise; base: string }>();
-const emit = defineEmits<{ checked: [] }>();
+const props = defineProps<{ ex: Pick<Exercise, 'items' | 'pass' | 'id'>; base: string; round?: PracticeItem[] }>();
+const emit = defineEmits<{ checked: [results: boolean[]] }>();
 const progress = useProgress();
 
 const fresh = () => props.ex.items.map((it) => it.prefill);
 const answers = ref<string[]>(fresh());
 try {
-  const draft: unknown = JSON.parse(progress.exercise(props.ex.id).draft || 'null');
+  const draft: unknown = props.round ? null : JSON.parse(progress.exercise(props.ex.id).draft || 'null');
   if (Array.isArray(draft)) {
     draft.forEach((v, i) => {
       if (i < answers.value.length && typeof v === 'string' && v !== '') answers.value[i] = v;
@@ -33,7 +34,9 @@ const summary = ref<{ tone: 'success' | 'danger'; title: string; text: string } 
 const form = ref<HTMLFormElement | null>(null);
 const resultEl = ref<HTMLElement | null>(null);
 
-const save = useDraft(() => progress.saveDraft(props.ex.id, JSON.stringify(answers.value)));
+const save = useDraft(() => {
+  if (!props.round) progress.saveDraft(props.ex.id, JSON.stringify(answers.value));
+});
 
 function changed(i: number) {
   results.value[i] = null;
@@ -54,19 +57,21 @@ function clearWords(i: number) {
 
 async function check() {
   const g = grade(props.ex, answers.value);
-  progress.saveAttempt(props.ex.id, [...answers.value], g.oks, g.passed);
+  if (!props.round) progress.saveAttempt(props.ex.id, [...answers.value], g.oks, g.passed);
   results.value = g.results;
   const left = props.ex.pass - g.score;
+  let feedback = 'Разбери ошибки ниже — объяснение под каждым пунктом.';
+  if (g.score === g.total) feedback = 'Без единой ошибки.';
+  else if (props.round) feedback = 'Ошибки попадут в следующий раунд. Разбор есть под каждым заданием.';
+  else if (!g.passed) {
+    feedback = `Для зачёта нужно ещё ${left} ${plural(left, 'правильный ответ', 'правильных ответа', 'правильных ответов')}. Исправь отмеченные пункты и проверь снова.`;
+  }
   summary.value = {
     tone: g.passed ? 'success' : 'danger',
-    title: `${g.score} из ${g.total}` + (g.passed ? ' — засчитано' : ''),
-    text: g.passed
-      ? g.score === g.total
-        ? 'Без единой ошибки.'
-        : 'Разбери ошибки ниже — объяснение под каждым пунктом.'
-      : `Для зачёта нужно ещё ${left} ${plural(left, 'правильный ответ', 'правильных ответа', 'правильных ответов')}. Исправь отмеченные пункты и проверь снова.`,
+    title: `${g.score} из ${g.total}` + (g.passed && !props.round ? ' — засчитано' : ''),
+    text: feedback,
   };
-  emit('checked');
+  emit('checked', g.oks);
   await nextTick();
   const firstBad = form.value?.querySelector('.item.bad');
   (firstBad ?? resultEl.value)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -111,6 +116,10 @@ defineExpose({ check, reset });
       <div class="item-row">
         <span class="item-n" aria-hidden="true">{{ it.n }}</span>
         <div class="item-body aura-stack" style="--aura-gap: var(--space-2)">
+          <details v-if="round" lang="ru" class="aura-text aura-text--caption muted mix-instruction">
+            <summary>{{ round[i]!.source.title }} · инструкция</summary>
+            <div v-html="round[i]!.source.intro" />
+          </details>
           <audio v-if="it.audio" class="player" controls preload="none" :src="base + it.audio" />
           <AudioSource v-if="it.source" :source="it.source" />
 

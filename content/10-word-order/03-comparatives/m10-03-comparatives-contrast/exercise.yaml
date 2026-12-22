@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It's ___ cheaper."
+    options: ["much","very"]
+    answer: 0
+    explain: "Степень сравнения усиливают much и far."
+  - q: "As cold ___ ice."
+    options: ["than","as"]
+    answer: 1
+    explain: "Равенство выражает as … as."
+  - q: "The ___ I read, the more I learn."
+    options: ["most","more"]
+    answer: 1
+    explain: "Параллельное изменение требует двух the."
+  - q: "It's the ___ of all."
+    options: ["worse","worst"]
+    answer: 1
+    explain: "Для превосходной степени у good и bad особые формы."
+  - q: "This weighs ___ much."
+    options: ["as twice","twice as"]
+    answer: 1
+    explain: "Множитель ставим перед as."

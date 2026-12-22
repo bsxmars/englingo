@@ -2,6 +2,7 @@
 title: "Present Simple и Continuous, глаголы состояния"
 book: [4, 5, 6, 7, 8, 9, 10, 31, 32, 33]
 sources:
+  - {title: "British Council · Present simple", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"}
   - {title: "Oxford Practice Grammar — Present Simple и Present Continuous, глаголы состояния, Past Continuous", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Past Simple или Past Continuous (1)", url: "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-1.html"}
   - {title: "Perfect English Grammar: Past Simple или Past Continuous (2)", url: "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-2.html"}
@@ -195,4 +196,10 @@ explain: "*think about* = «обдумывать» — это действие, 
 ```
 
 ```exercise m01-present-senses-choice
+```
+
+```exercise m01-00-present-tenses-contrast
+```
+
+```exercise m01-00-present-tenses-recall
 ```

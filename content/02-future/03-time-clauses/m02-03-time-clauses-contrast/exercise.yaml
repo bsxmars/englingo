@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Wait until it ___."
+    options: ["will stop","stops"]
+    answer: 1
+    explain: "После союза времени о будущем говорим в Present."
+  - q: "I wonder when ___."
+    options: ["she will arrive","will she arrive"]
+    answer: 0
+    explain: "В косвенном вопросе с will порядок прямой."
+  - q: "As ___ as we land, call."
+    options: ["fast","soon"]
+    answer: 1
+    explain: "As soon as значит «как только»."
+  - q: "We're about ___."
+    options: ["to leave","leaving"]
+    answer: 0
+    explain: "Be about to означает «вот-вот»."
+  - q: "Once you've ___, we'll go."
+    options: ["ate","eaten"]
+    answer: 1
+    explain: "Present Perfect подчёркивает завершённость."

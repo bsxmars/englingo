@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The minister is ___ Parliament. (план)"
+    options: ["address","to address"]
+    answer: 1
+    explain: "Be to сообщает об официальной договорённости."
+  - q: "The scheme is on the ___ of collapse."
+    options: ["verge","approach"]
+    answer: 0
+    explain: "On the verge of описывает близкое событие."
+  - q: "By then costs will ___ doubled."
+    options: ["has","have"]
+    answer: 1
+    explain: "Результат к будущей точке выражает Future Perfect."
+  - q: "I was ___ to object when he withdrew."
+    options: ["point","about"]
+    answer: 1
+    explain: "Was about to показывает прерванное намерение."
+  - q: "Little did we know it ___ last decades. (из прошлого)"
+    options: ["will","would"]
+    answer: 1
+    explain: "Would выражает будущее из прошлого."

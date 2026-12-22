@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "One should trust ___ (one, себя)."
+    answers: ["oneself"]
+    explain: "Формальное one имеет формы one's и oneself."
+  - q: "We blamed ___ (мы сами себя)."
+    answers: ["ourselves"]
+    explain: "Субъект и объект совпадают."
+  - q: "They respect one ___."
+    answers: ["another"]
+    explain: "Для взаимности нужны each other или one another."
+  - q: "She chaired it ___. (сама)"
+    answers: ["herself"]
+    explain: "Возвратная форма усиливает исполнителя."
+  - q: "Our costs exceed ___ of our rivals. (замена costs на T)"
+    answers: ["those"]
+    explain: "That и those заменяют существительное с учётом числа."

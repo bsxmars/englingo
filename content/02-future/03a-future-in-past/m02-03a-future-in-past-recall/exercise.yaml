@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She was bound ___ win."
+    answers: ["to"]
+    explain: "Bound to выражает уверенность."
+  - q: "The bus was due ___ (arrive) at six."
+    answers: ["to arrive"]
+    explain: "Due to с глаголом указывает на расписание."
+  - q: "She said she ___ call. (сдвинь will)"
+    answers: ["would","'d"]
+    explain: "В прошлом will переходит в would."
+  - q: "I ___ going to cycle, but it rained."
+    answers: ["was"]
+    explain: "В прошлом going to требует was или were."
+  - q: "I was ___ to sneeze. (вот-вот)"
+    answers: ["about"]
+    explain: "About to передаёт близость события."

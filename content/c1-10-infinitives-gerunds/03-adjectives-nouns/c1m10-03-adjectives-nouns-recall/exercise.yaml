@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "They're unlikely ___ agree."
+    answers: ["to"]
+    explain: "Likely и unlikely требуют инфинитива."
+  - q: "A refusal ___ (comply) followed."
+    answers: ["to comply"]
+    explain: "Существительные действия допускают поясняющий инфинитив."
+  - q: "The risk ___ losing remains."
+    answers: ["of"]
+    explain: "После prospect и risk перед -ing ставим of."
+  - q: "We're eager ___ (contribute)."
+    answers: ["to contribute"]
+    explain: "После прилагательного готовности ставим инфинитив."
+  - q: "There's little point ___ protesting. (предлог)"
+    answers: ["in"]
+    explain: "В конструкции no point in нужен герундий."

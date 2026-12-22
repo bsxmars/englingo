@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I've waited ___ noon."
+    options: ["since","for"]
+    answer: 0
+    explain: "Since вводит начало, for — период."
+  - q: "I called ___ lunch."
+    options: ["while","during"]
+    answer: 1
+    explain: "During требует существительного, while — предложения."
+  - q: "Finish ___ five."
+    options: ["until","by"]
+    answer: 1
+    explain: "By задаёт срок, until — конец процесса."
+  - q: "She works ___ a pilot. (профессия)"
+    options: ["as","like"]
+    answer: 0
+    explain: "As обозначает роль, like — сходство."
+  - q: "I left two days ___."
+    options: ["ago","since"]
+    answer: 0
+    explain: "Ago отсчитывает от настоящего."

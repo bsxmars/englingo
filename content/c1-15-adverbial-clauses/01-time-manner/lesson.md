@@ -99,3 +99,9 @@ explain: "**No sooner + had + подлежащее + V3 … than**. Пара *no
 
 ```exercise c1m15-time-manner-transform
 ```
+
+```exercise c1m15-01-time-manner-contrast
+```
+
+```exercise c1m15-01-time-manner-recall
+```

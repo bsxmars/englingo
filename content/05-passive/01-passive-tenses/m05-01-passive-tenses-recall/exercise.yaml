@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The pier is ___ repaired. (сейчас, Continuous)"
+    answers: ["being"]
+    explain: "Процесс в пассиве отмечает being."
+  - q: "Silk is ___ (make) here."
+    answers: ["made"]
+    explain: "После be в пассиве нужна третья форма."
+  - q: "Fees will ___ refunded."
+    answers: ["be"]
+    explain: "После will ставим be."
+  - q: "Both doors ___ locked yesterday. (be, Past Simple)"
+    answers: ["were"]
+    explain: "Множественное число в прошлом требует were."
+  - q: "Both have ___ signed."
+    answers: ["been"]
+    explain: "Perfect Passive включает been."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I prefer the cheaper ___. (несколько)"
+    options: ["ones","one"]
+    answer: 0
+    explain: "One заменяет исчисляемое существительное с учётом числа."
+  - q: "Will it pass? I suppose ___."
+    options: ["it","so"]
+    answer: 1
+    explain: "So заменяет положительное сообщение."
+  - q: "Will it fail? I hope ___."
+    options: ["not","no"]
+    answer: 0
+    explain: "Not заменяет отрицательное сообщение."
+  - q: "She resigned and advised me to do ___."
+    options: ["one","so"]
+    answer: 1
+    explain: "Do so заменяет уже названное действие."
+  - q: "Join us if you'd like ___."
+    options: ["so","to"]
+    answer: 1
+    explain: "При опущенном инфинитиве возможно одиночное to."

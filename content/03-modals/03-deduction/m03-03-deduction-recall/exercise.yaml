@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I should ___ listened."
+    answers: ["have"]
+    explain: "Should have выражает запоздалый совет."
+  - q: "We may ___ missed a turn."
+    answers: ["have"]
+    explain: "В перфектной форме после модального ставим have."
+  - q: "It ___ be June already! (невозможно, can)"
+    answers: ["cannot","can't","can not"]
+    explain: "Can't исключает возможность."
+  - q: "She ___ be exhausted. (должно быть, одно слово на M)"
+    answers: ["must"]
+    explain: "Must выражает уверенный вывод."
+  - q: "She must have ___ (take) it."
+    answers: ["taken"]
+    explain: "Вывод о прошлом строим с have и третьей формой."

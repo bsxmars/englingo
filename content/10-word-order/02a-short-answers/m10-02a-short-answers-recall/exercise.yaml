@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Have they eaten? Yes, they ___."
+    answers: ["have"]
+    explain: "Perfect сохраняет have или has."
+  - q: "I can't swim. ___ can I."
+    answers: ["Neither","Nor"]
+    explain: "Отрицательное согласие вводим через neither или nor."
+  - q: "Does she sing? Yes, she ___."
+    answers: ["does"]
+    explain: "Короткий ответ повторяет do или does."
+  - q: "Will we win? I think ___. (думаю, да)"
+    answers: ["so"]
+    explain: "So заменяет положительное придаточное."
+  - q: "I can cook. So ___ I."
+    answers: ["can"]
+    explain: "Положительное согласие требует инверсии с so."

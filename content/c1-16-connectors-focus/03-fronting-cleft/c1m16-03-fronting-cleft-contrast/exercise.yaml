@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Rarely ___ seen such unity."
+    options: ["have we","we have"]
+    answer: 0
+    explain: "Начальное ограничительное наречие вызывает инверсию."
+  - q: "Under no circumstances ___ agree."
+    options: ["should you","you should"]
+    answer: 0
+    explain: "После вынесенного отрицания вспомогательный идёт первым."
+  - q: "Here ___. (сообщаю о прибытии, инверсия)"
+    options: ["the bus comes","comes the bus"]
+    answer: 1
+    explain: "С личным местоимением после here сохраняем прямой порядок."
+  - q: "___ I resent is the delay."
+    options: ["That","What"]
+    answer: 1
+    explain: "Псевдорасщеплённое предложение выделяет элемент после be."
+  - q: "It was yesterday ___ we met."
+    options: ["that","what"]
+    answer: 0
+    explain: "В it-cleft время выделяется между was и that."

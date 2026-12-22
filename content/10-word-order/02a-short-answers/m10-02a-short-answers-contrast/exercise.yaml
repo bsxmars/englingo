@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Do you ski? Yes, I ___."
+    options: ["do","am"]
+    answer: 0
+    explain: "Короткий ответ повторяет do или does."
+  - q: "Has he left? No, he ___."
+    options: ["hasn't","isn't"]
+    answer: 0
+    explain: "Perfect сохраняет have или has."
+  - q: "I dance. So ___ I."
+    options: ["am","do"]
+    answer: 1
+    explain: "Положительное согласие требует инверсии с so."
+  - q: "I don't drive. ___ do I."
+    options: ["Neither","So"]
+    answer: 0
+    explain: "Отрицательное согласие вводим через neither или nor."
+  - q: "Will it work? I hope ___."
+    options: ["it","so"]
+    answer: 1
+    explain: "So заменяет положительное придаточное."

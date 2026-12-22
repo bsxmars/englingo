@@ -115,3 +115,9 @@ explain: "*didn't have to* = «не обязательно», а исходна�
 
 ```exercise m06-modals-order
 ```
+
+```exercise m06-01a-reported-modals-contrast
+```
+
+```exercise m06-01a-reported-modals-recall
+```

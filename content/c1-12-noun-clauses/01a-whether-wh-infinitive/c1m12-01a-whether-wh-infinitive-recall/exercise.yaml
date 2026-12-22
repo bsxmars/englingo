@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Tell us ___ or not it worked."
+    answers: ["Whether"]
+    explain: "Перед or not употребляем whether."
+  - q: "I know ___ of the two failed."
+    answers: ["which"]
+    explain: "Ограниченный набор с of требует which."
+  - q: "Explain ___ to proceed. (как)"
+    answers: ["how"]
+    explain: "How с инфинитивом обозначает способ."
+  - q: "___ he agrees remains uncertain. (ли, одно слово)"
+    answers: ["Whether"]
+    explain: "В придаточном подлежащем выбираем whether."
+  - q: "We debated ___ to withdraw. (ли)"
+    answers: ["whether"]
+    explain: "Перед to-инфинитивом требуется whether."

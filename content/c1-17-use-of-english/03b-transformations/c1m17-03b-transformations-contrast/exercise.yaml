@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I regret leaving. → I wish I ___ then."
+    options: ["didn't leave","hadn't left"]
+    answer: 1
+    explain: "Сожаление о прошлом требует Past Perfect."
+  - q: "We only realised later. → Only later ___."
+    options: ["we realised","did we realise"]
+    answer: 1
+    explain: "Вынесенное ограничение вызывает инверсию."
+  - q: "They say he escaped yesterday. → He is said ___ yesterday."
+    options: ["to have escaped","to escape"]
+    answer: 0
+    explain: "Предшествование в пассивном пересказе передаёт перфектный инфинитив."
+  - q: "I couldn't enter. → I was prevented ___. (мне помешали)"
+    options: ["from entering","to enter"]
+    answer: 0
+    explain: "Даже в пассиве prevent требует from перед герундием."
+  - q: "Without Jo, we'd have lost. → ___ Jo, we'd have lost."
+    options: ["But for","If for"]
+    answer: 0
+    explain: "But for заменяет развёрнутое условие с hadn't been for."

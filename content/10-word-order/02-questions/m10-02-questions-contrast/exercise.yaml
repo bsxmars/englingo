@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Who ___ it?"
+    options: ["broke","did broke"]
+    answer: 0
+    explain: "Вопрос к подлежащему обходится без did."
+  - q: "Who did you ___?"
+    options: ["met","meet"]
+    answer: 1
+    explain: "После did нужна начальная форма."
+  - q: "Do you know where ___?"
+    options: ["is it","it is"]
+    answer: 1
+    explain: "Во вложенном вопросе порядок прямой."
+  - q: "You're coming, ___ you?"
+    options: ["don't","aren't"]
+    answer: 1
+    explain: "Утверждение получает отрицательный хвостик с тем же вспомогательным."
+  - q: "He didn't pay, ___ he?"
+    options: ["did","does"]
+    answer: 0
+    explain: "После отрицания хвостик положительный."

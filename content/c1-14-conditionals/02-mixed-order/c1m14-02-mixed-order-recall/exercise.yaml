@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "If he were honest, he ___ (confess, would) last night."
+    answers: ["would have confessed","'d have confessed"]
+    explain: "Постоянное качество влияет на воображаемое прошлое."
+  - q: "Had he ___ (go), he'd know now."
+    answers: ["gone"]
+    explain: "В прошлом условии после had нужно причастие."
+  - q: "If we'd invested, we ___ (be, would) richer now."
+    answers: ["would be","'d be"]
+    explain: "Прошлое условие влияет на настоящее."
+  - q: "Had it ___ been for her, we'd be lost."
+    answers: ["not"]
+    explain: "Not в инверсии следует за подлежащим."
+  - q: "We'd be safe now if we ___ (act) sooner."
+    answers: ["had acted","'d acted"]
+    explain: "Позиция условия не меняет Past Perfect."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I ___ pay yesterday! (усилительное do)"
+    answers: ["did"]
+    explain: "Время несёт did."
+  - q: "___ we need is a signature. (всё, что, одно слово)"
+    answers: ["All"]
+    explain: "All ограничивает желаемое одним элементом."
+  - q: "It wasn't ___ dawn that we slept. (только на рассвете)"
+    answers: ["until"]
+    explain: "Not until подчёркивает поздний момент."
+  - q: "She does ___ (appreciate) it."
+    answers: ["appreciate"]
+    explain: "После усилительного do стоит начальная форма."
+  - q: "What I did ___ apologise. (be, прошлое)"
+    answers: ["was"]
+    explain: "Оборот what … did выделяет действие после was."

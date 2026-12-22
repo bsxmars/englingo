@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "At eight tomorrow I ___ over Spain, halfway to Lisbon."
+    options: ["will have flown","will be flying"]
+    answer: 1
+    explain: "В конкретный момент будущего действие будет в процессе."
+  - q: "By closing time we ___ 300 guests."
+    options: ["will be served","will have served"]
+    answer: 1
+    explain: "Результат к сроку передаёт will have с третьей формой."
+  - q: "Will you ___ the van at noon?"
+    options: ["have using","be using"]
+    answer: 1
+    explain: "После will в Continuous идёт be и форма на -ing."
+  - q: "The lake will have ___ by then."
+    options: ["froze","frozen"]
+    answer: 1
+    explain: "После have нужна третья форма неправильного глагола."
+  - q: "By July I will have ___ for a year."
+    options: ["been training","be training"]
+    answer: 0
+    explain: "Длительность к будущей точке подчёркивает Perfect Continuous."

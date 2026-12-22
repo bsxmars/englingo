@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "A ___ report. (well / write, причастие)"
+    answers: ["well-written","well written"]
+    explain: "Составное определение с причастием обычно пишем через дефис перед существительным."
+  - q: "Those ___ approved it. (присутствующие, на P)"
+    answers: ["present"]
+    explain: "Present после существительного означает «присутствующий»."
+  - q: "___ (unusual / something) happened."
+    answers: ["Something unusual"]
+    explain: "Определение следует за неопределённым местоимением."
+  - q: "The ___ chair resigned. (бывший, на F)"
+    answers: ["former"]
+    explain: "Former в этом значении стоит перед существительным."
+  - q: "A ten-___ (page) summary."
+    answers: ["page"]
+    explain: "В составном определении мера остаётся в единственном числе."

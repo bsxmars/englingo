@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "If demand ___, we'll adapt."
+    options: ["falls","will fall"]
+    answer: 0
+    explain: "Реальное будущее условие требует Present."
+  - q: "If I ___ in charge, I'd object. (формально)"
+    options: ["am","were"]
+    answer: 1
+    explain: "Формальное нереальное условие допускает were для всех лиц."
+  - q: "If we'd ___, we'd have acted."
+    options: ["knew","known"]
+    answer: 1
+    explain: "В третьем типе 'd в условии означает had."
+  - q: "If you ___ excuse me, I'll leave. (вежливая формула)"
+    options: ["would have","will"]
+    answer: 1
+    explain: "Will и would в условии могут обозначать готовность."
+  - q: "Should you ___ help, call."
+    options: ["requires","require"]
+    answer: 1
+    explain: "Условная инверсия с should требует начальной формы."

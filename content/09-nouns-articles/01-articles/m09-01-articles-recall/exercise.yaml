@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I saw a fox. ___ fox ran away. (артикль)"
+    answers: ["The"]
+    explain: "Повторное упоминание требует the."
+  - q: "She's ___ fastest runner here. (артикль)"
+    answers: ["the"]
+    explain: "Превосходная степень выделяет объект."
+  - q: "She's ___ architect. (неопределённый артикль)"
+    answers: ["an"]
+    explain: "Профессия в единственном числе требует a или an."
+  - q: "I need ___ umbrella. (артикль)"
+    answers: ["an"]
+    explain: "Перед гласным звуком ставим an."
+  - q: "It's ___ European city. (неопределённый артикль)"
+    answers: ["a"]
+    explain: "Слово начинается со звука /j/."

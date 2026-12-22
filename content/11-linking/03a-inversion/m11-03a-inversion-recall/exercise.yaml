@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Only when ___ (she / speak, Past Simple) did I understand."
+    answers: ["she spoke"]
+    explain: "В придаточной части с when порядок прямой."
+  - q: "No sooner had I sat down ___ he called."
+    answers: ["than"]
+    explain: "No sooner образует пару с than."
+  - q: "Not until dawn ___ rest. (we, Past Simple)"
+    answers: ["did we"]
+    explain: "Инверсия следует за всей группой not until."
+  - q: "Barely had we met ___ he left."
+    answers: ["when","before"]
+    explain: "Hardly и barely сочетаются с when или before."
+  - q: "___ we waited, we'd have won."
+    answers: ["Had"]
+    explain: "Без if третье условное начинается с had."

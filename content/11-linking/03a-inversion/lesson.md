@@ -2,6 +2,7 @@
 title: "Инверсия: not until, only when, had I known"
 book: [43]
 sources:
+  - {title: "British Council · Inversion after negative adverbials", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials"}
   - {title: "Perfect English Grammar: Inversion", url: "https://www.perfect-english-grammar.com/inversion-exercise-1.html"}
   - {title: "Oxford Practice Grammar — So / Neither do I и порядок слов", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Cambridge B2 First — формат экзамена (Use of English Part 4)", url: "https://www.cambridgeenglish.org/exams-and-tests/first/"}
@@ -122,4 +123,10 @@ explain: "Инверсия вместо *if* в третьем условном:
 ```
 
 ```exercise m11-inv-error
+```
+
+```exercise m11-03a-inversion-contrast
+```
+
+```exercise m11-03a-inversion-recall
 ```

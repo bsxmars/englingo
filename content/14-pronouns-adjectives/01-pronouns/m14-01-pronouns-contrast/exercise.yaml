@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ is a leak."
+    options: ["There","It"]
+    answer: 0
+    explain: "There вводит новый объект."
+  - q: "___ is raining."
+    options: ["There","It"]
+    answer: 1
+    explain: "Формальное it описывает погоду."
+  - q: "He cut ___."
+    options: ["herself","himself"]
+    answer: 1
+    explain: "Возвратное местоимение относится к подлежащему."
+  - q: "We help each ___."
+    options: ["another","other"]
+    answer: 1
+    explain: "Взаимность выражают each other и one another."
+  - q: "The blue ___ fit."
+    options: ["one","ones"]
+    answer: 1
+    explain: "One меняется по числу заменяемого предмета."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "A friend of ___ (she) resigned."
+    answers: ["hers"]
+    explain: "После of нужна самостоятельная притяжательная форма."
+  - q: "A five-___ (year) plan failed."
+    answers: ["year"]
+    explain: "В составном определении мера без -s."
+  - q: "In a ___ (week, притяжательная форма) time."
+    answers: ["week's"]
+    explain: "Апостроф у множественного на s идёт после s."
+  - q: "A memo arrived. ___ memo was empty. (тот же, артикль)"
+    answers: ["The"]
+    explain: "Повторная ссылка определённая."
+  - q: "The ___ (men, притяжательная форма) team won."
+    answers: ["men's"]
+    explain: "Нестандартное множественное без s получает 's."

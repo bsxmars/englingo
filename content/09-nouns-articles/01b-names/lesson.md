@@ -100,3 +100,9 @@ explain: "Первое слово — имя (*Harvard*) → без артикл
 
 ```exercise m09-names-error
 ```
+
+```exercise m09-01b-names-contrast
+```
+
+```exercise m09-01b-names-recall
+```

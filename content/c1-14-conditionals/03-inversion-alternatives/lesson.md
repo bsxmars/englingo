@@ -2,6 +2,7 @@
 title: "Инверсия и альтернативы if: only if, even if, unless, Had I known"
 book: [1506]
 sources:
+  - {title: "British Council · Inversion and conditionals", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals"}
   - {title: "Oxford Practice Grammar Advanced — Only if, even if, unless, whether, if so", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Inversion", url: "https://www.perfect-english-grammar.com/inversion-exercise-1.html"}
   - {title: "Perfect English Grammar: First, Second and Third Conditionals", url: "https://www.perfect-english-grammar.com/first-second-third-conditionals-exercise.html"}
@@ -113,4 +114,10 @@ explain: "Возможное условие, которое ничего не м
 ```
 
 ```exercise c1m14-inversion-error
+```
+
+```exercise c1m14-03-inversion-alternatives-contrast
+```
+
+```exercise c1m14-03-inversion-alternatives-recall
 ```

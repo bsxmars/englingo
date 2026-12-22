@@ -103,3 +103,9 @@ explain: "**attribute something to** — «объяснять что-то чем
 
 ```exercise c1m17-prepositions-transform
 ```
+
+```exercise c1m17-02-dependent-prepositions-contrast
+```
+
+```exercise c1m17-02-dependent-prepositions-recall
+```

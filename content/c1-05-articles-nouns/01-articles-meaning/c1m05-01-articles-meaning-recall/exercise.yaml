@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We need ___ interpreter. (неопределённый артикль)"
+    answers: ["an"]
+    explain: "Артикль зависит от первого звука профессии."
+  - q: "___ sooner we act, the better."
+    answers: ["The"]
+    explain: "Связанные сравнения вводят через the."
+  - q: "It's ___ unique case. (неопределённый артикль)"
+    answers: ["a"]
+    explain: "Начальный /j/ требует a."
+  - q: "___ heir was named. (неопределённый артикль)"
+    answers: ["An"]
+    explain: "Немая h оставляет гласный звук первым."
+  - q: "He plays ___ oboe. (традиционный артикль)"
+    answers: ["the"]
+    explain: "Перед музыкальным инструментом традиционно ставят the."

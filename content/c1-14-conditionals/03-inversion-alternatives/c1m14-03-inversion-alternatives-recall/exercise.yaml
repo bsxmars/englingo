@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Only if he pays ___ sign. (we, will)"
+    answers: ["will we"]
+    explain: "Начальное only if вызывает инверсию в главной части."
+  - q: "Even if they object, ___ proceed. (we, will)"
+    answers: ["we will","we'll"]
+    explain: "После even if порядок в главной части прямой."
+  - q: "___ she known, she'd have called. (инверсия)"
+    answers: ["Had"]
+    explain: "Инверсия Past Perfect начинается с had."
+  - q: "___ he to refuse, we'd appeal. (инверсия)"
+    answers: ["Were"]
+    explain: "Гипотезу вводит were с инфинитивом."
+  - q: "___ doubts arise, write to us. (условная инверсия на S)"
+    answers: ["Should"]
+    explain: "Should вводит возможное условие."

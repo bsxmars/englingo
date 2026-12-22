@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The donor, ___ declined publicity, left."
+    options: ["who","that"]
+    answer: 0
+    explain: "В пояснении о человеке ставим who."
+  - q: "Sales fell, ___ alarmed us."
+    options: ["which","what"]
+    answer: 0
+    explain: "Which комментирует всё событие."
+  - q: "The person to ___ I spoke agreed."
+    options: ["that","whom"]
+    answer: 1
+    explain: "После предлога о человеке ставим whom."
+  - q: "The rule ___ applies here is new."
+    options: ["that","what"]
+    answer: 0
+    explain: "Если предмет уже назван, его можно уточнить через that или which."
+  - q: "Those ___ object may leave."
+    options: ["who","which"]
+    answer: 0
+    explain: "Those who вводит группу людей."

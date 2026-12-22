@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Let me ___."
+    options: ["to try","try"]
+    answer: 1
+    explain: "После let нет to."
+  - q: "It made us ___."
+    options: ["laugh","to laugh"]
+    answer: 0
+    explain: "Активное make требует инфинитива без to."
+  - q: "We were made ___."
+    options: ["to pay","pay"]
+    answer: 0
+    explain: "В пассиве make требует to."
+  - q: "They allow us ___."
+    options: ["camping","to camp"]
+    answer: 1
+    explain: "Allow с адресатом требует to."
+  - q: "It's easy ___ use."
+    options: ["for","to"]
+    answer: 1
+    explain: "После оценки сложности ставим инфинитив."

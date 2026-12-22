@@ -129,3 +129,9 @@ explain: "*appreciated* — глагольное причастие, ему ну
 
 ```exercise c1m08-degree-transform
 ```
+
+```exercise c1m08-02a-degree-adverbs-contrast
+```
+
+```exercise c1m08-02a-degree-adverbs-recall
+```

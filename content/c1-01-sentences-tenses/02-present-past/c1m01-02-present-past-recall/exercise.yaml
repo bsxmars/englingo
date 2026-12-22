@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "That was the worst storm I ___ (ever see, Past Perfect)."
+    answers: ["had ever seen","'d ever seen"]
+    explain: "Точка отсчёта определяет время Perfect."
+  - q: "She ___ (own) it since 1998."
+    answers: ["has owned","'s owned"]
+    explain: "Длительное состояние требует Perfect Simple."
+  - q: "We ___ (just leave, Past Perfect) when Jo rang."
+    answers: ["had just left","'d just left"]
+    explain: "Первое из двух прошлых событий отмечаем Past Perfect."
+  - q: "I hereby ___ (undertake) to comply. (Simple)"
+    answers: ["undertake"]
+    explain: "Официальное действие можно совершить глаголом в Simple."
+  - q: "The panel ___ (consider, процесс) both bids."
+    answers: ["is considering","are considering"]
+    explain: "Активное рассмотрение допускает Continuous."

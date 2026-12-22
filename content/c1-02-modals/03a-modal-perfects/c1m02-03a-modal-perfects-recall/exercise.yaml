@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She ___ (win, could) but retired injured."
+    answers: ["could have won"]
+    explain: "Упущенная возможность выражается через could have."
+  - q: "He ___ (forget, должно быть) our appointment."
+    answers: ["must have forgotten"]
+    explain: "Уверенный вывод о прошлом строим с must have."
+  - q: "We ___ (warn, should) them earlier."
+    answers: ["should have warned"]
+    explain: "Should have указывает на несделанное должное действие."
+  - q: "Nobody could have ___ (predict) that."
+    answers: ["predicted"]
+    explain: "После модального с have нужна третья форма."
+  - q: "We ___ (book, зря, need) seats."
+    answers: ["needn't have booked","need not have booked"]
+    explain: "Действие состоялось, но было лишним."

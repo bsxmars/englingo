@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It ___ believed that she lives here. (be, Present)"
+    answers: ["is"]
+    explain: "Безличный пересказ начинается с it и пассива."
+  - q: "I had my shoes ___ (repair)."
+    answers: ["repaired"]
+    explain: "После объекта услуги ставим причастие."
+  - q: "He is believed to ___ escaped yesterday."
+    answers: ["have"]
+    explain: "Более раннее событие требует перфектного инфинитива."
+  - q: "She got her portrait ___ (paint)."
+    answers: ["painted"]
+    explain: "Get с объектом и причастием обозначает заказ услуги."
+  - q: "They are said ___ own a vineyard."
+    answers: ["to"]
+    explain: "Одновременность передаёт простой инфинитив."

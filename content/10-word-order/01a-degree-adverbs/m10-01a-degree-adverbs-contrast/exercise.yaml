@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It's ___ hot to touch."
+    options: ["very","too"]
+    answer: 1
+    explain: "Too указывает на чрезмерность."
+  - q: "Not ___ ready yet. (не совсем)"
+    options: ["quite","very"]
+    answer: 0
+    explain: "Not quite значит «не вполне»."
+  - q: "___ surprise!"
+    options: ["A quite a","Quite a"]
+    answer: 1
+    explain: "Quite часто предшествует a."
+  - q: "It was ___ a disappointment."
+    options: ["very","rather"]
+    answer: 1
+    explain: "Rather может стоять до артикля."
+  - q: "He is ___ tall!"
+    options: ["such","so"]
+    answer: 1
+    explain: "So усиливает признак, such — именную группу."

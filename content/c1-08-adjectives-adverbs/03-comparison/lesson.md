@@ -97,3 +97,9 @@ explain: "Когда сравниваются **два качества** одн
 
 ```exercise c1m08-comparison-error
 ```
+
+```exercise c1m08-03-comparison-contrast
+```
+
+```exercise c1m08-03-comparison-recall
+```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "They insist that it ___ (keep, пассивный subjunctive) secret."
+    answers: ["be kept"]
+    explain: "В пассивном subjunctive ставим be."
+  - q: "So ___ it. (да будет так)"
+    answers: ["be"]
+    explain: "В устойчивых оборотах сохранилось сослагательное be."
+  - q: "It's essential that she should ___ (know)."
+    answers: ["know"]
+    explain: "После should нужна начальная форма."
+  - q: "We request that she ___ (attend, subjunctive)."
+    answers: ["attend"]
+    explain: "В сослагательной форме нет -s."
+  - q: "They request that he ___ (not speak, subjunctive)."
+    answers: ["not speak"]
+    explain: "Отрицание ставим без do."

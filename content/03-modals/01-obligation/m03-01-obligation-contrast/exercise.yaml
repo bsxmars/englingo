@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It's forbidden. You ___ enter."
+    options: ["mustn't","needn't"]
+    answer: 0
+    explain: "Mustn't выражает запрет."
+  - q: "It's optional. You ___ come."
+    options: ["mustn't","needn't"]
+    answer: 1
+    explain: "Needn't снимает обязанность."
+  - q: "Yesterday we ___ to queue."
+    options: ["must","had"]
+    answer: 1
+    explain: "Для прошлой необходимости берём had to."
+  - q: "He ___ to register."
+    options: ["have","has"]
+    answer: 1
+    explain: "Окончание третьего лица переходит к does."
+  - q: "You ought ___ rest."
+    options: ["to","for"]
+    answer: 0
+    explain: "После ought нужен инфинитив с to."

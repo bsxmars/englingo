@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ fifty remained. (около, на S)"
+    answers: ["Some"]
+    explain: "Some перед числом выражает приблизительность."
+  - q: "Several ___ my notes survived."
+    answers: ["of"]
+    explain: "Перед определителем часть выделяется через of."
+  - q: "I have ___ left. (ни одного, no или none)"
+    answers: ["none"]
+    explain: "No определяет существительное, none заменяет его."
+  - q: "Take ___ route you like. (любой)"
+    answers: ["any"]
+    explain: "Any допускает свободный выбор."
+  - q: "Would you like ___ tea? (ожидаем согласие, some или any)"
+    answers: ["some"]
+    explain: "В предложении угощения естественно some."

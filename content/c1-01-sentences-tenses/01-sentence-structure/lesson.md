@@ -125,3 +125,9 @@ explain: "*go quiet* — устойчивое «замолчать». *remain* �
 
 ```exercise c1m01-structure-transform
 ```
+
+```exercise c1m01-01-sentence-structure-contrast
+```
+
+```exercise c1m01-01-sentence-structure-recall
+```

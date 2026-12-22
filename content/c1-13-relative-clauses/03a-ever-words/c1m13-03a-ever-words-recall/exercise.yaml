@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ you decide, I'll help. (что бы ни)"
+    answers: ["Whatever"]
+    explain: "Whatever относится к ситуации или предмету."
+  - q: "Visit ___ you like. (когда угодно, -ever)"
+    answers: ["whenever"]
+    explain: "Whenever оставляет время открытым."
+  - q: "___ arrives first opens up. (кто бы ни)"
+    answers: ["Whoever"]
+    explain: "Whoever относится к человеку."
+  - q: "No ___ how late, call."
+    answers: ["matter"]
+    explain: "No matter с вопросительным словом вводит уступку."
+  - q: "___ hard she tries, she fails. (как бы ни)"
+    answers: ["However"]
+    explain: "However усиливает признак в уступке."

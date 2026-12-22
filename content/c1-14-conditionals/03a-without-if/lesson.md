@@ -131,3 +131,9 @@ explain: "**given (that)** вводит известный факт. Для не
 
 ```exercise c1m14-without-if-error
 ```
+
+```exercise c1m14-03a-without-if-contrast
+```
+
+```exercise c1m14-03a-without-if-recall
+```

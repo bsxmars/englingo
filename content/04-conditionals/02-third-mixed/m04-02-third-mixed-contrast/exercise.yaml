@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "If we ___ known, we'd have helped."
+    options: ["had","have"]
+    answer: 0
+    explain: "Несбывшееся условие в прошлом требует Past Perfect."
+  - q: "We would ___ won if we'd trained."
+    options: ["has","have"]
+    answer: 1
+    explain: "Прошлый результат требует would have."
+  - q: "If she'd slept, she ___ awake now."
+    options: ["would be","would have been"]
+    answer: 0
+    explain: "Результат сейчас не требует have."
+  - q: "If I were taller, I ___ it yesterday."
+    options: ["will reach","would have reached"]
+    answer: 1
+    explain: "Постоянное свойство меняет воображаемый прошлый результат."
+  - q: "Had I ___, I'd have called."
+    options: ["knew","known"]
+    answer: 1
+    explain: "При инверсии had выносим вперёд, причастие сохраняем."

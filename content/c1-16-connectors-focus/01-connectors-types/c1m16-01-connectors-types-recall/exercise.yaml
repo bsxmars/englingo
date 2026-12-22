@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It rained. ___, they played on. (тем не менее, на N)"
+    answers: ["Nevertheless","Nonetheless"]
+    explain: "Nevertheless связывает противопоставленные сообщения."
+  - q: "Due ___ fog, flights ceased."
+    answers: ["to"]
+    explain: "Owing to и due to заканчиваются предлогом to."
+  - q: "___ objections, they agreed. (несмотря на, одно слово)"
+    answers: ["Despite"]
+    explain: "Despite вводит именную группу."
+  - q: "___ profits fell, we hired staff. (хотя)"
+    answers: ["Although","Though","Even though"]
+    explain: "Полное придаточное допускает although."
+  - q: "As ___ result, demand fell."
+    answers: ["a"]
+    explain: "Оба вводных сочетания требуют артикля a."

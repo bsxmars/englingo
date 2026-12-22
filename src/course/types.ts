@@ -35,6 +35,7 @@ export interface ExerciseMeta {
   id: string;
   title: string;
   type: ExerciseType;
+  optional: boolean;
   /** Per item: the module id it tests; empty for ordinary exercises. */
   topics: string[];
 }
@@ -117,6 +118,7 @@ export interface Exercise {
   id: string;
   title: string;
   type: ExerciseType;
+  connected: boolean; // items require the surrounding text
   intro: string;
   hints: string[];
   text: string; // reading passage

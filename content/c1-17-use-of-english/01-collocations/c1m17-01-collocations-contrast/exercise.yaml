@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ a conclusion."
+    options: ["Do","Draw"]
+    answer: 1
+    explain: "С conclusion и distinction сочетается draw."
+  - q: "___ a threat."
+    options: ["Pose","Put"]
+    answer: 0
+    explain: "Угрозу или риск можно представлять через pose."
+  - q: "___ rain fell."
+    options: ["Strong","Heavy"]
+    answer: 1
+    explain: "Интенсивность дождя и движения выражает heavy."
+  - q: "___ disappointed."
+    options: ["Bitterly","Bitter"]
+    answer: 0
+    explain: "Перед причастием-оценкой ставим наречие bitterly."
+  - q: "___ a deadline."
+    options: ["Do","Meet"]
+    answer: 1
+    explain: "Соблюдение сроков и требований выражает meet."

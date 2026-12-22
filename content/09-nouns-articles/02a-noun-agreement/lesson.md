@@ -209,3 +209,9 @@ explain: "*weather* неисчисляемое → **What** + прилагате
 
 ```exercise m09-possessive-choice
 ```
+
+```exercise m09-02a-noun-agreement-contrast
+```
+
+```exercise m09-02a-noun-agreement-recall
+```

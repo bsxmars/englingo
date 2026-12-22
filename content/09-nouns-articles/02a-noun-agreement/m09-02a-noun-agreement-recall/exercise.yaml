@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "This pair ___ (fit, сейчас) perfectly."
+    answers: ["fits"]
+    explain: "Главное слово pair стоит в единственном числе."
+  - q: "Physics ___ (be, сейчас) fun."
+    answers: ["is"]
+    explain: "Конечное s не всегда означает множественное число."
+  - q: "The police ___ (be, вчера) outside."
+    answers: ["were"]
+    explain: "Police согласуется во множественном числе."
+  - q: "A six-___ (week) course."
+    answers: ["week"]
+    explain: "В составном определении единица измерения без -s."
+  - q: "These scissors ___ (be, сейчас) blunt."
+    answers: ["are"]
+    explain: "Парные предметы требуют множественного числа."

@@ -35,7 +35,7 @@ test('a lesson from theory to the next one', async ({ page }) => {
   await page.getByRole('link', { name: 'Перейти к практике →' }).click();
   await expect(page).toHaveURL(new RegExp(`practice/${LESSON}\\?ex=`));
 
-  const ids = lessons.get(LESSON)!.exercises.map((e) => e.id);
+  const ids = META.exercises.filter((e) => !e.optional).map((e) => e.id);
   for (const [i, id] of ids.entries()) {
     await expect(page).toHaveURL(new RegExp(`ex=${id}`));
     await solve(page, id);
@@ -143,4 +143,43 @@ test('a listening exercise plays its recording and shows the transcript once che
   await expect(page.locator('details.transcript')).toHaveCount(0);
   await page.getByRole('button', { name: '✓ Проверить' }).click();
   await expect(page.locator('details.transcript')).toHaveCount(1);
+});
+
+test('optional exercises save their own answers and do not replace the required practice', async ({ page }) => {
+  const extras = META.exercises.filter((e) => e.optional);
+  expect(extras).toHaveLength(2);
+  await page.goto('lesson/' + LESSON);
+  await page.getByRole('link', { name: extras[0]!.title }).click();
+  await solve(page, extras[0]!.id);
+  await expect(page.locator('.finish')).toHaveCount(0);
+  await page.locator('.next').click();
+  await expect(page).toHaveURL(new RegExp('ex=' + extras[1]!.id));
+  await solve(page, extras[1]!.id);
+  await page.reload();
+  await expect(page.locator('.practice-side')).toContainText('лучший 5/5');
+  await page.goto('practice/' + LESSON);
+  await expect(page).toHaveURL(new RegExp('ex=' + META.exercises[0]!.id));
+  await page.goto('./');
+  await expect(page.locator('.lessons li').filter({ hasText: META.title })).toContainText('практика 0/' + (META.exercises.length - 2));
+});
+
+test('mixed rounds repeat mistakes without writing over the original attempt', async ({ page }) => {
+  const ex = lessons.get(LESSON)!.exercises.find((e) => e.type === 'gap')!;
+  await page.goto('practice/' + LESSON + '?ex=' + ex.id);
+  for (const [i, it] of ex.items.entries()) {
+    await page.locator('.item input.answer').nth(i).fill(i ? it.answers[0]! : 'my draft');
+  }
+  await page.locator('button.check').click();
+  await expect(page.locator('.item.bad')).toHaveCount(1);
+  const question = (await page.locator('.item.bad .item-line').textContent())!;
+  await page.locator('.mix-link').click();
+  await expect(page.locator('.item')).toHaveCount(10);
+  await expect(page.locator('.item').first().locator('.item-line')).toHaveText(question);
+  await page.locator('.item').first().locator('input.answer').fill('still wrong');
+  await page.locator('button.check').click();
+  await page.getByRole('button', { name: 'Ещё 10 заданий' }).click();
+  await expect(page.getByRole('heading', { name: /раунд 2/ })).toBeVisible();
+  await expect(page.locator('.item-line').filter({ hasText: question }).first()).toBeVisible();
+  await page.goto('practice/' + LESSON + '?ex=' + ex.id);
+  await expect(page.locator('.item input.answer').first()).toHaveValue('my draft');
 });

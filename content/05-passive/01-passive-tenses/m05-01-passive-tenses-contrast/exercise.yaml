@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Rice is ___ here."
+    options: ["grown","grow"]
+    answer: 0
+    explain: "После be в пассиве нужна третья форма."
+  - q: "These seats ___ reserved."
+    options: ["were","was"]
+    answer: 0
+    explain: "Множественное число в прошлом требует were."
+  - q: "The hall is ___ painted."
+    options: ["being","been"]
+    answer: 0
+    explain: "Процесс в пассиве отмечает being."
+  - q: "It has ___ sold."
+    options: ["being","been"]
+    answer: 1
+    explain: "Perfect Passive включает been."
+  - q: "It will ___ posted."
+    options: ["is","be"]
+    answer: 1
+    explain: "После will ставим be."

@@ -118,3 +118,9 @@ explain: "Квантор + **of whom** (люди) / **of which** (вещи). *mo
 
 ```exercise c1m13-pronouns-transform
 ```
+
+```exercise c1m13-01-relative-pronouns-contrast
+```
+
+```exercise c1m13-01-relative-pronouns-recall
+```

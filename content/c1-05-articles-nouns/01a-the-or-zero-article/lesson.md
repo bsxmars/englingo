@@ -116,3 +116,9 @@ explain: "Гостиницы берут *the*: **the Ritz**. *arm in arm* — у
 
 ```exercise c1m05-zero-article-order
 ```
+
+```exercise c1m05-01a-the-or-zero-article-contrast
+```
+
+```exercise c1m05-01a-the-or-zero-article-recall
+```

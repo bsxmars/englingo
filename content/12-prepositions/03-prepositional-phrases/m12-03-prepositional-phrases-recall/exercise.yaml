@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "No reason ___ concern. (предлог)"
+    answers: ["for"]
+    explain: "Причину вводит reason for."
+  - q: "A solution ___ this problem."
+    answers: ["to"]
+    explain: "После answer и solution ставим to."
+  - q: "She's proud ___ her work."
+    answers: ["of"]
+    explain: "Proud сочетается с of."
+  - q: "I'm ___ duty. (на дежурстве)"
+    answers: ["on"]
+    explain: "В этих устойчивых сочетаниях нужен on."
+  - q: "We're ___ trouble. (в беде)"
+    answers: ["in"]
+    explain: "Состояние здесь выражает in."

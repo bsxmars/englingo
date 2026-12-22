@@ -111,3 +111,9 @@ explain: "Подтверждение — разовое действие, нуж
 
 ```exercise c1m09-time-place-order
 ```
+
+```exercise c1m09-01-time-place-contrast
+```
+
+```exercise c1m09-01-time-place-recall
+```

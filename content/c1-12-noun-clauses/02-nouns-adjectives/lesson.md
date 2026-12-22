@@ -119,3 +119,9 @@ explain: "Перед *wh*-придаточным после *sorry* нужен �
 
 ```exercise c1m12-nouns-adjectives-error
 ```
+
+```exercise c1m12-02-nouns-adjectives-contrast
+```
+
+```exercise c1m12-02-nouns-adjectives-recall
+```

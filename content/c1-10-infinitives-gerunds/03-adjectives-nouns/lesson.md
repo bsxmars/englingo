@@ -117,3 +117,9 @@ explain: "После *worth* — только активный герундий,
 
 ```exercise c1m10-adj-noun-error
 ```
+
+```exercise c1m10-03-adjectives-nouns-contrast
+```
+
+```exercise c1m10-03-adjectives-nouns-recall
+```

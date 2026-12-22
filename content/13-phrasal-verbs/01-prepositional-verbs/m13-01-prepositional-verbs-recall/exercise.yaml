@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Success depends ___ luck."
+    answers: ["on","upon"]
+    explain: "Зависимость выражает depend on."
+  - q: "It belongs ___ my aunt."
+    answers: ["to"]
+    explain: "Владельца вводит to."
+  - q: "We're waiting ___ a reply."
+    answers: ["for"]
+    explain: "Wait вводит объект через for."
+  - q: "Thanks ___ coming."
+    answers: ["for"]
+    explain: "Причину благодарности вводит for."
+  - q: "Listen ___ the birds."
+    answers: ["to"]
+    explain: "Listen требует to перед объектом."

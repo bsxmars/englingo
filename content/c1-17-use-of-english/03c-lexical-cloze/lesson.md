@@ -109,3 +109,9 @@ explain: "Плохая слава → **notorious for**. *famous, renowned, cele
 
 ```exercise c1m17-near-synonyms-error
 ```
+
+```exercise c1m17-03c-lexical-cloze-contrast
+```
+
+```exercise c1m17-03c-lexical-cloze-recall
+```

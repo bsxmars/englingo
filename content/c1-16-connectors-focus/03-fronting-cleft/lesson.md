@@ -2,6 +2,8 @@
 title: "Фокус: fronting, инверсия, cleft sentences"
 book: [1706, 1707]
 sources:
+  - {title: "British Council · Inversion after negative adverbials", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials"}
+  - {title: "British Council · Emphasis: cleft sentences, inversion and auxiliaries", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"}
   - {title: "Oxford Practice Grammar Advanced — focus structures: fronting, inversion and cleft sentences", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Inversion", url: "https://www.perfect-english-grammar.com/inversion-exercise-1.html"}
 ---
@@ -118,4 +120,10 @@ explain: "*All* = «единственное, что»: **All I need is** ten mo
 ```
 
 ```exercise c1m16-fronting-choice
+```
+
+```exercise c1m16-03-fronting-cleft-contrast
+```
+
+```exercise c1m16-03-fronting-cleft-recall
 ```

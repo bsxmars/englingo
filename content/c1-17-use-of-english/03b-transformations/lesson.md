@@ -62,3 +62,9 @@ explain: "Сокращения считаются как полные формы
 
 ```exercise c1m17-transformations-2
 ```
+
+```exercise c1m17-03b-transformations-contrast
+```
+
+```exercise c1m17-03b-transformations-recall
+```

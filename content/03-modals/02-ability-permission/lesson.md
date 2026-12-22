@@ -2,6 +2,7 @@
 title: "Умею, смог, можно: can, could, be able to, may"
 book: [44, 45]
 sources:
+  - {title: "British Council · Past ability", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-ability"}
   - {title: "Oxford Practice Grammar — can, could, be able to; may и be allowed to", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Modal Verbs of Ability", url: "https://www.perfect-english-grammar.com/modal-verbs-of-ability-exercise-1.html"}
   - {title: "Видео Vlad and English: урок 26 — can, could и be able to", url: "https://www.youtube.com/watch?v=V-cRBDeMn6I&t=9179s"}
@@ -156,4 +157,10 @@ explain: "У *can* нет будущего времени → **will be able to*
 ```
 
 ```exercise m03-could-gap
+```
+
+```exercise m03-02-ability-permission-contrast
+```
+
+```exercise m03-02-ability-permission-recall
 ```

@@ -127,3 +127,9 @@ explain: "Притяжательное **his** перед герундием —
 
 ```exercise c1m10-bare-to-transform
 ```
+
+```exercise c1m10-01a-bare-to-subjects-contrast
+```
+
+```exercise c1m10-01a-bare-to-subjects-recall
+```

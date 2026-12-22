@@ -2,6 +2,7 @@
 title: "get-passive и каузатив: have something done, get someone to do, need doing"
 book: [502, 506]
 sources:
+  - {title: "British Council · Advanced passives review", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review"}
   - {title: "Oxford Practice Grammar Advanced — пассив с get, пассивные герундии", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: каузатив, упражнение 1", url: "https://www.perfect-english-grammar.com/causatives-exercise-1.html"}
   - {title: "Perfect English Grammar: каузатив, упражнение 2", url: "https://www.perfect-english-grammar.com/causatives-exercise-2.html"}
@@ -105,4 +106,10 @@ explain: "*need* + **-ing** уже имеет пассивный смысл: *ne
 ```
 
 ```exercise c1m04-causative-error
+```
+
+```exercise c1m04-03a-get-have-causative-contrast
+```
+
+```exercise c1m04-03a-get-have-causative-recall
 ```

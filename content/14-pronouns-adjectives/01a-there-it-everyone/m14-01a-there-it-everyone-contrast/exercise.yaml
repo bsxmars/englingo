@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "There ___ to be a leak."
+    options: ["seems","seem"]
+    answer: 0
+    explain: "Seem согласуется с последующим существительным."
+  - q: "___ takes time."
+    options: ["It","There"]
+    answer: 0
+    explain: "Время на действие передаёт it takes."
+  - q: "Everyone ___ Jo."
+    options: ["know","knows"]
+    answer: 1
+    explain: "Everyone и nobody требуют единственного числа."
+  - q: "___ of these keys fits."
+    options: ["None","No one"]
+    answer: 0
+    explain: "Перед of употребляем none."
+  - q: "I saw ___."
+    options: ["no one","no"]
+    answer: 0
+    explain: "No one и nobody самостоятельно обозначают отсутствие людей."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The film was ___."
+    options: ["bored","boring"]
+    answer: 1
+    explain: "Форма на -ing описывает источник чувства."
+  - q: "We felt ___."
+    options: ["boring","bored"]
+    answer: 1
+    explain: "Форма на -ed описывает испытываемое чувство."
+  - q: "The elderly ___ support."
+    options: ["needs","need"]
+    answer: 1
+    explain: "The с прилагательным обозначает группу людей."
+  - q: "Something ___ happened."
+    options: ["odd","oddly"]
+    answer: 0
+    explain: "После something ставим прилагательное."
+  - q: "The child is ___."
+    options: ["sleep","asleep"]
+    answer: 1
+    explain: "Asleep обычно стоит после связки."

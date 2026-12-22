@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ the setbacks, we grew."
+    options: ["Despite","Although"]
+    answer: 0
+    explain: "Despite вводит именную группу."
+  - q: "___ costs rose, sales held."
+    options: ["Despite","Although"]
+    answer: 1
+    explain: "Полное придаточное допускает although."
+  - q: "Owing ___ flooding, trains stopped."
+    options: ["for","to"]
+    answer: 1
+    explain: "Owing to и due to заканчиваются предлогом to."
+  - q: "As ___ consequence, rents rose."
+    options: ["an","a"]
+    answer: 1
+    explain: "Оба вводных сочетания требуют артикля a."
+  - q: "The trial failed. ___, we learnt a lot."
+    options: ["Despite","Nevertheless"]
+    answer: 1
+    explain: "Nevertheless связывает противопоставленные сообщения."

@@ -131,3 +131,9 @@ explain: "У глагола **discuss** предлога нет, у сущест
 
 ```exercise c1m09-dep-transform
 ```
+
+```exercise c1m09-01a-dependent-prepositions-contrast
+```
+
+```exercise c1m09-01a-dependent-prepositions-recall
+```

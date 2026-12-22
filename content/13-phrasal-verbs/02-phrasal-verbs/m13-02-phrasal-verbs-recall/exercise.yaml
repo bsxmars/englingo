@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Put ___ (off / them)."
+    answers: ["them off"]
+    explain: "В put off местоимение идёт перед off."
+  - q: "Pick ___ (up / me)."
+    answers: ["me up"]
+    explain: "У pick up местоимение внутри."
+  - q: "Switch ___ (on / it)."
+    answers: ["it on"]
+    explain: "Местоимение стоит перед отделяемой частицей."
+  - q: "Look ___ (her / after)."
+    answers: ["after her"]
+    explain: "Look after не разделяется."
+  - q: "My bike broke ___ yesterday. (сломался)"
+    answers: ["down"]
+    explain: "Break down значит «сломаться»."

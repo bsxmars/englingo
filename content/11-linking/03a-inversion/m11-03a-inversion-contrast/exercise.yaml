@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Not until May ___ rain."
+    options: ["did it","it did"]
+    answer: 0
+    explain: "Инверсия следует за всей группой not until."
+  - q: "Only when ___ did I cry."
+    options: ["he left","did he leave"]
+    answer: 0
+    explain: "В придаточной части с when порядок прямой."
+  - q: "___ I known, I'd have stayed."
+    options: ["Would","Had"]
+    answer: 1
+    explain: "Без if третье условное начинается с had."
+  - q: "No sooner had we left ___ it snowed."
+    options: ["when","than"]
+    answer: 1
+    explain: "No sooner образует пару с than."
+  - q: "Hardly had I begun ___ it broke."
+    options: ["when","than"]
+    answer: 0
+    explain: "Hardly и barely сочетаются с when или before."

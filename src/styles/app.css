@@ -122,6 +122,8 @@ body {
 .practice-head h1 { margin: var(--space-3) 0 0; }
 .ex-pills { display: flex; gap: var(--space-2); flex-wrap: wrap; margin: calc(-1 * var(--space-2)) 0 var(--space-5, 20px); }
 .ex-pills a { text-decoration: none; }
+.mix-link { margin-bottom: var(--space-4); }
+.mix-instruction summary { cursor: pointer; }
 .practice-grid {
   display: grid;
   grid-template-columns: minmax(300px, 5fr) 7fr;

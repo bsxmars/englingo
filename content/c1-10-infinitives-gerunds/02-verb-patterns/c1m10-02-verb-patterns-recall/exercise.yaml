@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It entails ___ (wait)."
+    answers: ["waiting"]
+    explain: "Involve и entail принимают герундий."
+  - q: "He refused ___ cooperate."
+    answers: ["to"]
+    explain: "Fail и refuse требуют инфинитива."
+  - q: "He insisted ___ attending."
+    answers: ["on","upon"]
+    explain: "Insist требует предлога перед герундием."
+  - q: "She denied ___ (sign) it."
+    answers: ["signing","having signed"]
+    explain: "Admit и deny сочетаются с герундием."
+  - q: "We urged them ___ (reconsider)."
+    answers: ["to reconsider"]
+    explain: "После адресата нужен инфинитив с to."

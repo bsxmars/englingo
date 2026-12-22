@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ I noticed, I'd have acted."
+    options: ["Had","Were"]
+    answer: 0
+    explain: "Инверсия Past Perfect начинается с had."
+  - q: "___ it to fail, we'd withdraw."
+    options: ["Were","Had"]
+    answer: 0
+    explain: "Гипотезу вводит were с инфинитивом."
+  - q: "___ you need help, call. (условие)"
+    options: ["Do","Should"]
+    answer: 1
+    explain: "Should вводит возможное условие."
+  - q: "Only if she agrees ___ proceed."
+    options: ["will we","we will"]
+    answer: 0
+    explain: "Начальное only if вызывает инверсию в главной части."
+  - q: "Even if it rains, ___ go."
+    options: ["we will","will we"]
+    answer: 0
+    explain: "После even if порядок в главной части прямой."

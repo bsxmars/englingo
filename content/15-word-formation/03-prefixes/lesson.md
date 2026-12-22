@@ -96,3 +96,9 @@ explain: "*unable* (прилагательное), но существитель
 
 ```exercise m15-prefix-choice
 ```
+
+```exercise m15-03-prefixes-contrast
+```
+
+```exercise m15-03-prefixes-recall
+```

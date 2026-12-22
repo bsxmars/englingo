@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The film ___ by the time we sat down."
+    options: ["has ended","had ended"]
+    answer: 1
+    explain: "К прошлой точке событие уже завершилось."
+  - q: "We ___ own a tiny orchard."
+    options: ["used to","would"]
+    answer: 0
+    explain: "Для прежнего состояния подходит used to."
+  - q: "Every spring Grandad would ___ roses."
+    options: ["planted","plant"]
+    answer: 1
+    explain: "Для повторявшихся действий берём would с начальной формой."
+  - q: "Did he ___ to collect stamps?"
+    options: ["use","uses"]
+    answer: 0
+    explain: "После did пишем use to."
+  - q: "The grass was wet because it had ___ all night."
+    options: ["been rained","been raining"]
+    answer: 1
+    explain: "Причину прошлого состояния можно выразить через had been и форму на -ing."

@@ -193,3 +193,9 @@ explain: "Корабль затонул **раньше**, чем «считаю�
 
 ```exercise m05-reporting-nuance-choice
 ```
+
+```exercise m05-03-causative-reporting-contrast
+```
+
+```exercise m05-03-causative-reporting-recall
+```

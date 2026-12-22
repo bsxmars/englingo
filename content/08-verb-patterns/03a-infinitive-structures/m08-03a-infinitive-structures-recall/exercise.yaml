@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Show me where ___ sign."
+    answers: ["to"]
+    explain: "После вопросительного слова возможен инфинитив с to."
+  - q: "It's impossible ___ me to stay."
+    answers: ["for"]
+    explain: "For вводит исполнителя действия."
+  - q: "Is it worth ___ (keep)?"
+    answers: ["keeping"]
+    explain: "После worth ставим -ing."
+  - q: "We're used to ___ (wait)."
+    answers: ["waiting"]
+    explain: "В be used to предлог требует герундия."
+  - q: "It was rude ___ him to laugh."
+    answers: ["of"]
+    explain: "Of вводит человека, чьё поведение оценивают."

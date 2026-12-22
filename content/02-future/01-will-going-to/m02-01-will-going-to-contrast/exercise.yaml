@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The bell's ringing. I ___ the door!"
+    options: ["get","will get"]
+    answer: 1
+    explain: "Решение принято в момент речи."
+  - q: "Look at the crack! The shelf ___ fall."
+    options: ["is going to","going to"]
+    answer: 0
+    explain: "Прогноз по видимым признакам строим с be going to."
+  - q: "We ___ the vet at six. It's booked."
+    options: ["seeing","are seeing"]
+    answer: 1
+    explain: "Назначенная встреча допускает Present Continuous."
+  - q: "I promise I ___ forget."
+    options: ["won't to","won't"]
+    answer: 1
+    explain: "Обещание выражаем через will с начальной формой."
+  - q: "___ I carry that box for you? (предложение помощи)"
+    options: ["Shall","Do"]
+    answer: 0
+    explain: "Shall I предлагает помощь, shall we предлагает совместное действие."

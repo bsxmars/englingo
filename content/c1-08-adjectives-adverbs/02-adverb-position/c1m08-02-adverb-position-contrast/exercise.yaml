@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ signed. (только Ким, явный фокус на лице)"
+    options: ["Kim only","Only Kim"]
+    answer: 1
+    explain: "Only перед именем ограничивает круг лиц."
+  - q: "She ___ the race."
+    options: ["won almost","almost won"]
+    answer: 1
+    explain: "Наречие степени предшествует действию."
+  - q: "We ___ him."
+    options: ["rarely see","see rarely"]
+    answer: 0
+    explain: "Наречие частоты обычно предшествует смысловому глаголу."
+  - q: "They have ___ replied."
+    options: ["already been","already"]
+    answer: 1
+    explain: "В Perfect обычная позиция наречия после have."
+  - q: "___ speaking, it works."
+    options: ["Financial","Financially"]
+    answer: 1
+    explain: "Перед speaking нужно наречие."

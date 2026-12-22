@@ -106,3 +106,9 @@ explain: "После *find / think / consider* + прилагательное н
 
 ```exercise c1m12-that-whether-choice
 ```
+
+```exercise c1m12-01-that-wh-clauses-contrast
+```
+
+```exercise c1m12-01-that-wh-clauses-recall
+```

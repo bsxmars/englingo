@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He was the last ___ leave."
+    answers: ["to"]
+    explain: "После порядкового обозначения подходит инфинитив с to."
+  - q: "The road ___ widened now is closed. (процесс)"
+    answers: ["being"]
+    explain: "Текущий пассивный процесс передаёт being с причастием."
+  - q: "___ packed, we set off. (перфектное причастие)"
+    answers: ["Having"]
+    explain: "Having с причастием показывает предшествование."
+  - q: "Books ___ (print) here sell well."
+    answers: ["printed"]
+    explain: "Пассивное определение сокращаем до причастия прошедшего времени."
+  - q: "Guests ___ (arrive) late must ring."
+    answers: ["arriving"]
+    explain: "Активное придаточное сокращаем до формы на -ing."

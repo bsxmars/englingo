@@ -129,3 +129,9 @@ explain: "*asleep* стоит только после связки. Перед �
 
 ```exercise m14-adj-error
 ```
+
+```exercise m14-02-adjectives-contrast
+```
+
+```exercise m14-02-adjectives-recall
+```

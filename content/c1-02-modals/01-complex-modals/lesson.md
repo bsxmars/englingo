@@ -2,6 +2,7 @@
 title: "Complex modals, prediction и willingness"
 book: [301, 302, 303, 304]
 sources:
+  - {title: "British Council · Modals: probability", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/modals-probability"}
   - {title: "Oxford Practice Grammar Advanced — modals, phrasal modals и complex modals", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: modal verbs of probability, упражнение 2", url: "https://www.perfect-english-grammar.com/modal-verbs-of-probability-exercise-2.html"}
 ---
@@ -100,4 +101,10 @@ explain: "*have a dog* — состояние, а *would* для прошлог�
 ```
 
 ```exercise c1m02-complex-transform
+```
+
+```exercise c1m02-01-complex-modals-contrast
+```
+
+```exercise c1m02-01-complex-modals-recall
 ```

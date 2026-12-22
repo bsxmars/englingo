@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I called in order ___ confirm."
+    answers: ["to"]
+    explain: "In order to вводит цель с инфинитивом."
+  - q: "As a ___ of flooding, roads closed. (результат)"
+    answers: ["result"]
+    explain: "As a result обозначает следствие."
+  - q: "We left because ___ the noise."
+    answers: ["of"]
+    explain: "Перед существительным используем because of."
+  - q: "We hurried ___ that we'd arrive early. (чтобы)"
+    answers: ["so"]
+    explain: "So that вводит цель."
+  - q: "It was ___ noisy that we left. (так)"
+    answers: ["so"]
+    explain: "Such предшествует именной группе, so — признаку."

@@ -2,6 +2,7 @@
 title: "Present Perfect или Past Simple"
 book: [11, 12, 13, 14, 15, 121]
 sources:
+  - {title: "British Council · Present perfect", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect"}
   - {title: "Oxford Practice Grammar — Present Perfect и Past Simple", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Past Simple or Present Perfect (1)", url: "https://www.perfect-english-grammar.com/past-simple-present-perfect-1.html"}
   - {title: "Perfect English Grammar: Past Simple or Present Perfect (2)", url: "https://www.perfect-english-grammar.com/past-simple-present-perfect-2.html"}
@@ -217,7 +218,7 @@ explain: "Действие началось в прошлом и продолж�
 
 ## Практика
 
-Четыре упражнения: от выбора формы через тонкие случаи к перефразированию в формате B2 First.
+Сначала выбери время по контексту, затем попробуй перефразировать предложения в формате B2 First.
 
 ```exercise m01-pp-vs-ps-gap
 ```
@@ -238,4 +239,10 @@ explain: "Действие началось в прошлом и продолж�
 ```
 
 ```exercise m01-pp-situations-choice
+```
+
+```exercise m01-01-present-perfect-contrast
+```
+
+```exercise m01-01-present-perfect-recall
 ```

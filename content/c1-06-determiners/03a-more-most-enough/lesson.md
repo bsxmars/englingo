@@ -119,3 +119,9 @@ explain: "Все три грамматичны, но в формальном т�
 
 ```exercise c1m06-more-most-transform
 ```
+
+```exercise c1m06-03a-more-most-enough-contrast
+```
+
+```exercise c1m06-03a-more-most-enough-recall
+```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "They crossed ___ Andes. (артикль)"
+    answers: ["the"]
+    explain: "Горные цепи требуют the."
+  - q: "They sailed down ___ Thames. (артикль)"
+    answers: ["the"]
+    explain: "Реки требуют the."
+  - q: "He lives in ___ Philippines. (артикль)"
+    answers: ["the"]
+    explain: "У этих названий стран во множественном числе есть the."
+  - q: "Ask ___ (Professor Hall, добавь артикль при необходимости)."
+    answers: ["Professor Hall"]
+    explain: "Титул с фамилией обычно без артикля."
+  - q: "We saw ___ (Mount Etna, с артиклем при необходимости)."
+    answers: ["Mount Etna"]
+    explain: "Перед Mount в названии вершины артикля нет."

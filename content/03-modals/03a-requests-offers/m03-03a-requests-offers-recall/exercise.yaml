@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ we dance? (предложение на S)"
+    answers: ["Shall"]
+    explain: "Shall ставим перед I или we."
+  - q: "Do you mind ___ (wait)?"
+    answers: ["waiting"]
+    explain: "После mind нужна форма на -ing."
+  - q: "Would you ___ (hold) this?"
+    answers: ["hold"]
+    explain: "После модального нет to."
+  - q: "What about ___ (share) a room?"
+    answers: ["sharing"]
+    explain: "После about ставим герундий."
+  - q: "Would you like ___ (stay) for lunch?"
+    answers: ["to stay"]
+    explain: "Приглашение строим с would like to."

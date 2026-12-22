@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I need a ___ stamps. (несколько)"
+    answers: ["few"]
+    explain: "A few сочетается с исчисляемыми."
+  - q: "There's a ___ flour left. (немного)"
+    answers: ["little"]
+    explain: "A little указывает на небольшое количество вещества."
+  - q: "A ___ of advice. (один совет)"
+    answers: ["piece","bit"]
+    explain: "Единицу выделяем через piece of."
+  - q: "How ___ advice? (количество)"
+    answers: ["much"]
+    explain: "Неисчисляемое требует much."
+  - q: "How ___ tips? (количество)"
+    answers: ["many"]
+    explain: "Множественное число требует many."

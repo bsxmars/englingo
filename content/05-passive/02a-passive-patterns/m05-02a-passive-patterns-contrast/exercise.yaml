@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I was made ___."
+    options: ["to wait","wait"]
+    answer: 0
+    explain: "В пассиве после made возвращается to."
+  - q: "He was seen ___ enter."
+    options: ["to","for"]
+    answer: 0
+    explain: "После seen и heard инфинитив в пассиве требует to."
+  - q: "Jo was elected ___ unanimously."
+    options: ["chair","chairing"]
+    answer: 0
+    explain: "После elect можно сразу назвать должность."
+  - q: "The baby was looked ___. (за ним присматривали)"
+    options: ["after","after it"]
+    answer: 0
+    explain: "В пассиве сохраняем предлог глагола."
+  - q: "We were ___ to leave."
+    options: ["said","told"]
+    answer: 1
+    explain: "После причастия told или asked ставим инфинитив с to."

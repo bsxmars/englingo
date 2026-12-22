@@ -2,6 +2,7 @@
 title: "Past Simple и Past Continuous: как рассказать историю"
 book: [8, 9, 10]
 sources:
+  - {title: "British Council · Past continuous and past simple", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple"}
   - {title: "Oxford Practice Grammar — Past Simple и Past Continuous", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Past Simple или Past Continuous (1)", url: "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-1.html"}
   - {title: "Perfect English Grammar: Past Simple или Past Continuous (2)", url: "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-2.html"}
@@ -165,4 +166,10 @@ explain: "**was always + -ing** — раздражающая привычка в
 ```
 
 ```exercise m01-past-simple-form-gap
+```
+
+```exercise m01-00a-past-continuous-contrast
+```
+
+```exercise m01-00a-past-continuous-recall
 ```

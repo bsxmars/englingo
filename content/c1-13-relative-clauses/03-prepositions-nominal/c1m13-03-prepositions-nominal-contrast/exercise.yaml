@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The extent to ___ it matters varies."
+    options: ["which","that"]
+    answer: 0
+    explain: "После предлога перед придаточным о предмете ставим which."
+  - q: "The person for ___ it was intended declined. (формально)"
+    options: ["who","whom"]
+    answer: 1
+    explain: "После предлога формальный вариант — whom."
+  - q: "That's ___ I meant."
+    options: ["that","what"]
+    answer: 1
+    explain: "Без названного предмета what включает его значение."
+  - q: "The point ___ it splits is marked."
+    options: ["what","where"]
+    answer: 1
+    explain: "Where может обозначать абстрактный этап."
+  - q: "Choose ___ of the two suits you."
+    options: ["whichever","however"]
+    answer: 0
+    explain: "Whichever выбирает из известного набора."

@@ -2,6 +2,7 @@
 title: "Present Perfect Continuous"
 book: [16, 17]
 sources:
+  - {title: "British Council · Present perfect simple and continuous", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous"}
   - {title: "Oxford Practice Grammar — разделы о Present Perfect Continuous", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Present Perfect или Continuous (1)", url: "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-1.html"}
   - {title: "Perfect English Grammar: Present Perfect или Continuous (2)", url: "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-2.html"}
@@ -210,4 +211,10 @@ explain: "*know* — глагол состояния, Continuous с ним не�
 ```
 
 ```exercise m01-ppc-nuances-choice
+```
+
+```exercise m01-02-present-perfect-continuous-contrast
+```
+
+```exercise m01-02-present-perfect-continuous-recall
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The plan ___ through. (сорвался)"
+    options: ["came","fell"]
+    answer: 1
+    explain: "Fall through означает срыв договорённости."
+  - q: "She ___ concerns."
+    options: ["raised","rose"]
+    answer: 0
+    explain: "Raise принимает прямое дополнение."
+  - q: "The scheme gained ___."
+    options: ["momentum","movement"]
+    answer: 0
+    explain: "Gain momentum означает набирать обороты."
+  - q: "We took the cost into ___."
+    options: ["count","account"]
+    answer: 1
+    explain: "Take into account означает учитывать."
+  - q: "It ___ to be seen."
+    options: ["stays","remains"]
+    answer: 1
+    explain: "It remains to be seen оставляет вопрос открытым."

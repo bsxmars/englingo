@@ -2,6 +2,7 @@
 title: "Должно быть, не может быть, надо было: must be, can't have, should have"
 book: [46, 48, 53]
 sources:
+  - {title: "British Council · Modals: deductions about the present", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"}
   - {title: "Oxford Practice Grammar — must, may, might, can't для выводов; should have", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Modal Verbs of Probability (1)", url: "https://www.perfect-english-grammar.com/modal-verbs-of-probability-exercise-1.html"}
   - {title: "Perfect English Grammar: Modal Verbs of Probability (2)", url: "https://www.perfect-english-grammar.com/modal-verbs-of-probability-exercise-2.html"}
@@ -175,4 +176,10 @@ explain: "Сделал, но зря → **needn't have bought**. *didn't need to
 ```
 
 ```exercise m03-deduction-more-error
+```
+
+```exercise m03-03-deduction-contrast
+```
+
+```exercise m03-03-deduction-recall
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It was free, so you ___ have paid."
+    options: ["needn't","mustn't"]
+    answer: 0
+    explain: "Needn't have означает, что действие было лишним."
+  - q: "You should have ___ up."
+    options: ["spoken","spoke"]
+    answer: 0
+    explain: "Упрёк или сожаление требует третьей формы после have."
+  - q: "We could ___ won."
+    options: ["have","has"]
+    answer: 0
+    explain: "Could have описывает упущенную возможность."
+  - q: "I would have ___ differently."
+    options: ["chosen","chose"]
+    answer: 0
+    explain: "Would have с причастием даёт нереальный результат."
+  - q: "It can't have ___ easy."
+    options: ["be","been"]
+    answer: 1
+    explain: "Вывод о прошлом требует перфектной формы."

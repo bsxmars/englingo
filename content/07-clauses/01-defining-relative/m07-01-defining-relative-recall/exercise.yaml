@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "The boy ___ bike broke walked home."
+    answers: ["whose"]
+    explain: "Принадлежность перед существительным выражает whose."
+  - q: "The coat I ___ (buy, вчера) fits."
+    answers: ["bought"]
+    explain: "Дополнение можно опустить, повторять его местоимением не нужно."
+  - q: "The park ___ we met is gone."
+    answers: ["where","in which","at which"]
+    explain: "Место действия можно обозначить через where."
+  - q: "The tree ___ fell was old."
+    answers: ["which","that"]
+    explain: "Для предметов подходят which и that."
+  - q: "The pilot ___ landed first won."
+    answers: ["who","that"]
+    explain: "Для людей в определительном придаточном подходят who и that."

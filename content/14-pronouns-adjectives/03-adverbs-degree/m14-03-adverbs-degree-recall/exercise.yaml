@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I ___ slept. (едва, на H)"
+    answers: ["hardly"]
+    explain: "Hardly означает «едва»."
+  - q: "He came ___ (поздно)."
+    answers: ["late"]
+    explain: "Late означает опоздание или позднее время."
+  - q: "___ exhausted. (совершенно, на A)"
+    answers: ["Absolutely"]
+    explain: "К предельному признаку подходит absolutely."
+  - q: "Has he called ___? (в последнее время, на L)"
+    answers: ["lately"]
+    explain: "Lately означает недавний период."
+  - q: "They trained ___ (усердно)."
+    answers: ["hard"]
+    explain: "Hard выражает усилие."

@@ -171,3 +171,9 @@ explain: "«Вот-вот, как раз собирался» в прошлом 
 
 ```exercise m02-time-transform
 ```
+
+```exercise m02-03-time-clauses-contrast
+```
+
+```exercise m02-03-time-clauses-recall
+```

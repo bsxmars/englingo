@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I enjoy ___."
+    options: ["to row","rowing"]
+    answer: 1
+    explain: "Enjoy требует герундия."
+  - q: "She decided ___."
+    options: ["staying","to stay"]
+    answer: 1
+    explain: "Decide требует инфинитива с to."
+  - q: "Avoid ___ here."
+    options: ["driving","to drive"]
+    answer: 0
+    explain: "После avoid ставим -ing."
+  - q: "We hope ___."
+    options: ["to win","winning"]
+    answer: 0
+    explain: "После hope нужен инфинитив с to."
+  - q: "He finished ___."
+    options: ["to eat","eating"]
+    answer: 1
+    explain: "Finish сочетается с герундием."

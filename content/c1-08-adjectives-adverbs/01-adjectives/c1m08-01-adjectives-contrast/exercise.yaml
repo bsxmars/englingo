@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The people ___ voted. (присутствующие)"
+    options: ["present","presently"]
+    answer: 0
+    explain: "Present после существительного означает «присутствующий»."
+  - q: "The ___ director spoke."
+    options: ["formerly","former"]
+    answer: 1
+    explain: "Former в этом значении стоит перед существительным."
+  - q: "A ___ critic wrote it."
+    options: ["well-known","well-knowing"]
+    answer: 0
+    explain: "Составное определение с причастием обычно пишем через дефис перед существительным."
+  - q: "A three-___ building."
+    options: ["storey","storeys"]
+    answer: 0
+    explain: "В составном определении мера остаётся в единственном числе."
+  - q: "Nothing ___ emerged."
+    options: ["relevant","relevantly"]
+    answer: 0
+    explain: "Определение следует за неопределённым местоимением."

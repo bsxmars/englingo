@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ noon we rest."
+    options: ["At","In"]
+    answer: 0
+    explain: "Точное время требует at."
+  - q: "___ Tuesday we sail."
+    options: ["At","On"]
+    answer: 1
+    explain: "Дни и их части требуют on."
+  - q: "It snows ___ January."
+    options: ["on","in"]
+    answer: 1
+    explain: "Месяцы и годы требуют in."
+  - q: "The label is ___ the surface."
+    options: ["on","in"]
+    answer: 0
+    explain: "On обозначает поверхность."
+  - q: "She's ___ the kitchen."
+    options: ["on","in"]
+    answer: 1
+    explain: "In обозначает внутреннее пространство."

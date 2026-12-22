@@ -111,3 +111,9 @@ explain: "**Not all** — частичное отрицание: часть со
 
 ```exercise c1m03-scope-transform
 ```
+
+```exercise c1m03-01a-negation-scope-contrast
+```
+
+```exercise c1m03-01a-negation-scope-recall
+```

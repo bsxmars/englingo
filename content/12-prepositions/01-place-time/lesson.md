@@ -199,3 +199,9 @@ explain: "Перед **next, last, this, every** предлог не стави�
 
 ```exercise m12-place-nuances-choice
 ```
+
+```exercise m12-01-place-time-contrast
+```
+
+```exercise m12-01-place-time-recall
+```

@@ -2,6 +2,7 @@
 title: "Причастные и абсолютные обороты: форма, смысл, висячие причастия"
 book: [1609]
 sources:
+  - {title: "British Council · Participle clauses", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"}
   - {title: "Oxford Practice Grammar Advanced — Reduced adverbial clauses", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Cambridge C1 Advanced — формат экзамена", url: "https://www.cambridgeenglish.org/exams-and-tests/advanced/"}
 ---
@@ -124,4 +125,10 @@ explain: "Оборот **результата** ставится после гл
 ```
 
 ```exercise c1m15-dangling-error
+```
+
+```exercise c1m15-03a-participle-absolute-contrast
+```
+
+```exercise c1m15-03a-participle-absolute-recall
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It must ___ checked."
+    options: ["be","being"]
+    answer: 0
+    explain: "Модальный пассив требует be."
+  - q: "I hate ___ filmed."
+    options: ["been","being"]
+    answer: 1
+    explain: "Пассивный герундий строим с being."
+  - q: "She hopes to ___ invited."
+    options: ["be","been"]
+    answer: 0
+    explain: "Пассивный инфинитив включает be."
+  - q: "I was ___ a medal."
+    options: ["gave","given"]
+    answer: 1
+    explain: "Получатель становится подлежащим пассива."
+  - q: "It was written ___ Jane."
+    options: ["with","by"]
+    answer: 1
+    explain: "By вводит исполнителя, with — инструмент."

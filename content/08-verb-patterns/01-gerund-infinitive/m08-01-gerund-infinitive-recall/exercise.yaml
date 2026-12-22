@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Avoid ___ (touch) it."
+    answers: ["touching"]
+    explain: "После avoid ставим -ing."
+  - q: "I hope ___ (qualify)."
+    answers: ["to qualify"]
+    explain: "После hope нужен инфинитив с to."
+  - q: "I decided ___ (leave)."
+    answers: ["to leave"]
+    explain: "Decide требует инфинитива с to."
+  - q: "Finish ___ (write) first."
+    answers: ["writing"]
+    explain: "Finish сочетается с герундием."
+  - q: "We enjoy ___ (bake)."
+    answers: ["baking"]
+    explain: "Enjoy требует герундия."

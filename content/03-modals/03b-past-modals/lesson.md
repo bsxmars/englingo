@@ -2,6 +2,7 @@
 title: "Надо было, мог бы, зря: should have, could have, would have, needn't have"
 book: [48, 49, 53]
 sources:
+  - {title: "British Council · Modals: deductions about the past", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"}
   - {title: "Oxford Practice Grammar — модальные глаголы с have + V3: should have, could have, needn't have", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Negative Modals", url: "https://www.perfect-english-grammar.com/negative-modals-exercise.html"}
   - {title: "Perfect English Grammar: Modal Verbs of Obligation", url: "https://www.perfect-english-grammar.com/modal-verbs-of-obligation-exercise-1.html"}
@@ -149,4 +150,10 @@ explain: "Воображаемое прошлое: помог бы, но не с
 ```
 
 ```exercise m03-past-modals-error
+```
+
+```exercise m03-03b-past-modals-contrast
+```
+
+```exercise m03-03b-past-modals-recall
 ```

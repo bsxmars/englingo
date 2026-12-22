@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Remember ___ it tomorrow."
+    options: ["locking","to lock"]
+    answer: 1
+    explain: "Будущая задача требует инфинитива."
+  - q: "I remember ___ it yesterday."
+    options: ["to lose","losing"]
+    answer: 1
+    explain: "Воспоминание передаёт герундий."
+  - q: "She stopped ___ for good."
+    options: ["smoking","to smoke"]
+    answer: 0
+    explain: "Прекращение действия выражаем через -ing."
+  - q: "We stopped ___ before continuing our hike. (цель)"
+    options: ["resting","to rest"]
+    answer: 1
+    explain: "Цель остановки выражает инфинитив."
+  - q: "We regret ___ you that your flight is cancelled. (объявление)"
+    options: ["to inform","informing"]
+    answer: 0
+    explain: "Для сообщения плохой новости подходит regret to."

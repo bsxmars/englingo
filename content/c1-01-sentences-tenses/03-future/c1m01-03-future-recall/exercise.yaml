@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "He predicted it ___ (fail, сдвинь will)."
+    answers: ["would fail","'d fail"]
+    explain: "Would выражает будущее из прошлого."
+  - q: "She was ___ to resign when promoted. (вот-вот)"
+    answers: ["about"]
+    explain: "Was about to показывает прерванное намерение."
+  - q: "The board is ___ (meet, официальный план с be to) tomorrow."
+    answers: ["to meet"]
+    explain: "Be to сообщает об официальной договорённости."
+  - q: "By June demand will ___ (rise, Perfect)."
+    answers: ["have risen"]
+    explain: "Результат к будущей точке выражает Future Perfect."
+  - q: "We are on the ___ of resigning."
+    answers: ["verge","brink","point"]
+    explain: "On the verge of описывает близкое событие."

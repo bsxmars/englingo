@@ -2,6 +2,7 @@
 title: "Наречия: hard или hardly, very или absolutely, quite или rather"
 book: [108, 109, 115, 116, 117]
 sources:
+  - {title: "British Council · Adjectives: gradable and non-gradable", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/adjectives-gradable-non-gradable"}
   - {title: "Oxford Practice Grammar — прилагательное или наречие, наречия степени, quite и rather, too и enough", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: наречие или прилагательное", url: "https://www.perfect-english-grammar.com/adverbs-or-adjectives-exercise-1.html"}
   - {title: "Видео Vlad and English: урок 100 — прилагательные и наречия, часть 1", url: "https://www.youtube.com/watch?v=7EQrZ8CbWkM&t=2685s"}
@@ -196,4 +197,10 @@ explain: "**hardly** = «едва, почти не», и оно уже отри�
 ```
 
 ```exercise m14-quite-fairly-choice
+```
+
+```exercise m14-03-adverbs-degree-contrast
+```
+
+```exercise m14-03-adverbs-degree-recall
 ```

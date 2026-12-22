@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ ridiculous!"
+    options: ["Much","Utterly"]
+    answer: 1
+    explain: "Utterly усиливает резкую оценку."
+  - q: "___ unlikely."
+    options: ["Highly","Strongly"]
+    answer: 0
+    explain: "Вероятность часто усиливают через highly."
+  - q: "___ concerned."
+    options: ["Deeply","Deep"]
+    answer: 0
+    explain: "Эмоциональную реакцию усиливает deeply."
+  - q: "Barely ___ from here."
+    options: ["visible","visibly"]
+    answer: 0
+    explain: "Barely смягчает признак до порога восприятия."
+  - q: "___ superior to ours."
+    options: ["Far","Very"]
+    answer: 0
+    explain: "Far усиливает сравнение."

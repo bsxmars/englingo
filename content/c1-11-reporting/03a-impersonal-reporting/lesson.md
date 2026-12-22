@@ -112,3 +112,9 @@ explain: "**claims** дистанцирует автора от вывода. *d
 
 ```exercise c1m11-impersonal-order
 ```
+
+```exercise c1m11-03a-impersonal-reporting-contrast
+```
+
+```exercise c1m11-03a-impersonal-reporting-recall
+```

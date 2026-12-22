@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "They weren't ___ (allow) to speak."
+    answers: ["allowed"]
+    explain: "Разрешение передаёт пассив be allowed to."
+  - q: "___ I borrow this? (разрешение на M)"
+    answers: ["May"]
+    explain: "May I вежливо запрашивает разрешение."
+  - q: "Can she ___ (dive)?"
+    answers: ["dive"]
+    explain: "После can идёт начальная форма."
+  - q: "I managed ___ finish early."
+    answers: ["to"]
+    explain: "Manage требует инфинитива с to."
+  - q: "You'll ___ able to join us."
+    answers: ["be"]
+    explain: "После will нужен инфинитив be."

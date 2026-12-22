@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Leo ___ us a story."
+    options: ["told","said"]
+    answer: 0
+    explain: "Tell принимает адресата без предлога."
+  - q: "He said ___ me, “Wait.”"
+    options: ["at","to"]
+    answer: 1
+    explain: "Адресат после say вводится через to."
+  - q: "“I am fine.” He said he ___. (сдвиг)"
+    options: ["was","is being"]
+    answer: 0
+    explain: "При сдвиге настоящее переходит в прошедшее."
+  - q: "“I lost it.” He said he ___ lost it. (сдвиг)"
+    options: ["has","had"]
+    answer: 1
+    explain: "Past Simple сдвигается в Past Perfect."
+  - q: "Tomorrow → the ___ day."
+    options: ["previous","following"]
+    answer: 1
+    explain: "Following указывает вперёд, previous — назад."

@@ -42,6 +42,7 @@ export function compile(c: Course): Compiled {
           id: ex.id,
           title: ex.title,
           type: ex.type,
+          optional: ex.optional,
           topics: ex.items.some((it) => it.topic) ? ex.items.map((it) => it.topic) : [],
         })),
       };
@@ -88,6 +89,7 @@ function exercise(ex: Exercise): T.Exercise {
     id: ex.id,
     title: ex.title,
     type: ex.type,
+    connected: ex.connected,
     intro: md(ex.intro),
     hints: ex.hints,
     text: md(ex.text),

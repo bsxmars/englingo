@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ten miles ___ a long way. (одно расстояние)"
+    options: ["is","are"]
+    answer: 0
+    explain: "Единая мера согласуется как целое."
+  - q: "A number of claims ___ rejected."
+    options: ["was","were"]
+    answer: 1
+    explain: "A number of означает «несколько»."
+  - q: "The number of claims ___ risen."
+    options: ["has","have"]
+    answer: 0
+    explain: "Подлежащее — само количество."
+  - q: "The criteria ___ strict."
+    options: ["are","is"]
+    answer: 0
+    explain: "Греческие формы на -on здесь меняют окончание на -a."
+  - q: "Each of the bids ___ valid. (формально)"
+    options: ["were","was"]
+    answer: 1
+    explain: "Главное слово each требует единственного числа."

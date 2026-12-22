@@ -255,3 +255,9 @@ explain: "**each of** + множественное + глагол в **един�
 
 ```exercise m09-all-each-choice
 ```
+
+```exercise m09-03-quantifiers-contrast
+```
+
+```exercise m09-03-quantifiers-recall
+```

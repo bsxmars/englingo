@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We aim to reduce waste and ___ energy."
+    options: ["saving","save"]
+    answer: 1
+    explain: "Одно to относится к двум параллельным глаголам."
+  - q: "By pooling funds and ___ staff, we saved money."
+    options: ["sharing","share"]
+    answer: 0
+    explain: "Предлог by управляет обоими герундиями."
+  - q: "Either resign ___ explain."
+    options: ["nor","or"]
+    answer: 1
+    explain: "Парный союз either … or требует симметрии."
+  - q: "Neither cost ___ timing mattered."
+    options: ["nor","or"]
+    answer: 0
+    explain: "Вторую часть отрицательной пары вводит nor."
+  - q: "While ___, he taught."
+    options: ["was abroad","abroad"]
+    answer: 1
+    explain: "При общем субъекте опускаем подлежащее и be."

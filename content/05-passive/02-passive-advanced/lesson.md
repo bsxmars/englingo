@@ -2,6 +2,7 @@
 title: "Сложные случаи пассива"
 book: [54, 57, 59]
 sources:
+  - {title: "British Council · Passives", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"}
   - {title: "Oxford Practice Grammar — пассив с двумя дополнениями, с инфинитивом и герундием, get-passive", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: пассив с глаголами с двумя дополнениями", url: "https://www.perfect-english-grammar.com/passive-verbs-two-objects-exercise-1.html"}
   - {title: "Perfect English Grammar: пассив, упражнение 4", url: "https://www.perfect-english-grammar.com/passive-exercise-4.html"}
@@ -140,4 +141,10 @@ explain: "Пассивный герундий **being laughed** + обязате
 Перефразирование в формате B2 First, Part 4.
 
 ```exercise m05-advanced-transform
+```
+
+```exercise m05-02-passive-advanced-contrast
+```
+
+```exercise m05-02-passive-advanced-recall
 ```

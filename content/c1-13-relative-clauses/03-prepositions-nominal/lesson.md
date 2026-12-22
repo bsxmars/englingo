@@ -122,3 +122,9 @@ explain: "После *all* — **that** или ничего: *All (that) we need
 
 ```exercise c1m13-prepositions-transform
 ```
+
+```exercise c1m13-03-prepositions-nominal-contrast
+```
+
+```exercise c1m13-03-prepositions-nominal-recall
+```

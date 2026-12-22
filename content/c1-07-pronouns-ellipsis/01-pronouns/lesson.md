@@ -2,6 +2,7 @@
 title: "Местоимения в дискурсе: generic you, this и that, myself и each other"
 book: [801, 802, 803]
 sources:
+  - {title: "British Council · Avoiding repetition in a text", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/avoiding-repetition-text"}
   - {title: "Oxford Practice Grammar Advanced — personal, generic, demonstrative and reflexive pronouns", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
 ---
 Местоимения на B2 — это «кто есть кто»: *he, him, his, himself*. На C1 вопрос другой: **какое местоимение выбрать, чтобы текст звучал естественно и связно**. Как сказать «люди вообще» — *you, one, they* или пассивом? Как сослаться на мысль из прошлого абзаца — *this* или *that*? Почему *Everyone has their own opinion* — это норма, а не ошибка? В русском всё это решается безличными формами («говорят», «нельзя не заметить», «друг друга»), в английском — местоимениями, и у каждого свой регистр.
@@ -113,4 +114,10 @@ explain: "Отсылка к мысли предыдущего предложен
 Перефразирование в формате C1 Advanced Part 4.
 
 ```exercise c1m07-pronouns-transform
+```
+
+```exercise c1m07-01-pronouns-contrast
+```
+
+```exercise c1m07-01-pronouns-recall
 ```

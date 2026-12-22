@@ -2,6 +2,7 @@
 title: "Reporting verbs: модели и оттенки"
 book: [1203]
 sources:
+  - {title: "British Council · Patterns with reporting verbs", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/patterns-reporting-verbs"}
   - {title: "Oxford Practice Grammar Advanced — reporting verbs", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: reported speech, упражнение 10", url: "https://www.perfect-english-grammar.com/reported-speech-exercise-10.html"}
   - {title: "Perfect English Grammar: say or tell", url: "https://www.perfect-english-grammar.com/say-or-tell-exercise-1.html"}
@@ -91,4 +92,10 @@ explain: "**concede** — неохотно признать правоту оп�
 ```
 
 ```exercise c1m11-reporting-verbs-gap
+```
+
+```exercise c1m11-02-reporting-verbs-contrast
+```
+
+```exercise c1m11-02-reporting-verbs-recall
 ```

@@ -175,3 +175,9 @@ explain: "**tell a story** — устойчивое выражение, и по�
 
 ```exercise m06-future-in-past-gap
 ```
+
+```exercise m06-01-reported-statements-contrast
+```
+
+```exercise m06-01-reported-statements-recall
+```

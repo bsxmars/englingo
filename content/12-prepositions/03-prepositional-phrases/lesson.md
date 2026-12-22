@@ -186,3 +186,9 @@ explain: "**reason for**. Сравни: *the cause **of** the delay* — у си
 
 ```exercise m12-adjectives-nouns-error
 ```
+
+```exercise m12-03-prepositional-phrases-contrast
+```
+
+```exercise m12-03-prepositional-phrases-recall
+```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Would you mind ___?"
+    options: ["moving","move"]
+    answer: 0
+    explain: "После mind нужна форма на -ing."
+  - q: "Could you ___ the salt?"
+    options: ["pass","to pass"]
+    answer: 0
+    explain: "После модального нет to."
+  - q: "Would you like ___ us?"
+    options: ["to join","joining"]
+    answer: 0
+    explain: "Приглашение строим с would like to."
+  - q: "___ I take notes?"
+    options: ["Am","Shall"]
+    answer: 1
+    explain: "Shall ставим перед I или we."
+  - q: "How about ___?"
+    options: ["walking","walk"]
+    answer: 0
+    explain: "После about ставим герундий."

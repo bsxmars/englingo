@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "I'm next, ___ I? (сокращённо)"
+    answers: ["aren't"]
+    explain: "Стандартное сокращение в хвостике к I am — aren't I."
+  - q: "He'd agree, ___ he? (сокращённо)"
+    answers: ["wouldn't"]
+    explain: "Перед причастием 'd означает had, перед начальной формой — would."
+  - q: "Haven't you finished? ___. (ещё нет, полный краткий ответ)"
+    answers: ["No, I haven't","No I have not"]
+    explain: "Yes подтверждает действие, no отрицает его."
+  - q: "Nothing changed, ___ it?"
+    answers: ["did"]
+    explain: "Отрицательное подлежащее требует положительного хвостика."
+  - q: "Let's proceed, ___ we?"
+    answers: ["shall"]
+    explain: "После let's ставим shall we."

@@ -17,7 +17,7 @@ export interface Graded {
 }
 
 /** grade checks answers (option indexes for choice items, text otherwise). */
-export function grade(ex: Exercise, answers: string[]): Graded {
+export function grade(ex: Pick<Exercise, 'items' | 'pass'>, answers: string[]): Graded {
   if (answers.length !== ex.items.length) throw new Error(`want ${ex.items.length} answers, got ${answers.length}`);
   const results = ex.items.map((it, i) => {
     const given = answers[i]!;

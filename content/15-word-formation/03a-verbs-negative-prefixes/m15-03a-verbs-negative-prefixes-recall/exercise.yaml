@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Don't ___ (judge, ошибочно) me."
+    answers: ["misjudge"]
+    explain: "Mis- обозначает ошибку."
+  - q: "___ (modern) the library."
+    answers: ["Modernise","Modernize"]
+    explain: "Глагольный суффикс допускает -ise и -ize."
+  - q: "___ (agree, не соглашаться) politely."
+    answers: ["Disagree"]
+    explain: "Dis- выражает отмену связи или несогласие."
+  - q: "___ (simple) the text."
+    answers: ["Simplify"]
+    explain: "В simplify меняем окончание основы на -ify."
+  - q: "___ (deep) the channel."
+    answers: ["Deepen"]
+    explain: "Суффикс -en превращает признак в действие."

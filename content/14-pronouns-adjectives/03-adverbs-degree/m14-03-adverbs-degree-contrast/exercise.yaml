@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We worked ___. (усердно)"
+    options: ["hardly","hard"]
+    answer: 1
+    explain: "Hard выражает усилие."
+  - q: "I can ___ see."
+    options: ["hardly","hard"]
+    answer: 0
+    explain: "Hardly означает «едва»."
+  - q: "Seen Jo ___? (в последнее время)"
+    options: ["late","lately"]
+    answer: 1
+    explain: "Lately означает недавний период."
+  - q: "We arrived ___."
+    options: ["lately","late"]
+    answer: 1
+    explain: "Late означает опоздание или позднее время."
+  - q: "___ impossible!"
+    options: ["Very","Absolutely"]
+    answer: 1
+    explain: "К предельному признаку подходит absolutely."

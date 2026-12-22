@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It was in May ___ they resigned. (союз на T)"
+    answers: ["that"]
+    explain: "В it-cleft время выделяется между was и that."
+  - q: "Here ___ (comes / it)!"
+    answers: ["it comes"]
+    explain: "С личным местоимением после here сохраняем прямой порядок."
+  - q: "Seldom ___ speak. (he, Present Simple)"
+    answers: ["does he"]
+    explain: "Начальное ограничительное наречие вызывает инверсию."
+  - q: "At no point ___ object. (we, Past Simple)"
+    answers: ["did we"]
+    explain: "После вынесенного отрицания вспомогательный идёт первым."
+  - q: "___ we need is time. (то, что)"
+    answers: ["What"]
+    explain: "Псевдорасщеплённое предложение выделяет элемент после be."

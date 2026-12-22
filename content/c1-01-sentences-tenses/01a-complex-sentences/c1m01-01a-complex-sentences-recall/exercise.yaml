@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "By listening and ___ (respond), we learnt more."
+    answers: ["responding"]
+    explain: "Предлог by управляет обоими герундиями."
+  - q: "Neither fame ___ wealth tempted her."
+    answers: ["nor"]
+    explain: "Вторую часть отрицательной пары вводит nor."
+  - q: "When ___ (ask) to comment, she declined."
+    answers: ["asked"]
+    explain: "При общем субъекте опускаем подлежащее и be."
+  - q: "Either act now ___ withdraw."
+    answers: ["or"]
+    explain: "Парный союз either … or требует симметрии."
+  - q: "We agreed to investigate and ___ (report) back."
+    answers: ["report"]
+    explain: "Одно to относится к двум параллельным глаголам."

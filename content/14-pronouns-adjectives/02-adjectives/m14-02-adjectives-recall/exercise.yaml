@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She felt ___ (amaze)."
+    answers: ["amazed"]
+    explain: "Форма на -ed описывает испытываемое чувство."
+  - q: "The rich ___ (be, сейчас) influential."
+    answers: ["are"]
+    explain: "The с прилагательным обозначает группу людей."
+  - q: "I need ___ (warm / something)."
+    answers: ["something warm"]
+    explain: "После something ставим прилагательное."
+  - q: "Both babies are ___ (спят, прилагательное)."
+    answers: ["asleep"]
+    explain: "Asleep обычно стоит после связки."
+  - q: "The speech was ___ (tire, утомительная)."
+    answers: ["tiring"]
+    explain: "Форма на -ing описывает источник чувства."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ proposal won? (чьё)"
+    answers: ["Whose"]
+    explain: "Whose спрашивает о принадлежности."
+  - q: "___ of the three survived?"
+    answers: ["Which"]
+    explain: "Of задаёт ограниченный выбор."
+  - q: "By ___ was it authorised? (о человеке, формально)"
+    answers: ["whom"]
+    explain: "После предлога в формальном вопросе ставим whom."
+  - q: "What ___ he like? (предпочтения)"
+    answers: ["does"]
+    explain: "Be like спрашивает о свойствах, like с do — о вкусах."
+  - q: "How ___ she refused? (как так вышло)"
+    answers: ["come"]
+    explain: "После how come сохраняем прямой порядок."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "“I agree,” she ___."
+    options: ["told","said"]
+    answer: 1
+    explain: "Say допускает прямую речь без адресата."
+  - q: "She said she ___ resigned. (сдвиг)"
+    options: ["had","has"]
+    answer: 0
+    explain: "Present Perfect переходит в Past Perfect."
+  - q: "“Here” became ___. (место изменилось)"
+    options: ["then","there"]
+    answer: 1
+    explain: "Указатели сдвигаются вместе с точкой зрения."
+  - q: "Last week → the ___ week."
+    options: ["previous","following"]
+    answer: 0
+    explain: "Previous указывает назад, following — вперёд."
+  - q: "“I'm ready,” Jo said. Jo said ___ was ready. (Jo — женщина)"
+    options: ["her","she"]
+    answer: 1
+    explain: "Местоимения зависят от того, кто пересказывает."

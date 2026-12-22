@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It ___ (argue, Present Perfect Passive) that costs matter."
+    answers: ["has been argued","'s been argued"]
+    explain: "Безличное it требует has."
+  - q: "The ___ (allege, прилагательное) breach was minor."
+    answers: ["alleged"]
+    explain: "Наречие относится к сообщению, прилагательное — к существительному."
+  - q: "___ to witnesses, nobody moved. (по словам)"
+    answers: ["According"]
+    explain: "According to вводит источник."
+  - q: "He is said ___ (flee, раньше)."
+    answers: ["to have fled"]
+    explain: "Сообщаемое событие предшествует оценке."
+  - q: "The sum is ___ (believe) to be substantial."
+    answers: ["believed"]
+    explain: "Личный пассив сообщения допускает инфинитив."

@@ -122,3 +122,9 @@ explain: "Существование → *there*; «сейчас кажется,
 
 ```exercise c1m07-it-there-error
 ```
+
+```exercise c1m07-02-empty-it-there-contrast
+```
+
+```exercise c1m07-02-empty-it-there-recall
+```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "By ___ means was it cheap. (отнюдь)"
+    answers: ["no"]
+    explain: "By no means усиливает отрицание."
+  - q: "___ bids failed. (не все, с all)"
+    answers: ["Not all"]
+    explain: "Not all отрицает всеобщность."
+  - q: "It is ___ to see delays. (нередко, с uncommon)"
+    answers: ["not uncommon"]
+    explain: "Отрицание отрицательного признака смягчает утверждение."
+  - q: "It doesn't ___ follow. (necessary)"
+    answers: ["necessarily"]
+    explain: "Наречие necessarily под отрицанием снимает обязательность вывода."
+  - q: "I ___ he's right. (не думаю, think)"
+    answers: ["don't think","do not think"]
+    explain: "Отрицание часто переносится к глаголу мнения."

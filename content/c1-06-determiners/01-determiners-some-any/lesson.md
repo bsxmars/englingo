@@ -136,3 +136,9 @@ explain: "В позиции подлежащего — только **no**: *No 
 
 ```exercise c1m06-determiners-error
 ```
+
+```exercise c1m06-01-determiners-some-any-contrast
+```
+
+```exercise c1m06-01-determiners-some-any-recall
+```

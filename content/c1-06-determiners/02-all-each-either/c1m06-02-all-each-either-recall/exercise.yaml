@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Every ___ day. (через день)"
+    answers: ["other","second"]
+    explain: "Every other значит «через один»."
+  - q: "Each ___ us voted."
+    answers: ["of"]
+    explain: "Перед личным местоимением нужен of."
+  - q: "___ four declined. (все)"
+    answers: ["All"]
+    explain: "All сочетается с числительным."
+  - q: "The ___ team resigned. (вся, после the)"
+    answers: ["whole"]
+    explain: "Whole следует за артиклем."
+  - q: "___ candidate would suit us. (любой из двух)"
+    answers: ["Either"]
+    explain: "Either выделяет один из двух вариантов."

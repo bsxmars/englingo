@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Pack socks in ___ yours get wet."
+    answers: ["case"]
+    explain: "In case вводит меру предосторожности."
+  - q: "I'll stay ___ you object. (если только не, одно слово)"
+    answers: ["unless"]
+    explain: "Unless уже включает отрицание."
+  - q: "If he ___ (agree), we'll start."
+    answers: ["agrees"]
+    explain: "В обычном условии о будущем ставим Present."
+  - q: "If ice ___ (melt), it turns to water."
+    answers: ["melts"]
+    explain: "Закономерность выражаем в Present Simple."
+  - q: "If I knew, I ___ (tell, would) you."
+    answers: ["would tell","'d tell"]
+    explain: "Гипотетический результат выражает would."

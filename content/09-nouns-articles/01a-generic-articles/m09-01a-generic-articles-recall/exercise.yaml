@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Pass me ___ sugar on that shelf. (артикль)"
+    answers: ["the"]
+    explain: "Речь о конкретной порции вещества."
+  - q: "___ (cat, мн. ч., вообще) need sleep."
+    answers: ["Cats"]
+    explain: "Обобщающее множественное число обходится без артикля."
+  - q: "___ octopus has eight arms. (неопределённый артикль)"
+    answers: ["An"]
+    explain: "Один представитель может описывать весь класс."
+  - q: "___ (music, вообще) helps me focus."
+    answers: ["Music"]
+    explain: "Неисчисляемое понятие в целом не требует артикля."
+  - q: "Wash ___ cups we used. (артикль)"
+    answers: ["the"]
+    explain: "Придаточное выделяет конкретную группу."

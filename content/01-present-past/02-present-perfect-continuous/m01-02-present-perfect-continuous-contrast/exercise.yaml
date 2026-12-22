@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We ___ exactly nine boxes so far."
+    options: ["have been packing","have packed"]
+    answer: 1
+    explain: "Считаем готовые результаты, поэтому подходит Perfect Simple."
+  - q: "My sleeves are wet. I ___ the dog and I'm only halfway through."
+    options: ["have washed","have been washing"]
+    answer: 1
+    explain: "Незавершённый процесс до настоящего момента передаёт Perfect Continuous."
+  - q: "I ___ this cello since 2017."
+    options: ["have been owning","have owned"]
+    answer: 1
+    explain: "Глаголы состояния own и know обычно не принимают Continuous."
+  - q: "How long has it ___?"
+    options: ["been snowing","snowing"]
+    answer: 0
+    explain: "Между have или has и формой на -ing нужно been."
+  - q: "The last guest has just ___."
+    options: ["arrived","been arriving"]
+    answer: 0
+    explain: "Однократное событие с ясным результатом требует Simple."

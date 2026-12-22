@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "It should have ___ disclosed."
+    options: ["been","being"]
+    answer: 0
+    explain: "Перфектный пассив требует been."
+  - q: "The case deserves ___ heard."
+    options: ["to be","to being"]
+    answer: 0
+    explain: "Пассивный инфинитив включает to be."
+  - q: "She resents ___ overlooked."
+    options: ["being","been"]
+    answer: 0
+    explain: "Пассивный герундий строим с being."
+  - q: "He claims to ___ been misled."
+    options: ["has","have"]
+    answer: 1
+    explain: "Предшествование передаёт to have been."
+  - q: "It is still ___ assessed."
+    options: ["been","being"]
+    answer: 1
+    explain: "Процедуру в процессе передаёт being."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "___ took hours to fix."
+    answers: ["It"]
+    explain: "Время на действие передаёт it takes."
+  - q: "___ called. (никто)"
+    answers: ["No one","Nobody"]
+    explain: "No one и nobody самостоятельно обозначают отсутствие людей."
+  - q: "There ___ (seem) to be two errors."
+    answers: ["seem"]
+    explain: "Seem согласуется с последующим существительным."
+  - q: "Nobody ___ (want, сейчас) tea."
+    answers: ["wants"]
+    explain: "Everyone и nobody требуют единственного числа."
+  - q: "___ of the answers is right. (ни один)"
+    answers: ["None"]
+    explain: "Перед of употребляем none."

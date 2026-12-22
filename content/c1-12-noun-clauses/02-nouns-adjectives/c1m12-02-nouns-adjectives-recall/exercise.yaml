@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We have evidence ___ it occurred. (союз)"
+    answers: ["that"]
+    explain: "Полное сообщение после существительного вводим через that."
+  - q: "We're aware ___ what happened. (предлог)"
+    answers: ["of"]
+    explain: "Перед what сохраняем предлог управляющего слова."
+  - q: "The idea ___ time is finite intrigued us. (союз)"
+    answers: ["that"]
+    explain: "That раскрывает содержание существительного."
+  - q: "We're uncertain ___ to continue. (ли)"
+    answers: ["whether"]
+    explain: "Неопределённость перед инфинитивом выражает whether."
+  - q: "We're certain ___ demand will grow. (вставь союз)"
+    answers: ["that"]
+    explain: "That вводит содержание осведомлённости или уверенности."

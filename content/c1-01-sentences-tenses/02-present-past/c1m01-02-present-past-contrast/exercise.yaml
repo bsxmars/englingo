@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I hereby ___ my objection. (формула)"
+    options: ["am withdrawing","withdraw"]
+    answer: 1
+    explain: "Официальное действие можно совершить глаголом в Simple."
+  - q: "The judge ___ evidence as we speak."
+    options: ["hears","is hearing"]
+    answer: 1
+    explain: "Активное рассмотрение допускает Continuous."
+  - q: "I ___ her since infancy."
+    options: ["am knowing","have known"]
+    answer: 1
+    explain: "Длительное состояние требует Perfect Simple."
+  - q: "We ___ when it failed."
+    options: ["have barely begun","had barely begun"]
+    answer: 1
+    explain: "Первое из двух прошлых событий отмечаем Past Perfect."
+  - q: "This is the finest work I ___."
+    options: ["have ever seen","had ever seen"]
+    answer: 0
+    explain: "Точка отсчёта определяет время Perfect."

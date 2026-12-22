@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "You can't enter ___ you're invited."
+    options: ["unless","despite"]
+    answer: 0
+    explain: "Unless обозначает исключение."
+  - q: "You can stay as ___ as you keep quiet."
+    options: ["long","many"]
+    answer: 0
+    explain: "As long as вводит условие."
+  - q: "Even ___ it snows tomorrow, we'll hike."
+    options: ["if","though"]
+    answer: 0
+    explain: "Even if вводит гипотетическую уступку."
+  - q: "In case ___ delay, call us."
+    options: ["for","of"]
+    answer: 1
+    explain: "Перед существительным после in case нужен of."
+  - q: "Hurry, ___ we'll be late."
+    options: ["unless","otherwise"]
+    answer: 1
+    explain: "Otherwise вводит последствие невыполнения условия."

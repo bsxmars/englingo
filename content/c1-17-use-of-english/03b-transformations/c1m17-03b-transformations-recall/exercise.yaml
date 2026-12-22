@@ -1,0 +1,30 @@
+title: "Вспомни без вариантов"
+type: transform
+optional: true
+intro: "Сохрани смысл первого предложения. Впиши от трёх до шести слов, включая ключевое слово без изменений."
+items:
+  - q: "They believe she left yesterday."
+    key: "BELIEVED"
+    stem: "She ___ yesterday."
+    answers: ["is believed to have left"]
+    explain: "Предшествование в пассивном пересказе передаёт перфектный инфинитив."
+  - q: "They prevented me from entering."
+    key: "PREVENTED"
+    stem: "I ___ by them."
+    answers: ["was prevented from entering"]
+    explain: "Даже в пассиве prevent требует from перед герундием."
+  - q: "I only noticed it then."
+    key: "DID"
+    stem: "Only then ___ it."
+    answers: ["did I notice"]
+    explain: "Вынесенное ограничение вызывает инверсию."
+  - q: "Without your help, I'd have failed."
+    key: "BEEN"
+    stem: "If it ___ your help, I'd have failed."
+    answers: ["had not been for","hadn't been for"]
+    explain: "But for заменяет развёрнутое условие с hadn't been for."
+  - q: "I regret selling it."
+    key: "ONLY"
+    stem: "If ___ it!"
+    answers: ["only I had not sold","only I hadn't sold","only I'd not sold"]
+    explain: "Сожаление о прошлом требует Past Perfect."

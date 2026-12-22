@@ -2,6 +2,7 @@
 title: "Сокращённые придаточные, whose и of which, those who"
 book: [1403, 1404]
 sources:
+  - {title: "British Council · Participle clauses", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"}
   - {title: "Oxford Practice Grammar Advanced — Reduced relative clauses; possessives and pronouns", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Dropping the relative pronoun", url: "https://www.perfect-english-grammar.com/dropping-the-relative-pronoun-exercise.html"}
   - {title: "Perfect English Grammar: Relative Pronouns", url: "https://www.perfect-english-grammar.com/relative-pronouns-exercise.html"}
@@ -110,4 +111,10 @@ explain: "Однократное внезапное действие в прош
 ```
 
 ```exercise c1m13-reduced-error
+```
+
+```exercise c1m13-02-reduced-possessive-contrast
+```
+
+```exercise c1m13-02-reduced-possessive-recall
 ```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She accused us ___ cheating."
+    answers: ["of"]
+    explain: "Модель обвинения — accuse someone of doing."
+  - q: "I warned him ___ touch it. (не трогать)"
+    answers: ["not to"]
+    explain: "После адресата идёт инфинитив, отрицание ставим перед to."
+  - q: "We agreed ___ help."
+    answers: ["to"]
+    explain: "Refuse и agree требуют инфинитива с to."
+  - q: "He apologised ___ interrupting."
+    answers: ["for"]
+    explain: "Причину извинения вводит for."
+  - q: "Jo suggested ___ (walk)."
+    answers: ["walking"]
+    explain: "После suggest без придаточного нужен герундий."

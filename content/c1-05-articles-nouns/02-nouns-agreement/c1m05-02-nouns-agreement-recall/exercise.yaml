@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Each of the files ___ (have, сейчас) a name."
+    answers: ["has"]
+    explain: "Главное слово each требует единственного числа."
+  - q: "These ___ (phenomenon, мн. ч.) recur."
+    answers: ["phenomena"]
+    explain: "Греческие формы на -on здесь меняют окончание на -a."
+  - q: "A number of cases ___ (be, вчера) closed."
+    answers: ["were"]
+    explain: "A number of означает «несколько»."
+  - q: "Five years ___ (be, сейчас) a long time."
+    answers: ["is"]
+    explain: "Единая мера согласуется как целое."
+  - q: "The number of delays ___ (be, сейчас) falling."
+    answers: ["is"]
+    explain: "Подлежащее — само количество."

@@ -149,3 +149,9 @@ explain: "*concerned* после существительного = «затро
 
 ```exercise c1m08-adjectives-transform
 ```
+
+```exercise c1m08-01-adjectives-contrast
+```
+
+```exercise c1m08-01-adjectives-recall
+```

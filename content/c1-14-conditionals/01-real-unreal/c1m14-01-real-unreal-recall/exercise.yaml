@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "If you ___ just sign here, we can proceed. (готовность)"
+    answers: ["will","'ll","would","'d"]
+    explain: "Will и would в условии могут обозначать готовность."
+  - q: "Should he ___ (decline), contact us."
+    answers: ["decline"]
+    explain: "Условная инверсия с should требует начальной формы."
+  - q: "If costs ___ (rise), we'll revise it."
+    answers: ["rise"]
+    explain: "Реальное будущее условие требует Present."
+  - q: "If she ___ (be, формальная гипотеза) here, she'd agree."
+    answers: ["were"]
+    explain: "Формальное нереальное условие допускает were для всех лиц."
+  - q: "If they'd ___ (see) it, they'd have stopped."
+    answers: ["seen"]
+    explain: "В третьем типе 'd в условии означает had."

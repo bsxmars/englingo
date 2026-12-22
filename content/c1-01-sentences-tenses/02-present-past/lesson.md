@@ -2,6 +2,7 @@
 title: "Настоящее и прошедшее в тонкостях"
 book: [201, 202, 203, 204, 205]
 sources:
+  - {title: "British Council · Advanced present simple and continuous", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-present-simple-continuous"}
   - {title: "Oxford Practice Grammar Advanced — Present Perfect, Past Perfect и глаголы состояния", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Present Perfect и Present Perfect Continuous", url: "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-1.html"}
   - {title: "Perfect English Grammar: Past Perfect и Past Perfect Continuous", url: "https://www.perfect-english-grammar.com/past-perfect-past-perfect-continuous-exercise-1.html"}
@@ -111,4 +112,10 @@ explain: "Past Continuous — процесс уже шёл в момент пр�
 ```
 
 ```exercise c1m01-tenses-error
+```
+
+```exercise c1m01-02-present-past-contrast
+```
+
+```exercise c1m01-02-present-past-recall
 ```

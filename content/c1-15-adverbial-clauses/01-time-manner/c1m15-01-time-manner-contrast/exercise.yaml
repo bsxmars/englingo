@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "No sooner had we met ___ we argued."
+    options: ["than","when"]
+    answer: 0
+    explain: "No sooner соединяется с than."
+  - q: "Hardly had he spoken ___ she interrupted."
+    options: ["when","than"]
+    answer: 0
+    explain: "Hardly и scarcely допускают when."
+  - q: "He acts as ___ he owned it."
+    options: ["like","if"]
+    answer: 1
+    explain: "As if и as though обозначают сравнение."
+  - q: "Just ___ we left, it rang."
+    options: ["like","as"]
+    answer: 1
+    explain: "Just as подчёркивает совпадение."
+  - q: "Once she ___, we'll begin."
+    options: ["arrives","will arrive"]
+    answer: 0
+    explain: "О будущем в придаточном времени говорим через Present."

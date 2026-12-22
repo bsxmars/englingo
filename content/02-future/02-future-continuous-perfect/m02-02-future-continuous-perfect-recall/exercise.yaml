@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "By noon we will have ___ (walk, Continuous) for six hours."
+    answers: ["been walking"]
+    explain: "Длительность к будущей точке подчёркивает Perfect Continuous."
+  - q: "Will they ___ (stay, Continuous) overnight?"
+    answers: ["be staying"]
+    explain: "После will в Continuous идёт be и форма на -ing."
+  - q: "The price will have ___ (rise) by June."
+    answers: ["risen"]
+    explain: "После have нужна третья форма неправильного глагола."
+  - q: "This time tomorrow we ___ (sail, в процессе) north."
+    answers: ["will be sailing","'ll be sailing"]
+    explain: "В конкретный момент будущего действие будет в процессе."
+  - q: "By May she ___ (write, Future Perfect) four chapters."
+    answers: ["will have written","'ll have written"]
+    explain: "Результат к сроку передаёт will have с третьей формой."

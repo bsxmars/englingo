@@ -2,6 +2,7 @@
 title: "Modal perfects: упрёк, сожаление, упущенные возможности и выводы о прошлом"
 book: [302, 307, 308, 309, 310]
 sources:
+  - {title: "British Council · Modals: probability", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/modals-probability"}
   - {title: "Oxford Practice Grammar Advanced — complex modals, possibility, deduction и obligation", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: modal verbs of probability, упражнение 1", url: "https://www.perfect-english-grammar.com/modal-verbs-of-probability-exercise-1.html"}
   - {title: "Perfect English Grammar: negative modals", url: "https://www.perfect-english-grammar.com/negative-modals-exercise.html"}
@@ -112,4 +113,10 @@ explain: "Невыполненная обязанность → **was supposed t
 ```
 
 ```exercise c1m02-perfects-order
+```
+
+```exercise c1m02-03a-modal-perfects-contrast
+```
+
+```exercise c1m02-03a-modal-perfects-recall
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ participants agreed. Some did."
+    options: ["None of","Not all"]
+    answer: 1
+    explain: "Not all отрицает всеобщность."
+  - q: "I don't ___ she'll object."
+    options: ["think","to think"]
+    answer: 0
+    explain: "Отрицание часто переносится к глаголу мнения."
+  - q: "It was by ___ means easy."
+    options: ["no","none"]
+    answer: 0
+    explain: "By no means усиливает отрицание."
+  - q: "It is ___ to find errors. (нередко)"
+    options: ["impossible","not unusual"]
+    answer: 1
+    explain: "Отрицание отрицательного признака смягчает утверждение."
+  - q: "She didn't ___ agree."
+    options: ["necessary","necessarily"]
+    answer: 1
+    explain: "Наречие necessarily под отрицанием снимает обязательность вывода."

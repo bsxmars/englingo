@@ -111,3 +111,9 @@ explain: "Ситуация всё ещё актуальна, поэтому мо
 
 ```exercise c1m11-indirect-transform
 ```
+
+```exercise c1m11-01-direct-indirect-contrast
+```
+
+```exercise c1m11-01-direct-indirect-recall
+```

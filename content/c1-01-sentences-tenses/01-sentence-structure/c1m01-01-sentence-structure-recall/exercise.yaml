@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "We found the wording ___ (mislead, вводящей в заблуждение)."
+    answers: ["misleading"]
+    explain: "После объекта прилагательное описывает его свойство."
+  - q: "Describe the suspect ___ us. (адресат)"
+    answers: ["to"]
+    explain: "Explain и describe вводят адресата через to."
+  - q: "We elected ___ (he) chair."
+    answers: ["him"]
+    explain: "После глагола идёт объект, затем его новая роль."
+  - q: "The impact of cuts ___ (remain, сейчас) uncertain."
+    answers: ["remains"]
+    explain: "Число определяет главное слово группы."
+  - q: "The figures appear ___ (rely, надёжными)."
+    answers: ["reliable"]
+    explain: "Связка требует характеристики подлежащего."

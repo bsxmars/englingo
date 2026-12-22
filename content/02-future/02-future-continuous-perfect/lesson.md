@@ -2,6 +2,7 @@
 title: "Future Continuous и Future Perfect"
 book: [28, 29]
 sources:
+  - {title: "British Council · Future continuous and future perfect", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect"}
   - {title: "Oxford Practice Grammar — разделы о Future Continuous и Future Perfect", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Future Continuous", url: "https://www.perfect-english-grammar.com/future-continuous-exercise-1.html"}
   - {title: "Perfect English Grammar: Future Perfect", url: "https://www.perfect-english-grammar.com/future-perfect-exercise-4.html"}
@@ -156,4 +157,10 @@ explain: "Результат к сроку → **Future Perfect** + **by**. *unt
 ```
 
 ```exercise m02-fcp-error
+```
+
+```exercise m02-02-future-continuous-perfect-contrast
+```
+
+```exercise m02-02-future-continuous-perfect-recall
 ```

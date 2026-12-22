@@ -3,6 +3,7 @@ import { computed, watch, watchEffect } from 'vue';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
 import BackLink from '../components/BackLink.vue';
 import ExerciseView from '../components/exercise/ExerciseView.vue';
+import MixedPractice from '../components/exercise/MixedPractice.vue';
 import LoadState from '../components/LoadState.vue';
 import { useLesson } from '../composables/useLesson.ts';
 import { setTitle } from '../router.ts';
@@ -18,32 +19,34 @@ const id = computed(() => String(route.params.id));
 const meta = computed(() => course.lessons[id.value]);
 const mod = computed(() => (meta.value ? moduleOf(id.value) : null));
 const { data, failed } = useLesson(id);
+const extras = computed(() => meta.value?.exercises.some((e) => e.optional));
+const mixing = computed(() => extras.value && route.query.mix === '1');
 
 // ?ex=<id> picks the exercise; without it, the first unsolved one is put in the
 // address once, so solving it does not switch the page under the learner.
 watch(
-  () => [id.value, route.query.ex],
+  () => [id.value, route.query.ex, mixing.value],
   () => {
     const list = meta.value?.exercises ?? [];
-    if (route.name !== 'practice' || typeof route.query.ex === 'string' || !list.length) return;
-    const first = list.find((e) => !progress.solved.has(e.id)) ?? list[0]!;
+    if (mixing.value || route.name !== 'practice' || typeof route.query.ex === 'string' || !list.length) return;
+    const first = list.find((e) => !e.optional && !progress.solved.has(e.id)) ?? list[0]!;
     void router.replace({ path: route.path, query: { ...route.query, ex: first.id }, hash: route.hash });
   },
   { immediate: true },
 );
 const cur = computed(() => {
+  if (mixing.value) return -1;
   const want = route.query.ex;
   const list = meta.value?.exercises ?? [];
   return typeof want === 'string' ? list.findIndex((e) => e.id === want) : 0;
 });
-const exMeta = computed(() => meta.value?.exercises[cur.value]);
 const ex = computed(() => data.value?.exercises[cur.value] ?? null);
 
 watchEffect(() => meta.value && setTitle(`Практика: ${meta.value.title}`));
 </script>
 
 <template>
-  <NotFound v-if="!meta || !meta.exercises.length || !exMeta" />
+  <NotFound v-if="!meta || !meta.exercises.length || (!mixing && cur < 0)" />
   <div v-else class="practice">
     <BackLink :to="`/lesson/${id}`">Теория урока</BackLink>
     <div class="practice-head">
@@ -66,12 +69,16 @@ watchEffect(() => meta.value && setTitle(`Практика: ${meta.value.title}`
         class="aura-btn aura-btn--sm"
         :class="i === cur ? 'aura-btn--secondary' : 'aura-btn--ghost'"
         :aria-current="i === cur ? 'step' : undefined"
-        >{{ i + 1 }}. {{ e.title }}{{ progress.solved.has(e.id) ? ' ✓' : '' }}</RouterLink
+        >{{ e.optional ? 'Доп. ·' : (i + 1) + '.' }} {{ e.title }}{{ progress.solved.has(e.id) ? ' ✓' : '' }}</RouterLink
       >
     </nav>
+    <RouterLink v-if="extras && !mixing" class="aura-btn aura-btn--secondary aura-btn--sm mix-link" :to="{ path: route.path, query: { mix: '1' } }">
+      Смешанная тренировка · по желанию
+    </RouterLink>
 
+    <MixedPractice v-if="mixing && data" :key="id" :lesson="data" />
     <ExerciseView
-      v-if="ex && data"
+      v-else-if="ex && data"
       :key="ex.id"
       :ex="ex"
       :lesson="meta"

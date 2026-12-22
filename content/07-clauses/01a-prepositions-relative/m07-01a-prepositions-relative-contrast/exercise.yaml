@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "The expert to ___ I wrote replied. (формально)"
+    options: ["who","whom"]
+    answer: 1
+    explain: "После предлога о человеке пишем whom."
+  - q: "The bench on ___ I sat broke."
+    options: ["that","which"]
+    answer: 1
+    explain: "После предлога о предмете ставим which."
+  - q: "That's the person I spoke ___."
+    options: ["to","at"]
+    answer: 0
+    explain: "При опущенном дополнении предлог остаётся в конце."
+  - q: "The year ___ we met was dry."
+    options: ["when","where"]
+    answer: 0
+    explain: "Время события можно вводить через when."
+  - q: "The town ___ I grew up is tiny."
+    options: ["when","where"]
+    answer: 1
+    explain: "Where заменяет сочетание in which."

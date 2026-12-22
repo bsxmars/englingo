@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ as a species hunt at night."
+    options: ["The owls","Owls"]
+    answer: 1
+    explain: "Обобщающее множественное число обходится без артикля."
+  - q: "Feed ___ we rescued."
+    options: ["the birds","birds"]
+    answer: 0
+    explain: "Придаточное выделяет конкретную группу."
+  - q: "___ expands as it freezes."
+    options: ["Water","A water"]
+    answer: 0
+    explain: "Неисчисляемое понятие в целом не требует артикля."
+  - q: "___ in this jug has gone sour. (всё молоко)"
+    options: ["Milk","The milk"]
+    answer: 1
+    explain: "Речь о конкретной порции вещества."
+  - q: "___ violin has four strings."
+    options: ["An","A"]
+    answer: 1
+    explain: "Один представитель может описывать весь класс."

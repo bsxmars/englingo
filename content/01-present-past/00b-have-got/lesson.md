@@ -150,3 +150,9 @@ explain: "Болезнь — это «у меня есть», состояние
 
 ```exercise m01-have-got-error
 ```
+
+```exercise m01-00b-have-got-contrast
+```
+
+```exercise m01-00b-have-got-recall
+```

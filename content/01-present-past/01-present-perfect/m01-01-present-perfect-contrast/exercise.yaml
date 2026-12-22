@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We ___ on a ferry last July."
+    options: ["have met","met"]
+    answer: 1
+    explain: "Законченный период требует Past Simple."
+  - q: "It's the first time I ___ solo."
+    options: ["have flown","flew"]
+    answer: 0
+    explain: "Первый опыт к настоящему моменту выражаем через Present Perfect."
+  - q: "Tara has ___ to Leeds. She's still there."
+    options: ["been","gone"]
+    answer: 1
+    explain: "Gone означает, что человека ещё нет дома, been описывает поездку с возвращением."
+  - q: "I haven't skated ___ April."
+    options: ["for","since"]
+    answer: 1
+    explain: "Since указывает начало, for измеряет период."
+  - q: "When ___ you buy that lamp?"
+    options: ["did","have"]
+    answer: 0
+    explain: "Вопрос о конкретном моменте прошлого строим с did."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "That ___ be Jo at the door. (догадка на W)"
+    answers: ["will","'ll"]
+    explain: "Will может передавать уверенную догадку о настоящем."
+  - q: "They might have ___ (reconsider)."
+    answers: ["to reconsider"]
+    explain: "Обязанность после may или might выражаем конструкцией have to."
+  - q: "The engine ___ start. (никак, will)"
+    answers: ["will not","won't"]
+    explain: "Will not может означать упорный отказ механизма работать."
+  - q: "Despite our pleas, she ___ cooperate. (отказ, would)"
+    answers: ["would not","wouldn't"]
+    explain: "Wouldn't описывает отказ в прошлом."
+  - q: "They might ___ (be) willing to help."
+    answers: ["be"]
+    explain: "После модального ставим начальную форму."

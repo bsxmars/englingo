@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Two thirds of the land ___ dry."
+    options: ["is","are"]
+    answer: 0
+    explain: "С веществом доля согласуется в единственном числе."
+  - q: "A third of voters ___ undecided."
+    options: ["are","is"]
+    answer: 0
+    explain: "Доля множества требует множественного числа."
+  - q: "___ respondents agreed. (формально)"
+    options: ["Fewer","Less"]
+    answer: 0
+    explain: "С отдельными единицами выбираем fewer."
+  - q: "There was ___ evidence."
+    options: ["few","little"]
+    answer: 1
+    explain: "Неисчисляемое сочетается с little."
+  - q: "Thirty per cent ___ staff left."
+    options: ["of","from"]
+    answer: 0
+    explain: "Перед целым после процента ставим of."

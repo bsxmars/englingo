@@ -204,3 +204,9 @@ explain: "Цвет → происхождение → материал: *black I
 
 ```exercise m10-still-even-choice
 ```
+
+```exercise m10-01-word-order-contrast
+```
+
+```exercise m10-01-word-order-recall
+```

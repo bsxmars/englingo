@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Find ___ why. (выясни)"
+    answers: ["out"]
+    explain: "Find out означает «выяснить»."
+  - q: "Take your boots ___! (сними)"
+    answers: ["off"]
+    explain: "Off выражает снятие."
+  - q: "A sudden ___ (break down, сущ.)."
+    answers: ["breakdown"]
+    explain: "В этих существительных частица пишется слитно."
+  - q: "Eat ___! (доедай)"
+    answers: ["up"]
+    explain: "Up показывает завершение."
+  - q: "Think ___ my offer. (обдумай, на O)"
+    answers: ["over"]
+    explain: "Think over означает «обдумать»."

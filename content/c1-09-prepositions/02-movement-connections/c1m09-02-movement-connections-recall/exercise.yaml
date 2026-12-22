@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Apart ___ rent, costs fell."
+    answers: ["from"]
+    explain: "Apart from вводит исключение."
+  - q: "In addition ___ teaching, she writes."
+    answers: ["to"]
+    explain: "В addition to последнее слово — предлог."
+  - q: "He jumped ___ the pool. (внутрь)"
+    answers: ["into"]
+    explain: "Onto ведёт на поверхность, into — внутрь."
+  - q: "With respect ___ timing, I agree."
+    answers: ["to"]
+    explain: "Обе вводные формулы требуют to."
+  - q: "We drove ___ a tunnel. (сквозь)"
+    answers: ["through"]
+    explain: "Through показывает путь внутри объёма."

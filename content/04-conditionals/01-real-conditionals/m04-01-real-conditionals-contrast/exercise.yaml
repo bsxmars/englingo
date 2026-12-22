@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "If oil ___ hot, it expands."
+    options: ["gets","get"]
+    answer: 0
+    explain: "Закономерность выражаем в Present Simple."
+  - q: "If she ___, I'll answer."
+    options: ["will call","calls"]
+    answer: 1
+    explain: "В обычном условии о будущем ставим Present."
+  - q: "If I had wings, I ___ fly."
+    options: ["would","will"]
+    answer: 0
+    explain: "Гипотетический результат выражает would."
+  - q: "I'll go ___ it rains. (если только не)"
+    options: ["unless","if"]
+    answer: 0
+    explain: "Unless уже включает отрицание."
+  - q: "Save a copy in ___ it crashes."
+    options: ["case","event"]
+    answer: 0
+    explain: "In case вводит меру предосторожности."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "We crossed ___."
+    options: ["Nile","the Nile"]
+    answer: 1
+    explain: "Реки требуют the."
+  - q: "We climbed ___."
+    options: ["the Mount Fuji","Mount Fuji"]
+    answer: 1
+    explain: "Перед Mount в названии вершины артикля нет."
+  - q: "I live in ___."
+    options: ["the Alps","Alps"]
+    answer: 0
+    explain: "Горные цепи требуют the."
+  - q: "She visited ___."
+    options: ["the Netherlands","Netherlands"]
+    answer: 0
+    explain: "У этих названий стран во множественном числе есть the."
+  - q: "Call ___."
+    options: ["Dr Lee","the Dr Lee"]
+    answer: 0
+    explain: "Титул с фамилией обычно без артикля."

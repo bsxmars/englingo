@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "They walked ___ the tunnel."
+    options: ["across","through"]
+    answer: 1
+    explain: "Through показывает путь внутри объёма."
+  - q: "She stepped ___ the stage. (на поверхность)"
+    options: ["into","onto"]
+    answer: 1
+    explain: "Onto ведёт на поверхность, into — внутрь."
+  - q: "Apart ___ Jo, all agreed."
+    options: ["from","of"]
+    answer: 0
+    explain: "Apart from вводит исключение."
+  - q: "In addition ___ rent, pay tax."
+    options: ["to","for"]
+    answer: 0
+    explain: "В addition to последнее слово — предлог."
+  - q: "With regard ___ fees, write to us."
+    options: ["to","for"]
+    answer: 0
+    explain: "Обе вводные формулы требуют to."

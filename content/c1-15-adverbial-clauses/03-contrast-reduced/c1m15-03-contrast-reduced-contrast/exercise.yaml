@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ as I admire her, I disagree."
+    options: ["Much","Many"]
+    answer: 0
+    explain: "Much as вводит уступку."
+  - q: "Despite ___ ill, he came."
+    options: ["be","being"]
+    answer: 1
+    explain: "После despite допустим герундий."
+  - q: "___ expensive, it sold well."
+    options: ["Despite","Although"]
+    answer: 1
+    explain: "После although можно опустить общий субъект и be."
+  - q: "Even ___ we knew, we stayed."
+    options: ["though","despite"]
+    answer: 0
+    explain: "Even though указывает на реальный факт."
+  - q: "When ___ for details, she declined. (её просили)"
+    options: ["pressing","pressed"]
+    answer: 1
+    explain: "В сокращённом пассиве остаётся причастие."

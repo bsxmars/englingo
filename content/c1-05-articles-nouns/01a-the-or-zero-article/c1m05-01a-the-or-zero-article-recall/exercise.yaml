@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "She visited ___ United Kingdom. (артикль)"
+    answers: ["the"]
+    explain: "В этих именах закрепился the."
+  - q: "He went to ___ (bed, спать)."
+    answers: ["bed"]
+    explain: "При обычной функции учреждения или места артикль может отсутствовать."
+  - q: "She was appointed ___ (chair, без артикля)."
+    answers: ["chair"]
+    explain: "Уникальная должность после назначения допускает нулевой артикль."
+  - q: "They renovated ___ hospital we visited. (артикль)"
+    answers: ["the"]
+    explain: "Конкретное здание требует the."
+  - q: "She came ___ (bus, способ с by)."
+    answers: ["by bus"]
+    explain: "После by со способом передвижения артикль опускают."

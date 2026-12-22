@@ -90,3 +90,9 @@ explain: "**economical** = экономный, расходующий мало. 
 
 ```exercise m15-adj-error
 ```
+
+```exercise m15-02-adjectives-adverbs-contrast
+```
+
+```exercise m15-02-adjectives-adverbs-recall
+```

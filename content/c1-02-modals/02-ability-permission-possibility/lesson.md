@@ -2,6 +2,7 @@
 title: "Ability, permission, possibility"
 book: [305, 306, 307]
 sources:
+  - {title: "British Council · Modals: probability", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/modals-probability"}
   - {title: "Oxford Practice Grammar Advanced — ability, permission и possibility", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: modal verbs of ability", url: "https://www.perfect-english-grammar.com/modal-verbs-of-ability-exercise-1.html"}
   - {title: "Perfect English Grammar: modal verbs of probability, упражнение 1", url: "https://www.perfect-english-grammar.com/modal-verbs-of-probability-exercise-1.html"}
@@ -92,4 +93,10 @@ explain: "Конкретное предположение → **could** (или 
 ```
 
 ```exercise c1m02-ability-error
+```
+
+```exercise c1m02-02-ability-permission-possibility-contrast
+```
+
+```exercise c1m02-02-ability-permission-possibility-recall
 ```

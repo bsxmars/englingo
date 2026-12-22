@@ -2,6 +2,7 @@
 title: "Cleft-конструкции и эмфатическое do"
 book: [1707, 1701]
 sources:
+  - {title: "British Council · Emphasis: cleft sentences, inversion and auxiliaries", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"}
   - {title: "Oxford Practice Grammar Advanced — focus structures: cleft sentences", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Cambridge C1 Advanced — формат экзамена", url: "https://www.cambridgeenglish.org/exams-and-tests/advanced/"}
 ---
@@ -118,4 +119,10 @@ explain: "Фокус на действии: **What + подлежащее + did 
 ```
 
 ```exercise c1m16-cleft-order
+```
+
+```exercise c1m16-03a-cleft-emphasis-contrast
+```
+
+```exercise c1m16-03a-cleft-emphasis-recall
 ```

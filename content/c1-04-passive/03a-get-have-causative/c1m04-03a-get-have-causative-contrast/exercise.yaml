@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант, который подходит по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "I had the lens ___."
+    options: ["replaced","replace"]
+    answer: 0
+    explain: "Объект услуги сопровождает причастие."
+  - q: "We got Jo ___."
+    options: ["translate","to translate"]
+    answer: 1
+    explain: "Get с исполнителем требует to."
+  - q: "I had Sam ___ it."
+    options: ["check","to check"]
+    answer: 0
+    explain: "Have с исполнителем требует инфинитива без to."
+  - q: "The roof needs ___."
+    options: ["fix","fixing"]
+    answer: 1
+    explain: "После need герундий может иметь пассивный смысл."
+  - q: "She got ___ abroad."
+    options: ["stranding","stranded"]
+    answer: 1
+    explain: "Нежелательное событие выражает get с причастием."

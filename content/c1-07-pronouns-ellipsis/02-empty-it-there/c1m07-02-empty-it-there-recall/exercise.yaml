@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "It's no use ___ (argue)."
+    answers: ["arguing"]
+    explain: "После no use ставим герундий."
+  - q: "___ seems to be a discrepancy."
+    answers: ["There"]
+    explain: "There вводит существование проблемы."
+  - q: "We consider ___ essential to act."
+    answers: ["it"]
+    explain: "It предваряет инфинитив после оценки объекта."
+  - q: "___ is odd that she agreed."
+    answers: ["It"]
+    explain: "It предваряет придаточное."
+  - q: "There ___ been a misunderstanding. (Present Perfect)"
+    answers: ["has"]
+    explain: "Число определяет следующая именная группа."

@@ -89,3 +89,9 @@ explain: "Перед именной группой — **such**; *weather* не�
 
 ```exercise c1m15-reason-register-choice
 ```
+
+```exercise c1m15-02-reason-purpose-result-contrast
+```
+
+```exercise c1m15-02-reason-purpose-result-recall
+```

@@ -2,6 +2,7 @@
 title: "Вопросы: к подлежащему, косвенные, разделительные"
 book: [34, 36, 37, 38, 39, 42]
 sources:
+  - {title: "British Council · Question tags", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags"}
   - {title: "englisch-hilfen: порядок слов в вопросах", url: "https://www.englisch-hilfen.de/en/exercises/questions/word_order3.htm"}
   - {title: "Perfect English Grammar: косвенные вопросы (1)", url: "https://www.perfect-english-grammar.com/indirect-questions-exercise-1.html"}
   - {title: "Perfect English Grammar: вопросы внутри утверждений", url: "https://www.perfect-english-grammar.com/embedded-questions-in-statements-exercise-1.html"}
@@ -191,4 +192,10 @@ explain: "Внутри косвенного вопроса — порядок у
 ```
 
 ```exercise m10-tags-gap
+```
+
+```exercise m10-02-questions-contrast
+```
+
+```exercise m10-02-questions-recall
 ```

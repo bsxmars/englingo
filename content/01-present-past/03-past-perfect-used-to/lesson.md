@@ -2,6 +2,8 @@
 title: "Past Perfect, used to и would"
 book: [18, 19, 20, 21, 72]
 sources:
+  - {title: "British Council · Past perfect", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect"}
+  - {title: "British Council · Past habits: 'used to', 'would' and the past simple", url: "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple"}
   - {title: "Oxford Practice Grammar — разделы о Past Continuous, Past Perfect и used to", url: "https://elt.oup.com/catalogue/items/global/grammar_vocabulary/oxford_practice_grammar/"}
   - {title: "Perfect English Grammar: Past Simple или Past Continuous", url: "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-1.html"}
   - {title: "Perfect English Grammar: Past Perfect", url: "https://www.perfect-english-grammar.com/past-perfect-exercise-1.html"}
@@ -223,4 +225,10 @@ explain: "«Привык» = **be used to + -ing**. *I used to get up early* з�
 ```
 
 ```exercise m01-past-habits-gap
+```
+
+```exercise m01-03-past-perfect-used-to-contrast
+```
+
+```exercise m01-03-past-perfect-used-to-recall
 ```

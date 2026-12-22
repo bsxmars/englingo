@@ -257,3 +257,9 @@ explain: "В *look forward to* частица *to* — предлог, посл�
 
 ```exercise m08-to-verbs-error
 ```
+
+```exercise m08-01-gerund-infinitive-contrast
+```
+
+```exercise m08-01-gerund-infinitive-recall
+```

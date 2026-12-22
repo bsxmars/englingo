@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Если дана подсказка в скобках, используй её."
+items:
+  - q: "Why ___ ask directly? (почему бы не)"
+    answers: ["not"]
+    explain: "Why not вводит предложение с начальной формой."
+  - q: "I meant ___, but forgot. (частица инфинитива)"
+    answers: ["to"]
+    explain: "При эллипсисе сохраняется to."
+  - q: "I resented ___ (she) intervening."
+    answers: ["her"]
+    explain: "Перед герундием возможен притяжательный определитель."
+  - q: "It's rare ___ him to complain."
+    answers: ["for"]
+    explain: "For вводит субъект инфинитива."
+  - q: "I'd rather ___ (wait)."
+    answers: ["wait"]
+    explain: "После had better и would rather нет to."

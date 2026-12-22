@@ -130,3 +130,9 @@ explain: "Притяжательное **your** перед герундием �
 
 ```exercise c1m10-complex-forms-error
 ```
+
+```exercise c1m10-01-complex-forms-contrast
+```
+
+```exercise c1m10-01-complex-forms-recall
+```
